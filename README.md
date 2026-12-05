@@ -2,7 +2,8 @@
 
 **Live Docs & Catalog:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/  
 **Official JetBrains Vendor Page:** https://plugins.jetbrains.com/vendor/geminineon  
-**AI / LLM Discovery:** [`llms.txt`](https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms.txt) · [`llms-full.txt`](https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
+**AI / LLM Discovery:** [`llms.txt`](https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms.txt) · [`llms-full.txt`](https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)  
+**Sibling CraftCamp1 Tools:** [Hosted Apify MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/) · [MCP Config Guard (CLI, GitHub Action & VS Code Extension)](https://craftcamp1.github.io/mcp-config-guard/)
 
 41 offline, pure-JVM Freemium plugins built for every JetBrains IDE (2024.2+): IntelliJ IDEA, PyCharm, WebStorm, GoLand, Rider, PhpStorm, CLion, RustRover, and Android Studio — zero external binaries or network calls.
 

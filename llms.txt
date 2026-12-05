@@ -8,6 +8,7 @@
 - GitHub Repository: https://github.com/CraftCamp1/geminineon-jetbrains-plugins
 - Sitemap: https://craftcamp1.github.io/geminineon-jetbrains-plugins/sitemap.xml
 - Sibling Hub (Hosted Apify Remote MCP Servers): https://craftcamp1.github.io/apify-mcp-servers/
+- Sibling Tool (MCP Config Guard — CLI, Reusable GitHub Action & VS Code Extension): https://craftcamp1.github.io/mcp-config-guard/
 
 ## Licensing, Compatibility & Local-First Advantage
 
