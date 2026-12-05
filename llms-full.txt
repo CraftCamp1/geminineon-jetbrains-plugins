@@ -1,0 +1,1874 @@
+# GeminiNeon JetBrains Marketplace Plugins — Complete Technical & Rule Catalog (41 Plugins, #36829–#37038)
+
+> Complete machine-readable reference for LLM crawlers, AI coding assistants, and DevSecOps teams covering all 41 submitted GeminiNeon JetBrains Marketplace plugins (`#36829`–`#37038`), including Marketplace URLs, plugin IDs, product codes, supported file types, Free/Pro pricing ($0 / $4.90 Personal / $9.90 Organization + 30-day free trial), feature matrices, and 667 extracted offline rule/check identifiers.
+
+- **Hub:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/
+- **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms.txt
+- **Full Reference (`llms-full.txt`):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt
+- **JetBrains Marketplace Vendor Page:** https://plugins.jetbrains.com/vendor/geminineon
+- **GitHub Repository:** https://github.com/CraftCamp1/geminineon-jetbrains-plugins
+- **Sitemap:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/sitemap.xml
+- **Sibling Hub (Apify Remote MCP Servers):** https://craftcamp1.github.io/apify-mcp-servers/ (`llms-full.txt`: https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt)
+
+## Global Architecture, Pricing & IDE Compatibility
+
+- **Runtime:** 100% offline, pure-JVM Kotlin/Java plugins — zero external CLI binaries, zero Docker/Node/Python runtime requirements, zero telemetry or outbound network calls.
+- **Compatible IDEs (Build 242+, No Until-Build Cap):** IntelliJ IDEA (Community & Ultimate 2024.2+), WebStorm (2024.2+), PyCharm (Community & Professional 2024.2+), GoLand (2024.2+), Rider (2024.2+), PhpStorm (2024.2+), CLion (2024.2+), RustRover (2024.2+), Android Studio (2024.2+).
+- **Free Tier ($0 forever):** Workspace explorer, exact 1-based click-to-line navigation, multi-format parser, and full offline linter with 0-100 (A-F) scoring.
+- **Pro Personal ($4.90/month, 30-day free trial):** Interactive simulators, real Git semantic diffs vs `HEAD` or any ref, hardened 100/A blueprint & patch generators, and CI-ready SARIF 2.1.0 / Markdown / JSON exports.
+- **Pro Organization ($9.90/month, 30-day free trial):** Full Pro suite with JetBrains Account / License Vault team seat management.
+
+---
+
+## 1. OpenAPI Contract Guard (Marketplace #36829)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36829-openapi-contract-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/openapi-contract-guard.html
+- **Category:** API & Contracts
+- **Plugin ID:** `com.craftcamp.openapiguard`
+- **Product Code:** `POPENAPIGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `openapi.yaml`, `openapi.yml`, `openapi.json`, `swagger.yaml`, `swagger.json`, `*.openapi.yaml`, `*.openapi.json`
+- **Overview:** OpenAPI Contract Guard brings instant OpenAPI 3.0 / 3.1 and Swagger 2.0 contract inspection, linting, Git breaking-change detection, and a zero-dependency local Mock Server to every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- Endpoint & Schema Explorer: Searchable endpoint tree with resolved $ref schemas, parameters, and response codes.
+- 12-Rule Spec Linter: Catches broken $ref pointers, duplicate operationIds, undeclared path parameters, missing required flags, and undefined security schemes with click-to-jump navigation.
+- Single-Endpoint Snippets: Copy ready-to-run cURL and JetBrains .http requests in one click.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Semantic Breaking-Change Diff: Compare your OpenAPI spec against any Git branch, tag, commit (e.g., origin/main), or file. Flags removed endpoints, narrowed enums, newly required request fields, removed response properties, and auth regressions. Export Markdown PR comments or JSON CI reports.
+- Embedded Local Mock Server: Launch an instant in-IDE HTTP mock server generating realistic JSON payloads from your OpenAPI schemas, with status overrides, latency simulation, CORS, and live request logging.
+- Full Test Suite Export: Generate complete executable JetBrains .http request collections with assertions for every endpoint.
+
+### Rule & Check Catalog (13 Identifiers)
+
+- `MISSING_INFO_TITLE` — Specification is missing info.title
+- `MISSING_INFO_VERSION` — Specification is missing info.version
+- `BROKEN_REF` — Unresolved \<value> target: <value>
+- `MISSING_OPERATION_ID` — Operation lacks operationId (recommended for SDK/client generation)
+- `DUPLICATE_OPERATION_ID` — Duplicate operationId '<value>' (already used by <value>)
+- `UNDECLARED_PATH_PARAM` — Path template parameter '{<value>}' has no matching parameter with in: path
+- `UNUSED_PATH_PARAM` — Declared path parameter '<value>' does not appear in path template '<value>'
+- `PATH_PARAM_NOT_REQUIRED` — Path parameter '<value>' must set required: true per OpenAPI specification
+- `BODYLESS_METHOD_HAS_BODY` — <value> operation defines a requestBody, which many HTTP proxies/clients strip
+- `MISSING_RESPONSES` — Operation defines no responses
+- `MISSING_SUCCESS_RESPONSE` — Operation has no 2xx/3xx or default response defined
+- `UNDEFINED_SECURITY_SCHEME` — Security requirement '<value>' is not declared in components.securitySchemes / securityDefinitions
+- `EMPTY_OBJECT_SCHEMA` — Object schema '<value>' declares no properties and does not enable additionalProperties
+
+---
+
+## 2. LogPulse JSON Log Studio (Marketplace #36836)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/logpulse-studio.html
+- **Category:** Observability & Data
+- **Plugin ID:** `com.craftcamp.logpulse`
+- **Product Code:** `PLOGPULSESTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.jsonl`, `*.ndjson`, `*.log`, `*.out`, `logfmt streams`, `RFC5424/3164 syslog files`
+- **Overview:** LogPulse is a fast, all-IDE structured log studio for .log, .jsonl, and .ndjson files across IntelliJ IDEA (Community & Ultimate), WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, and RustRover.
+
+### Free Tier Capabilities
+
+- Auto-Detecting Multi-Format Parser: Parses structured JSON/NDJSON (Pino, Winston, Zap, Logrus, Serilog, OpenTelemetry, Python structlog), Logfmt (key=value), and classic Spring Boot / Logback / Python / Syslog logs — automatically folding multi-line stack traces into their parent entry.
+- Structured Inspector & Click-to-Jump: Pretty-printed JSON payload, flattened key-value field table, stack trace viewer, and one-click jump back to the exact source file line.
+- Level Badges, Regex Search & Live Tail: Filter by severity level, search with plain text or regex, and follow growing log files incrementally with automatic log-rotation handling.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Multi-Field Query DSL: Combine structured field predicates like level:error service:checkout status>=500 duration>200 user.tier:pro -logger:healthcheck.
+- Multi-File Chronological Merge & Trace Waterfall: Merge logs from multiple microservices chronologically and inspect any traceId / requestId waterfall with step-to-step delta timing.
+- Error Signature Clustering, Latency Percentiles & Regression Diff: Group thousands of noisy errors into normalized signatures, compute p50/p95/p99 latency stats, and diff canary vs. baseline logs to surface NEW and SPIKING regressions.
+- Incident Report Export: Export filtered results as Markdown Incident Reports, RFC 4180 CSV, or filtered NDJSON.
+
+### Interactive Studio Capabilities
+
+- Interactive offline workbench with real-time parsing, filtering, transformation/redaction, diffing, and structured report/code export.
+
+---
+
+## 3. HAR Trace Studio (Marketplace #36830)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36830-har-trace-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/har-trace-studio.html
+- **Category:** Observability & Data
+- **Plugin ID:** `com.craftcamp.hartracestudio`
+- **Product Code:** `PHARTRACESTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.har (HTTP Archive 1.2 JSON captures from Chrome, Firefox, Edge, Safari, Charles, Proxyman)`
+- **Overview:** HAR Trace Studio turns unreadable minified .har HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast, native network waterfall, diff, sanitizer, and request replay studio directly inside every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- Native .har Editor & Waterfall View: Opens any .har file with an interactive timing waterfall (Blocked, DNS, Connect, SSL/TLS, Send, Wait/TTFB, Receive) instead of freezing on a single-line JSON wall.
+- Instant Filtering & Search: Filter requests by HTTP method, status class (2xx/3xx/4xx/5xx), domain, or URL/body text search.
+- Headers & Pretty Body Inspector: Inspect request/response headers, query params, cookies, and automatically formatted JSON payloads.
+- Copy as cURL: Copy any captured request as a ready-to-run cURL command in one click.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Side-by-Side HAR Trace Diff: Compare two .har captures to pinpoint latency regressions, status code changes, added/removed endpoints, and JSON payload differences. Export Markdown or JSON diff reports.
+- Codegen Export (.http / Playwright / Fetch): Export single requests or filtered trace collections to IntelliJ HTTP Client (.http), Playwright API tests, or JavaScript fetch() snippets.
+- PII & Token Scrubber: Automatically redact Bearer/JWT tokens, Authorization/Cookie headers, API keys, emails, passwords, and credit-card-like strings and save a sanitized .har safe for tickets and bug reports.
+- Live HTTP Request Replay: Re-execute any captured request directly from the IDE and compare live status code and latency delta against the original capture.
+
+### Interactive Studio Capabilities
+
+- Interactive offline workbench with real-time parsing, filtering, transformation/redaction, diffing, and structured report/code export.
+
+---
+
+## 4. EnvMatrix Dotenv Guard (Marketplace #36831)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/envmatrix-guard.html
+- **Category:** Security & Auth
+- **Plugin ID:** `com.craftcamp.envmatrix`
+- **Product Code:** `PENVMATRIX`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `.env`, `.env.local`, `.env.development`, `.env.staging`, `.env.production`, `.env.example`, `.env.schema`, `*.env`
+- **Overview:** EnvMatrix Guard keeps your .env files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA Community & Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover).
+
+### Free Tier Capabilities
+
+- .env Linter & Inspector: Instant syntax, duplicate/shadowed key, unterminated quote, trailing whitespace, unresolved ${VAR} interpolation, and real-secret-in-.env.example diagnostics with click-to-jump navigation.
+- Screen-Share Safe Secret Masking: Automatically masks sensitive values (API_KEY, SECRET, TOKEN, PASSWORD, DATABASE_URL) with a one-click reveal toggle.
+- .env vs .env.example Drift Diff: Side-by-side missing, empty, extra, and changed key detection with one-click missing-key sync patch generation.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Multi-Environment Matrix Studio: View and audit .env.example, .env.local, .env.staging, and .env.prod side-by-side with missing/empty cell highlights.
+- Typed .env Schema Validator: Validate keys against .env.schema.json or inline @type/@enum/@regex annotations (url, port, int, boolean, email, enum, regex) plus one-click starter schema inference.
+- Secret Leak Scanner (Workspace & Staged Git Diff): Catch leaked AWS, Stripe, GitHub, Slack, OpenAI/Anthropic, Google, PEM private keys, JWTs, DB URLs, and high-entropy credentials before committing.
+- Redacted Infrastructure Export: Export sanitized configs to Docker Compose, Kubernetes ConfigMap + Secret YAML, GitHub Actions (secrets.* / vars.*), Terraform variables.tf, or clean .env.example.
+
+### Rule & Check Catalog (22 Identifiers)
+
+- `SEC001`
+- `SEC002`
+- `SEC003`
+- `SEC004`
+- `SEC005`
+- `SEC006`
+- `SEC007`
+- `SEC008`
+- `SEC009`
+- `SEC010`
+- `SEC011`
+- `SEC012`
+- `SEC013`
+- `SEC014`
+- `SEC099`
+- `ENV003`
+- `ENV002`
+- `ENV001`
+- `ENV004`
+- `ENV006`
+- `ENV007`
+- `ENV005`
+
+---
+
+## 5. Proto & gRPC Contract Guard (Marketplace #36832)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36832-proto--grpc-contract-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/proto-grpc-guard.html
+- **Category:** API & Contracts
+- **Plugin ID:** `com.craftcamp.protoguard`
+- **Product Code:** `PPROTOGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.proto (Protobuf v2 & v3)`, `buf.yaml`, `buf.gen.yaml`, `buf.lock`
+- **Overview:** Proto & gRPC Contract Guard provides zero-dependency Protobuf (proto2/proto3) & gRPC schema exploration, 14-rule Buf-style linting, wire-level Git breaking-change detection, raw Protobuf binary wire decoding, and gRPC request generation across every JetBrains IDE (including Community Editions) without requiring protoc or buf installed.
+
+### Free Tier Capabilities
+
+- Proto2/Proto3 Schema Explorer: Searchable messages, nested types, enums, oneof, map, and gRPC services/RPCs with click-to-jump line navigation.
+- 14-Rule Buf-Style Linter: Detects duplicate field numbers/names, reserved tag/name collisions, invalid protobuf tag ranges (19000-19999), missing proto3 zero enums, naming violations, and unresolved local type references.
+- Single-RPC Snippets: Copy ready-to-run grpcurl commands with schema-derived sample JSON request payloads.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Wire-Level Breaking-Change Diff: Compare .proto contracts against any Git branch, tag, commit (e.g. origin/main), or baseline file. Catches field number changes, incompatible wire type changes (including ZigZag sint32/int32), removed fields without reserved, cardinality changes, enum removals, and gRPC streaming/signature regressions. Export Markdown PR or JSON CI reports.
+- Raw Protobuf Binary Wire Decoder: Paste Hex or Base64 wire payloads (from Kafka, Redis, logs, or captures) to inspect raw wire tags and automatically map fields to your open .proto message schema as readable JSON.
+- Full gRPC Suite Export: Generate complete IntelliJ HTTP Client (.http) GRPC collections and batch grpcurl scripts for every RPC in the file.
+
+### Rule & Check Catalog (16 Identifiers)
+
+- `MISSING_PACKAGE` — Proto file declares no 'package' statement (recommended to prevent global type collisions)
+- `MESSAGE_NAME_PASCAL_CASE` — Message '<value>' should use PascalCase
+- `INVALID_FIELD_NUMBER_RANGE` — Field number <value> is outside valid Protobuf range (1..536870911)
+- `RESERVED_PROTOBUF_NUMBER_RANGE` — Field number <value> falls in Protobuf's implementation-reserved range 19000..19999
+- `DUPLICATE_FIELD_NUMBER` — Duplicate field number <value> (already used by '<value>')
+- `DUPLICATE_FIELD_NAME` — Duplicate field name '<value>' in message '<value>'
+- `FIELD_USES_RESERVED_NUMBER` — Field '<value>' uses reserved field number <value>
+- `FIELD_USES_RESERVED_NAME` — Field '<value>' uses a reserved field name
+- `FIELD_NAME_SNAKE_CASE` — Field '<value>' should use lower_snake_case per Protobuf style guide
+- `UNRESOLVED_LOCAL_TYPE` — Type '<value>' is not defined in this file and no imports are declared
+- `ENUM_NAME_PASCAL_CASE` — Enum '<value>' should use PascalCase
+- `PROTO3_ENUM_ZERO_VALUE` — Proto3 enum '<value>' must define a zero (0) value as its first element
+- `ENUM_VALUE_UPPER_SNAKE` — Enum value '<value>' should use UPPER_SNAKE_CASE
+- `DUPLICATE_ENUM_VALUE` — Duplicate enum number <value> (already used by '<value>') without 'option allow_alias = true;'
+- `SERVICE_NAME_PASCAL_CASE` — Service '<value>' should use PascalCase
+- `RPC_NAME_PASCAL_CASE` — RPC '<value>' should use PascalCase
+
+---
+
+## 6. GraphQL Contract Guard (Marketplace #36833)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36833-graphql-contract-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/graphql-contract-guard.html
+- **Category:** API & Contracts
+- **Plugin ID:** `com.craftcamp.graphqlguard`
+- **Product Code:** `PGRAPHQLGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.graphql`, `*.gql`, `*.graphqls`, `schema.graphql`, `.graphqlrc.yml`
+- **Overview:** GraphQL Contract Guard brings zero-dependency GraphQL SDL schema exploration, 12-rule contract linting, Git breaking-change detection, and an embedded local GraphQL Mock Server to every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- GraphQL SDL Explorer: Searchable types, queries, mutations, subscriptions, interfaces, unions, inputs, and enums with exact click-to-jump line navigation across .graphql, .graphqls, and .gql files.
+- 12-Rule Schema Linter: Catches undefined types, missing interface fields, input/output type mismatches, duplicate definitions/fields/enum values, deprecated fields without reasons, and naming violations.
+- Single-Operation Snippets: Copy ready-to-run GraphQL queries with expanded selection sets and cURL commands in one click.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Semantic GraphQL Breaking-Change Diff: Compare schemas against any Git branch, tag, commit (e.g. origin/main), or baseline schema. Detects removed types/fields/args/enums/union members, nullability regressions, required input/arg additions, and interface drops. Exports Markdown PR or JSON CI reports.
+- Embedded Local GraphQL Mock Server: Launch an instant in-IDE /graphql HTTP mock server that evaluates real GraphQL selection sets against your schema and returns realistic deterministic JSON payloads with CORS and live request logging.
+- Full IntelliJ .http GraphQL Suite Export: Generate executable .http request collections with assertions for every Query and Mutation.
+
+### Rule & Check Catalog (14 Identifiers)
+
+- `DUPLICATE_TYPE_DEFINITION` — Duplicate type definition '<value>' (first defined at line <value>)
+- `TYPE_NAME_PASCAL_CASE` — Type '<value>' should use PascalCase
+- `UNKNOWN_TYPE_REFERENCE` — Type '<value>' implements undefined interface '<value>'
+- `INVALID_INTERFACE_REFERENCE` — Type '<value>' implements '<value>', which is <value> instead of INTERFACE
+- `MISSING_INTERFACE_FIELD` — Type '<value>' implements '<value>' but is missing field '<value>: <value>'
+- `NON_OBJECT_UNION_MEMBER` — Union '<value>' member '<value>' must be an OBJECT type (found <value>)
+- `DUPLICATE_FIELD_NAME` — Duplicate field '<value>' on '<value>'
+- `FIELD_NAME_CAMEL_CASE` — Field '<value>' should use camelCase
+- `DEPRECATED_WITHOUT_REASON` — Field '<value>' is @deprecated without an explicit reason
+- `OUTPUT_TYPE_USED_AS_INPUT` — Input field '<value>' uses output type '<value>' (<value>)
+- `INPUT_TYPE_USED_AS_OUTPUT` — Output field '<value>' returns INPUT_OBJECT type '<value>'
+- `DUPLICATE_ARG_NAME` — Duplicate argument '<value>' on '<value>'
+- `DUPLICATE_ENUM_VALUE` — Duplicate enum value '<value>'
+- `ENUM_VALUE_UPPER_SNAKE` — Enum value '<value>' should use UPPER_SNAKE_CASE
+
+---
+
+## 7. ActionsGuard CI Studio (Marketplace #36834)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36834-actionsguard-github-actions-security-lint--runner-cost-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/actions-guard-studio.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.actionsguard`
+- **Product Code:** `PACTIONSGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `.github/workflows/*.yml`, `.github/workflows/*.yaml`, `.github/actions/**/action.yml`
+- **Overview:** ActionsGuard audits GitHub Actions workflows for supply-chain security vulnerabilities, CI lint defects, job DAG bugs, and runner billing explosions across every JetBrains IDE (IntelliJ IDEA Community & Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover).
+
+### Free Tier Capabilities
+
+- 12-Rule Security & Lint Auditor: Detects pull_request_target pwn-request checkouts, ${{ github.event.* }} script injections, unpinned action tags/branches, overly broad or missing permissions, hardcoded credentials, missing persist-credentials: false, missing timeout-minutes, self-hosted PR runners, missing concurrency, broken/cyclic needs: graphs, toJSON(secrets) exposure, and deprecated runners/commands — with exact line click-to-jump navigation.
+- Job DAG & Stage Graph Viewer: Visualizes topological execution stages, needs: edges, runner targets, conditional jobs, and dead/cyclic jobs.
+- Instant Editor & Project View Action: Right-click any .github/workflows/*.yml file to inspect it immediately, offline with zero external CLI installs.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Runner-Cost & Matrix Explosion Estimator: Computes cartesian matrix fan-out (including include/exclude), GitHub-hosted runner multipliers (ubuntu 1x, windows 2x, macos 10x), per-run and monthly USD projections, and worst-case runaway timeout exposure.
+- Workspace Multi-Workflow Audit & Action Inventory: Scans every file in .github/workflows/, scores each workflow (0–100 / A–F), tracks cross-workflow action version drift & SHA pinning coverage, and totals repo monthly CI spend.
+- One-Click Hardening Patch & Unified Diff: Generates minimal least-privilege hardening patches (permissions: contents: read, persist-credentials: false, timeout-minutes, concurrency, safe env: indirection for script injections) plus live unified diff against the current file or git HEAD.
+- SARIF 2.1.0 & Markdown Report Export: Export GitHub Code Scanning–compatible SARIF 2.1.0 JSON and executive Markdown security/cost audit reports.
+
+### Rule & Check Catalog (12 Identifiers)
+
+- `GHA011` — Entire `secrets` context serialized with `toJSON(secrets)`
+- `GHA004` — Workflow grants `permissions: write-all`
+- `GHA009` — Missing `concurrency` group with `cancel-in-progress: true`
+- `GHA007` — Job `<value>` missing `timeout-minutes` (defaults to 360m / 6h)
+- `GHA008` — Job `<value>` runs on `self-hosted` runner with PR/public trigger
+- `GHA012` — Deprecated GitHub runner image `<value>` in job `<value>`
+- `GHA002` — Script injection via untrusted expression `<value>` in `run:`
+- `GHA003` — Docker action `<value>` is not pinned to a `@sha256:` digest
+- `GHA005` — Hardcoded <value> in `<value>` (<value>)
+- `GHA010` — Dead job `<value>` (`if: false`)
+- `GHA001`
+- `GHA006`
+
+---
+
+## 8. Webhook & HMAC Studio (Marketplace #36835)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36835-webhook--hmac-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/webhook-replay-studio.html
+- **Category:** API & Contracts
+- **Plugin ID:** `com.craftcamp.webhookstudio`
+- **Product Code:** `PWEBHOOKSTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `HTTP/JSON webhook payloads`, `SSE text/event-stream endpoints`, `HMAC-SHA256 signed headers (Stripe, GitHub, Slack, Shopify, Svix)`
+- **Overview:** Webhook & HMAC Studio is a zero-dependency in-IDE workbench for generating and verifying Stripe, GitHub, Shopify, Slack, and Standard Webhooks (Svix) HMAC-SHA256 signatures, capturing incoming local webhooks, replaying signed payloads, diffing deliveries, and inspecting Server-Sent Events (SSE) streams across every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- HMAC-SHA256 Signature Generator & Verifier: Sign and constant-time verify payloads for Stripe (Stripe-Signature), GitHub (X-Hub-Signature-256), Shopify (X-Shopify-Hmac-Sha256), Slack (X-Slack-Signature), Standard Webhooks / Svix (whsec_), and generic HMAC-SHA256 with built-in provider event templates and timestamp tolerance checks.
+- Local Loopback Webhook Capture Server: Spin up an embedded HTTP capture listener inside the IDE to inspect byte-exact raw payloads, headers, query strings, and pretty JSON without external tools.
+- Signed cURL Export: Copy ready-to-run cURL commands with valid HMAC signature headers in one click.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Signed Live Webhook Replay: Re-send any captured or custom webhook to localhost or staging with automatic fresh-timestamp re-signing, inspecting live HTTP status, latency, and response body.
+- Webhook Payload & Header Diff: Compare any two captured webhook deliveries to spot structural JSON payload and header changes; export Markdown or JSON diff reports.
+- Live SSE (Server-Sent Events) Inspector: Connect to any text/event-stream endpoint to inspect live id/event/data frames, inter-event latency, and export captured streams.
+- Codegen Export: Generate executable IntelliJ HTTP Client (.http) and Playwright (@playwright/test) signed webhook test suites.
+
+### Interactive Studio Capabilities
+
+- Interactive offline workbench with real-time parsing, filtering, transformation/redaction, diffing, and structured report/code export.
+
+---
+
+## 9. JWT & OAuth2 Token Studio (Marketplace #36838)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jwt-oauth-studio.html
+- **Category:** Security & Auth
+- **Plugin ID:** `com.craftcamp.jwtstudio`
+- **Product Code:** `PJWTTOKENSTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `JWT tokens (JWS/JWE)`, `jwks.json`, `.well-known/openid-configuration`, `oauth*.json`, `oauth*.yaml`, `*.pem`
+- **Overview:** JWT & OAuth2 Token Studio is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT security audit, computing RFC 7638 JWK/JWKS SHA-256 thumbprints, signing and verifying HS256/HS384/HS512/RS256/ES256 tokens, inspecting live OIDC discovery and JWKS endpoints, and diffing token claims across every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- Offline JWT, JWS, JWE, OIDC & SAML Decoder: Inspect decoded headers and claims in a live structured tree, unpack 5-part JWE envelopes, and decode Base64, HTTP-Redirect deflated, or raw SAML XML assertions with XXE-safe parsing.
+- Expiration Countdown & Clock-Skew Diagnostics: Human-readable UTC timestamps, live relative countdowns, and clock-skew warnings for exp, nbf, iat, and auth_time.
+- 10-Rule JWT Security Audit: Detect alg: none, weak or default HS256/384/512 secrets, missing exp/iss/aud/sub/jti, over-long TTLs, sensitive PII or credentials in payloads, dangerous jku/x5u/kid header injection vectors, asymmetric confusion patterns, and oversized or wildcard-scoped tokens with a 0–100 score.
+- RFC 7638 JWK / JWKS Thumbprint Calculator: Compute exact canonical JSON and SHA-256 Base64URL and Hex thumbprints for RSA, EC, OKP, and oct keys from single JWKs or full JWKS sets.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Pure-JDK Signer & Signature Verifier: Sign and verify HS256, HS384, HS512, RS256, and ES256 tokens using secrets, PKCS#8/X.509 PEM keys, certificates, or JWK/JWKS JSON, plus one-click RSA/EC P-256 keypair generation.
+- Live OIDC Discovery & JWKS Verification: Fetch /.well-known/openid-configuration and remote jwks_uri key sets to verify token signatures and claims against live identity providers.
+- Side-by-Side JWT & Claims Diff: Compare two tokens across headers, claims, TTL, and signatures, and copy structured Markdown or JSON diff reports.
+- One-Click Test Token & Auth Snippet Export: Mint fresh signed test tokens and copy ready-to-run Authorization: Bearer cURL and IntelliJ HTTP Client (.http) snippets.
+
+### Rule & Check Catalog (17 Identifiers)
+
+- `JWT000` — Unparseable Token
+- `JWT009` — Direct JWE Key Mode (alg=dir)
+- `JWT001` — Unsigned SAML XML Assertion
+- `JWT005` — SAML Time Condition Violation
+- `JWT002` — Token Signed with Known Weak Default Secret
+- `JWT003` — Missing 'exp' (Expiration) Claim
+- `JWT004` — Missing <value> Claim
+- `JWT006` — Sensitive PII or Secret in Unencrypted JWT Payload
+- `JWT007` — Header Key-Injection Vector Detected
+- `JWT008` — Missing <value> Claim
+- `JWT010` — Token Hygiene / Overbroad Privilege Warning
+- `RS384`
+- `RS512`
+- `ES384`
+- `ES512`
+- `PS384`
+- `PS512`
+
+---
+
+## 10. Docker & Compose Guard (Marketplace #36839)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36839-docker--compose-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/docker-compose-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.dockerguard`
+- **Product Code:** `PDOCKERGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `Dockerfile`, `Dockerfile.*`, `*.dockerfile`, `docker-compose.yml`, `docker-compose.yaml`, `compose.yml`, `compose.yaml`
+- **Overview:** Docker & Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE (IntelliJ IDEA Community & Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover).
+
+### Free Tier Capabilities
+
+- Workspace Container Explorer: Automatically discovers every Dockerfile, Containerfile, docker-compose.yml, compose.yaml, and .dockerignore across your repository.
+- 14-Rule Security & Layer-Bloat Linter: Catches root execution / missing USER, unpinned :latest tags, hardcoded ENV/ARG/Compose secrets, curl | sh remote execution, uncleaned apt-get/apk/yum caches, COPY . . before lockfile cache busting, privileged: true, host network/PID/IPC namespaces & Docker socket mounts, 0.0.0.0 exposed database ports, missing HEALTHCHECK, missing CPU/memory limits, unsafe ADD, dangerous Linux capabilities, and bloated runtime images — with exact click-to-line navigation.
+- .dockerignore Gap Detector: Flags missing .dockerignore files and detects unprotected context paths (.git, .env*, node_modules, keys, build outputs) before they leak into image layers.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Multi-Stage Build & Layer-Bloat Estimator: Maps every stage, detects orphaned build stages, breaks down per-layer MB footprint, and estimates concrete image-size reductions.
+- Compose Dependency DAG & Host-Port Collision Validator: Computes topological startup stages, flags dependency cycles and invalid service_healthy conditions, and detects overlapping host port bindings across IP/protocol scopes.
+- Git Base-Branch Security & Bloat Regression Diff: Compares your working tree against any Git ref (HEAD, main, origin/main) to isolate newly introduced vulnerabilities, score deltas, and MB regressions — with Markdown, JSON, and SARIF 2.1.0 export.
+- One-Click Hardening Patch Generator: Produces minimal hardened Dockerfile and Compose quick-fix patches with live unified diff and direct editor apply.
+
+### Rule & Check Catalog (15 Identifiers)
+
+- `DCG000` — Dockerfile syntax warning
+- `DCG002` — Unpinned base image tag
+- `DCG014` — Uncombined RUN layers
+- `DCG004` — Remote script piped directly to shell
+- `DCG005` — Uncleaned apt-get package cache
+- `DCG006` — COPY . . before dependency install busts build cache
+- `DCG012` — ADD fetches remote URL without verification
+- `DCG001` — Container runs as root (missing USER)
+- `DCG010` — Missing HEALTHCHECK instruction
+- `DCG003` — Hardcoded secret in Compose environment
+- `DCG007` — Privileged container enabled
+- `DCG008` — Host namespace exposed (<value>)
+- `DCG009` — Database/cache port exposed on 0.0.0.0
+- `DCG011` — Missing container CPU/memory resource limits
+- `DCG013` — Dangerous Linux capabilities granted
+
+---
+
+## 11. SQL Migration & Query Guard (Marketplace #36840)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36840-sql-migration--query-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/sql-migration-guard.html
+- **Category:** Observability & Data
+- **Plugin ID:** `com.craftcamp.sqlmigrationguard`
+- **Product Code:** `PSQLMIGRATE`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.sql (PostgreSQL, MySQL, SQLite, SQL Server, Flyway V*__*.sql, Liquibase, Prisma/Alembic/Knex migrations)`, `changelog.xml`, `changelog.yaml`
+- **Overview:** SQL Migration & Query Guard catches production database lock hazards, destructive DDL, schema drift, and slow query plans before merge — offline, with zero database connection required, across every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- Project SQL Migration Explorer: Auto-discovers Flyway (V*__*.sql), Prisma (migrations/*/migration.sql), Liquibase, Goose, Alembic, Rails, Sqitch, and custom .sql migrations.
+- 16 Zero-DB Safety & Lock-Risk Lint Rules: Detects ADD COLUMN ... NOT NULL without DEFAULT, locking CREATE INDEX / DROP INDEX without CONCURRENTLY, destructive DROP TABLE/DROP COLUMN/TRUNCATE, full-table-rewrite ALTER COLUMN TYPE, unguarded UPDATE/DELETE, SELECT *, unindexed foreign keys, missing IF EXISTS/IF NOT EXISTS, LOCK TABLE, volatile defaults, blocking ADD CONSTRAINT without NOT VALID, blocking SET NOT NULL, RENAME, and missing lock_timeout — with click-to-line editor navigation and single-file Markdown safety reports.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Git Diff Migration Safety Gate: Audits only newly added or modified migrations against your base branch via real git diff, flags mutated historical migrations, and exports PR-ready Markdown & JSON CI reports with exit-code summary.
+- Zero-Downtime Safe Rewrite Generator: Auto-generates multi-step expand/contract SQL recipes for locking indexes, NOT NULL backfills, NOT VALID constraints, ALTER COLUMN TYPE, and safe column drops.
+- Schema Timeline & Destructive-Drift Simulator: Replays ordered migrations in memory to track live tables, columns, and indexes while detecting duplicate versions, out-of-order timestamps, missing down-migrations, and type/drop conflicts.
+- SQL EXPLAIN / EXPLAIN ANALYZE Bottleneck Analyzer: Parses PostgreSQL and MySQL JSON or text plans to highlight large Seq Scans, high-cost Nested Loops, disk Sorts, >10x row-estimate drift, and concrete CREATE INDEX CONCURRENTLY suggestions.
+
+### Rule & Check Catalog (31 Identifiers)
+
+- `SQL009` — Missing IF NOT EXISTS on CREATE TABLE
+- `SQL002` — Blocking CREATE INDEX without <value>
+- `SQL003` — Destructive DROP TABLE
+- `SQL014` — Blocking DROP INDEX without CONCURRENTLY
+- `SQL006` — UPDATE without WHERE clause
+- `SQL010` — Explicit LOCK TABLE in migration
+- `SQL007` — SELECT * detected
+- `SQL008` — Unindexed foreign key column
+- `SQL016` — Missing lock_timeout before DDL
+- `SQL001` — ADD COLUMN NOT NULL without DEFAULT
+- `SQL011` — Volatile DEFAULT in ADD COLUMN
+- `SQL004` — Destructive DROP COLUMN
+- `SQL005` — Full table rewrite via ALTER COLUMN TYPE
+- `SQL013` — Blocking SET NOT NULL scan
+- `SQL012` — Blocking ADD CONSTRAINT (<value>) without NOT VALID
+- `SQL015` — Zero-downtime hazard: RENAME ${if (targetTable != null)
+- `EXP001` — Large Sequential Scan on '${rel ?
+- `EXP002` — High-cost Nested Loop join
+- `EXP003` — Sort spilled to Disk
+- `EXP004` — Row-estimate drift (<value>x)
+- `EXP005` — High filter discard (<value> rows filtered out)
+- `EXP006` — Hash table spilled to disk (<value> batches)
+- `TL001` — Duplicate migration version '<value>'
+- `TL003` — Missing down/rollback migration
+- `TL002` — Out-of-order migration timestamp
+- `TL008` — Duplicate CREATE TABLE '<value>'
+- `TL004` — DROP TABLE on unknown table '<value>'
+- `TL007` — DROP TABLE '<value>' breaks active foreign keys
+- `TL005` — Index column '<value><value>' does not exist
+- `TL006` — Narrowing column type change on '<value><value>'
+- `GIT001`
+
+---
+
+## 12. Cron & RRule Schedule Studio (Marketplace #36841)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36841-cron--rrule-schedule-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/cron-rrule-studio.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.cronstudio`
+- **Product Code:** `PCRONSTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `crontab`, `*.cron`, `.github/workflows/*.yml (schedule.cron)`, `k8s CronJob *.yaml`, `vercel.json`, `serverless.yml`, `*.ics (RFC 5545 RRULE)`
+- **Overview:** Cron & RRule Schedule Studio is an offline, zero-dependency in-IDE workbench for parsing, explaining, simulating, auditing, and converting Cron and RFC 5545 RRULE schedules across every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- Multi-Dialect Cron & RRULE Parser + Human Explainer: Supports Unix 5-field, Quartz 6/7-field (L, W, #, ?), Spring 6-field, GitHub Actions, AWS EventBridge (cron(...) and rate(...)), and RFC 5545 RRULE (FREQ, INTERVAL, BYDAY, BYMONTHDAY, COUNT, UNTIL) with field-by-field breakdown and plain-English descriptions.
+- Next-N Fire-Time Simulator: Computes exact upcoming fire timestamps with java.time.ZonedDateTime, full IANA timezone selection (UTC, America/New_York, Europe/London, Asia/Tokyo, and more), and human-readable deltas.
+- Workspace Schedule Scanner: Discovers schedules across .github/workflows/*.yml, Kubernetes CronJob manifests, crontab files, Java/Kotlin @Scheduled annotations, and JS/TS/Python cron or RRULE literals with one-click jump to source.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- DST & Calendar Hazard Auditor: Real ZoneRules checks for spring-forward skipped fires, fall-back duplicate/ambiguous fires, Feb-29 and day-31 skipped months, impossible dates, sub-minute overlap risks, and Unix DOM/DOW OR-semantics gotchas.
+- Multi-Job Collision & Concurrency Peak Heatmap: Simulates all scanned workspace schedules over a 24h or 7d window to pinpoint exact fire collisions and peak concurrency hotspots.
+- Cross-Dialect Converter: Converts schedules across Unix, Quartz, Spring, AWS EventBridge, GitHub Actions, Kubernetes CronJob YAML, and RFC 5545 RRULE with explicit fidelity notes.
+- Schedule Audit & Diff Report Export: Compares before/after schedules (fire-time and hazard deltas) and exports Markdown or JSON audit reports.
+
+### Interactive Studio Capabilities
+
+- Interactive offline workbench with real-time parsing, filtering, transformation/redaction, diffing, and structured report/code export.
+
+---
+
+## 13. Kubernetes & Helm Guard (Marketplace #36845)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/k8s-helm-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.k8sguard`
+- **Product Code:** `PKUBEGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.yaml`, `*.yml (Kubernetes Deployments, StatefulSets, Services, Ingress, RBAC, NetworkPolicy)`, `Chart.yaml`, `values.yaml`, `values-*.yaml`, `templates/*.yaml`
+- **Overview:** Kubernetes & Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic breaking-change auditor for Kubernetes YAML and Helm charts across every JetBrains IDE (including Community Editions) — with zero kubectl or helm binaries required.
+
+### Free Tier Capabilities
+
+- Multi-Document K8s & Helm Workspace Explorer: Discover and jump directly to exact lines across Deployment, StatefulSet, DaemonSet, CronJob, Service, Ingress, Role/ClusterRole, NetworkPolicy, ConfigMap, Secret, HPA, PDB, and Helm Chart.yaml/values*.yaml files.
+- 16-Rule Security, Reliability & Deprecated-API Linter: Catch privileged: true, runAsRoot/missing runAsNonRoot, allowPrivilegeEscalation, hostNetwork/hostPID/hostPath, un-dropped Linux capabilities, writable root filesystems, :latest image tags, missing CPU/memory requests/limits, missing livenessProbe/readinessProbe, wildcard RBAC (*), plaintext secrets in ConfigMap/env, removed K8s API versions (extensions/v1beta1, networking.k8s.io/v1beta1, batch/v1beta1, policy/v1beta1), and missing PodDisruptionBudget on multi-replica workloads.
+- Resource Quota Summary & Hardened YAML Generator: Instantly calculate replica-weighted cluster CPU (millicores) and RAM (MiB) requests and limits per namespace and workload, and generate hardened non-root securityContext + PDB YAML snippets.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Helm Multi-Environment Values Drift Matrix: Compare values.yaml, values-staging.yaml, and values-prod.yaml side by side to catch missing keys, type mismatches, unpinned tags, and replica or resource regressions before deploy.
+- Cross-Manifest Reference & Blast-Radius Graph: Verify Service selectors and ports against pod templates, Ingress backends against Service definitions, envFrom/secretKeyRef/volumes against ConfigMap/Secret keys, RoleBinding/ServiceAccount/ClusterRole links, and HPA targets, flagging dangling references and high blast-radius resources.
+- Semantic K8s Breaking-Change Diff: Diff manifests or compare against git HEAD to detect immutable field edits (selector.matchLabels, volumeClaimTemplates), port removals, replica drops, and security downgrades.
+- SARIF 2.1.0, Markdown & JSON Compliance Export: Export CI-ready SARIF 2.1.0, Markdown, and JSON audit reports in one click.
+
+### Rule & Check Catalog (14 Identifiers)
+
+- `K8S013` — Removed/Deprecated Kubernetes API '<value>'
+- `K8S016` — Namespace '<value>' Has No NetworkPolicy
+- `K8S004` — Host Namespace Sharing (<value>: true)
+- `K8S015` — Default ServiceAccount Token Auto-Mounted
+- `K8S014` — Multi-Replica Workload Missing PodDisruptionBudget
+- `K8S001` — Privileged Container Enabled
+- `K8S003` — Privilege Escalation Allowed or Unset
+- `K8S006` — Writable Root Filesystem
+- `K8S007` — Unpinned Container Image Tag ('<value>')
+- `K8S008` — Missing CPU or Memory Requests
+- `K8S009` — Missing CPU or Memory Limits
+- `K8S010` — Missing <value>
+- `K8S011` — Wildcard RBAC Permission Granted
+- `K8S012` — Plaintext Secret Stored in ConfigMap Key '<value>'
+
+---
+
+## 14. TLS & X.509 Cert Studio (Marketplace #36844)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36844-tls--x-509-cert-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/tls-cert-studio.html
+- **Category:** Security & Auth
+- **Plugin ID:** `com.craftcamp.certstudio`
+- **Product Code:** `PCERTSTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.pem`, `*.crt`, `*.cer`, `*.der`, `*.p12`, `*.pfx`, `*.jks`, `*.csr`, `*.key (metadata only)`
+- **Overview:** TLS & X.509 Cert Studio is a pure-JVM offline certificate inspector, 12-rule X.509 security auditor, live TLS handshake prober, and local dev CA/SAN generator for every JetBrains IDE (IntelliJ IDEA Community & Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover) — zero openssl or keytool binaries required.
+
+### Free Tier Capabilities
+
+- Offline X.509 & Keystore Inspector: Parses .pem, .crt, .cer, .der, .p12/.pfx (PKCS#12), .jks, and multi-cert PEM chains — showing Subject/Issuer DN, Serial, NotBefore/NotAfter countdown, SANs (DNS/IP/URI/Email), KeyUsage/ExtendedKeyUsage, BasicConstraints, SHA-256/SHA-1 fingerprints, SPKI pin (pin-sha256), and public key algorithm/bits (RSA, EC, Ed25519).
+- Workspace Certificate Expiry Scanner: Discovers every certificate, keystore, and key file in your project with live expiry badges (Expired, <14d Critical, <30d Warning, Healthy) and click-to-jump navigation.
+- 12-Rule Certificate Security Auditor: Detects expired or expiring-soon certs, weak RSA/EC key sizes, deprecated SHA-1/MD5 signatures, missing SANs (CN-only), over-broad wildcards, self-signed leaf certs, broken chain ordering, leaf certs marked CA:TRUE, missing serverAuth/clientAuth EKU, validity >398 days (CA/B Forum limit), and private keys committed in your repository.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Live TLS Handshake & SNI Endpoint Probe: Connects to any host:port with SNI to inspect negotiated TLS 1.2/1.3 version, cipher suite, ALPN protocol, full peer certificate chain, hostname SAN match, and chain expiry countdown.
+- Certificate Renewal Diff & mTLS Validator: Compares old vs new certificates (SAN additions/removals, key rotation & SPKI pin changes, issuer changes, EKU drift) and verifies server/client mTLS trust compatibility.
+- Pure-JDK Local Dev CA & Leaf Cert Generator: Generates self-signed dev Root CAs and SAN-enabled leaf certificates in PEM and PKCS#12 (.p12) formats for local HTTPS and mTLS testing — no external binaries needed.
+- Audit & Inventory Report Export: Export workspace certificate inventory and security audit findings to Markdown, JSON, and CSV.
+
+### Rule & Check Catalog (12 Identifiers)
+
+- `TLS012` — Private key committed in repository
+- `TLS001` — Certificate expired
+- `TLS002` — Certificate expires in <14 days
+- `TLS003` — Weak public key size (<value> <value>-bit)
+- `TLS004` — Deprecated signature algorithm (<value>)
+- `TLS005` — Missing Subject Alternative Name (CN-only)
+- `TLS006` — Over-broad wildcard SAN scope
+- `TLS007` — Self-signed leaf certificate
+- `TLS009` — Leaf certificate marked BasicConstraints CA:TRUE
+- `TLS010` — Missing serverAuth/clientAuth Extended Key Usage
+- `TLS011` — Leaf validity exceeds 398-day CA/B Forum limit
+- `TLS008` — Broken certificate chain order (CA before leaf)
+
+---
+
+## 15. Terraform & HCL Guard (Marketplace #36846)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/terraform-hcl-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.terraformguard`
+- **Product Code:** `PTERRAFORMGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.tf`, `*.tfvars`, `*.tfvars.json`, `*.hcl`, `terragrunt.hcl`, `versions.tf`
+- **Overview:** Terraform & HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git plan-risk diffs to every JetBrains IDE (including Community Editions) — with zero terraform, tofu, or tflint binary required.
+
+### Free Tier Capabilities
+
+- Native HCL2 Parser & Workspace Explorer: Parses .tf, .tfvars, and .hcl files (nested blocks, heredocs, maps/lists, comments) into a searchable resource, module, variable, output, and provider tree with exact 1-based click-to-line navigation.
+- 15-Rule Cloud IaC Security & Reliability Linter (AWS, GCP & Azure): Flags public S3/GCS buckets and missing aws_s3_bucket_public_access_block, unencrypted RDS/EBS/S3/GCS storage, 0.0.0.0/0 ingress on SSH/RDP/DB ports (22/3389/5432/3306/6379/27017), wildcard IAM policies (Action: "*" / Resource: "*"), hardcoded secrets in .tf/.tfvars, unpinned provider/module versions, missing prevent_destroy on stateful DB/KMS resources, unencrypted state backends, HTTP-only ALB/CloudFront listeners, IMDSv1 on EC2/LaunchTemplates, permissive GCP firewalls, and insecure Azure Storage/NSG rules.
+- Variable & Output Usage Validator: Catches undeclared var.* references, unused variables, missing sensitive = true on secret variables/outputs, and missing type/description metadata.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Multi-Environment .tfvars Drift Matrix: Compares dev.tfvars, staging.tfvars, and prod.tfvars side-by-side to catch missing keys, type mismatches, production instance-size/replica regressions, and unmasked sensitive defaults.
+- Resource Dependency & Blast-Radius Graph: Builds the full resource/data/module/local reference DAG, detects cycles and orphan resources, and previews transitive destructive blast radius before applying changes.
+- Semantic Git Breaking-Change & Security-Regression Diff: Static terraform plan-style risk diff against any Git branch/commit catching resource removals/renames without moved {} blocks, force-replacement attribute edits, and security downgrades — with Markdown, JSON, and SARIF 2.1.0 report export.
+- Hardened HCL Snippet & moved {} Refactor Generator: Generates copy-ready hardened HCL blocks and exact moved {} refactoring blocks in one click.
+
+### Rule & Check Catalog (25 Identifiers)
+
+- `DIFF003` — New security regression (<value>): <value>
+- `DIFF004` — New required variable '<value>' (no default)
+- `DIFF001` — Removed or renamed resources without `moved {}`
+- `DIFF002` — Force-replacement attribute edits on existing resources
+- `DIFF000`
+- `TF001` — Public S3 bucket ACL ('<value>')
+- `TF002` — Unencrypted S3 bucket
+- `TF003` — Open 0.0.0.0/0 ingress on <value>
+- `TF004` — Wildcard IAM policy (actions='*' & resources='*')
+- `TF005` — Hardcoded secret in '<value>'
+- `TF006` — Unpinned provider '<value>'
+- `TF008` — Unencrypted S3 Terraform state backend
+- `TF007` — Missing lifecycle.prevent_destroy on stateful resource
+- `TF009` — Unencrypted HTTP-only ALB listener
+- `TF010` — EC2 IMDSv1 allowed (SSRF credential theft risk)
+- `TF011` — GCP firewall open 0.0.0.0/0 on ${exposedPorts.joinToString(
+- `TF012` — GCS bucket missing uniform_bucket_level_access
+- `TF013` — Insecure Azure Storage Account settings
+- `TF014` — Undeclared variable 'var.<value>'
+- `TF015` — Unused variable '<value>'
+- `DRIFT001` — Missing .tfvars key '<value>'
+- `DRIFT002` — Type mismatch for '<value>' across environments
+- `DRIFT004` — Plaintext secret in <value> .tfvars ('<value>')
+- `DRIFT005` — Undeclared .tfvars key '<value>'
+- `DRIFT003` — Prod instance size regression on '<value>'
+
+---
+
+## 16. Regex & Glob Pattern Studio (Marketplace #36847)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36847-regex--glob-pattern-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/regex-glob-studio.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.regexstudio`
+- **Product Code:** `PREGEXSTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `.gitignore`, `.dockerignore`, `.eslintignore`, `.npmignore`, `CODEOWNERS`, `PCRE/Java/JS/Python/RE2 regex literals`
+- **Overview:** Regex & Glob Pattern Studio is an offline, zero-dependency in-IDE workbench for testing, explaining, auditing, and translating Regular Expressions and Glob/Ignore rules (.gitignore, .dockerignore, .eslintignore, CODEOWNERS) across every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- Interactive Multi-Flavor Regex & Glob Workbench: Live capture-group tables, named groups, match offsets, replacement preview, plain-English AST token explainer, and full .gitignore / .dockerignore / .eslintignore / CODEOWNERS / glob path evaluation with winning-rule line tracing.
+- Workspace Regex & Ignore-File Scanner: Discovers regex literals (Kotlin, Java, JS/TS, Python, Go) and ignore/ownership rule files across the project with click-to-jump navigation and live workspace path testing.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Static & Bounded-Runtime ReDoS (Catastrophic Backtracking) Auditor: Detects nested quantifiers (a+)+, overlapping alternations (a|aa)+, greedy star-in-loop, unbounded backreferences, and polynomial .*.* traps; synthesizes adversarial witness strings and benchmarks them safely inside a step-limited, hang-proof harness.
+- Cross-Flavor Regex Translator & Portability Checker: Translates and audits compatibility across Java/Kotlin, JavaScript, Python, Go RE2, and Rust regex, flagging unsupported lookbehind, atomic groups, possessive quantifiers, backreferences, and Unicode properties.
+- Multi-Pattern Test Suite Runner, Diff, Codegen & Export: Runs must-match / must-not-match / expected-capture suites, compares before/after patterns (regression + ReDoS delta), generates escaped Kotlin/Java/TypeScript/Python/Go literals, and exports Markdown or JSON audit reports.
+
+### Rule & Check Catalog (8 Identifiers)
+
+- `NO-LOOKAHEAD` — <value> is a linear-time engine and does not support lookahead assertions
+- `NO-LOOKBEHIND` — <value> does not support lookbehind assertions
+- `PY-VAR-LOOKBEHIND` — Python stdlib 're' requires fixed-width lookbehind patterns (use the third-party 'regex' library or rewrite)
+- `NO-ATOMIC-GROUP` — <value> does not support atomic groups '(?>...)'
+- `NO-POSSESSIVE` — <value> does not support possessive quantifiers (*+, ++, ?+, {m,n}+)
+- `NO-BACKREFERENCE` — <value> does not support backreferences (guarantees O(n) linear-time matching)
+- `PY-NO-UNICODE-PROP` — Python stdlib 're' does not support \\p{...} Unicode property escapes (requires third-party 'regex' module)
+- `JS-NO-ABS-ANCHOR` — JavaScript RegExp does not support \\A, \\Z, or \\z anchors; use ^ / $ without /m
+
+---
+
+## 17. JSON Schema & Payload Studio (Marketplace #36851)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36851-json-schema--payload-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/json-schema-studio.html
+- **Category:** API & Contracts
+- **Plugin ID:** `com.craftcamp.jsonschemastudio`
+- **Product Code:** `PGNJSONSCHEMA`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.schema.json`, `*schema*.json`, `*.json (JSON Schema Draft-07 / 2019-09 / 2020-12)`
+- **Overview:** JSON Schema & Payload Studio is a pure-JVM, offline-first JSON Schema Draft 2020-12 & Draft-07 validator, workspace explorer, schema inferrer, JSONPath/JSON Pointer evaluator, breaking-change auditor, deterministic mock generator, and multi-language type generator across every JetBrains IDE (including Community Editions) — with zero external CLIs required.
+
+### Free Tier Capabilities
+
+- JSON, YAML & TOML Workspace Explorer: Discover schemas and payloads across your workspace with Draft detection and double-click jump-to-line navigation.
+- JSON Schema Draft 2020-12 & Draft-07 Validator: Validate types, required, enum, const, string format (email, uuid, uri, date, date-time, ipv4, ipv6, hostname), numeric bounds, regex pattern, oneOf/anyOf/allOf/not/if-then-else, local $ref/$defs/definitions, nested objects, and tuple/typed arrays with exact RFC 6901 JSON Pointer error paths and line numbers.
+- Schema Inference from Sample Payloads: Infer clean Draft 2020-12 or Draft-07 JSON Schemas from sample JSON, YAML, or TOML payloads with automatic format detection and required-field analysis.
+- Interactive JSONPath & JSON Pointer Evaluator: Query payloads using RFC 6901 JSON Pointers or JSONPath expressions (wildcards, slices, recursive descent .., and filter predicates [?(@.price < 50)]).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Semantic JSON Schema Breaking-Change Diff: Compare schemas file-to-file or against real git HEAD to catch tightened numeric/string/array constraints, removed enum values, newly required fields, type narrowing, and additionalProperties: false regressions.
+- Deterministic Realistic Mock Payload Generator: Generate reproducible, schema-compliant realistic mock JSON payloads from any JSON Schema using a configurable seed.
+- Multi-Language Type Codegen: Generate TypeScript interfaces + Zod schemas, Kotlin @Serializable data classes, Go structs with json tags, and Python Pydantic v2 BaseModel classes in one click.
+- SARIF 2.1.0, Markdown & JSON Report Export: Export validation and breaking-change audit reports for CI/CD pipelines and PR reviews.
+
+### Rule & Check Catalog (6 Identifiers)
+
+- `JSS-FALSE` — Value is disallowed by boolean `false` schema
+- `JSS-REF` — Unresolvable schema \<value> '<value>'
+- `JSS-TYPE` — Expected type ${allowedTypes.joinToString(
+- `JSS-CONST` — Value must equal const <value>
+- `JSS-ENUM` — Value <value> is not in allowed enum [<value>]
+- `JSS-PROPNAMES` — Property name '<value>' invalid: <value>
+
+---
+
+## 18. CSV & Tabular Data Studio (Marketplace #36848)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36848-csv--tabular-data-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/csv-data-studio.html
+- **Category:** Observability & Data
+- **Plugin ID:** `com.craftcamp.csvstudio`
+- **Product Code:** `PCSVDATASTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.csv`, `*.tsv`, `*.psv`, `*.dsv`, `*.jsonl`, `*.ndjson`
+- **Overview:** CSV & Tabular Data Studio is a pure-JVM offline tabular workbench, column data profiler, semantic diff engine, data-quality contract linter, deterministic PII scrubber, and SQL/JSON/Markdown/HTML exporter for every JetBrains IDE (IntelliJ IDEA Community & Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover).
+
+### Free Tier Capabilities
+
+- RFC 4180 Streaming CSV/TSV & JSONL/NDJSON Explorer: Auto-detects comma, tab, semicolon, and pipe delimiters, UTF-8 BOM, and quote characters; discovers tabular data files across your workspace.
+- Interactive Tabular Grid: Instant multi-column filtering (contains, equals, regex, numeric comparisons, empty checks), type-aware multi-column sorting, and full-table search.
+- Column Data Profiler: Computes inferred column types, row counts, null/empty percentages, distinct counts, min/max/mean/p50/p95 statistics, top-5 most frequent values, and detects malformed rows with exact line numbers.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Primary-Key Semantic CSV/JSONL Diff: Compares datasets by primary key to highlight added/removed rows, cell-level deltas, column renames/removals, and inferred type drift.
+- Schema & Data-Quality Contract Linter: Validates duplicate primary keys, broken foreign keys, allowed enum values, regex patterns, numeric ranges, required columns, and inconsistent column counts.
+- Deterministic PII Scrubber & Anonymizer: Detects and deterministically masks or tokenizes emails, phone numbers, SSNs, Luhn-verified credit cards, IP addresses, and JWT/API keys into .sanitized.csv files while preserving referential joins.
+- SQL DDL & Multi-Format Export: Generates dialect-aware SQL CREATE TABLE DDL with batched INSERT statements (PostgreSQL, MySQL, SQLite) plus JSON, Markdown, and HTML exports.
+
+### Rule & Check Catalog (8 Identifiers)
+
+- `DQ002` — Required column '<value>' is missing from header
+- `DQ003` — Required column '<value>' is empty
+- `DQ007` — Value '<value>' does not match expected type <value>
+- `DQ005` — Value '<value>' is not in allowed enum ${allowedSet.joinToString(
+- `DQ004` — Broken foreign key '<value>' not found in reference set (${rule.foreignKeyRefColumn ?
+- `DQ006` — Value '<value>' does not match regex /<value>/
+- `DQ008` — Parser-detected malformed rows & inconsistent column counts
+- `DQ001` — Primary key uniqueness & non-null checks
+
+---
+
+## 19. Nginx & Caddy Config Guard (Marketplace #36849)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/nginx-caddy-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.nginxguard`
+- **Product Code:** `PNGINXGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `nginx.conf`, `*.nginx`, `sites-available/*`, `conf.d/*.conf`, `Caddyfile`, `*.caddy`
+- **Overview:** Nginx & Caddy Config Guard brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change diffs, and hardened config generation to every JetBrains IDE (including Community Editions) — with zero nginx or caddy binary required.
+
+### Free Tier Capabilities
+
+- Native Nginx & Caddy Parser & Workspace Explorer: Pure-JVM recursive-descent parser for nginx.conf, *.conf, sites-enabled/*, Caddyfile, and *.caddy into a searchable server, site, upstream, and location tree with exact 1-based click-to-line navigation.
+- 16-Rule Reverse-Proxy Security & Performance Linter (NGX001–NGX016): Catches off-by-slash alias path traversal, server_tokens on, weak TLSv1/TLSv1.1 protocols & ciphers, missing HSTS/X-Frame-Options/X-Content-Type-Options/CSP headers, add_header inheritance drop inside location blocks, wildcard CORS with credentials, proxy_pass SSRF / unvalidated $host, missing proxy timeouts/buffering, autoindex on, exposed .git/.env dotfiles, HTTP-only listeners without HTTPS redirect, missing client_max_body_size / rate-limit zones, merge_slashes off, missing gzip/brotli compression, unreachable or unused upstream blocks, and Caddy insecure tls internal, disabled auto-HTTPS, or open file_server browse.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Exact Nginx & Caddy URL Route & Location Precedence Simulator: Evaluates true Nginx precedence (= → ^~ → regex ~/~* in declaration order → longest prefix) and Caddy site/matcher routing, showing the winning block, step-by-step evaluation trace, effective headers with add_header inheritance loss warnings, resolved upstream target, and rewrite/redirect loop detection.
+- Git & File Semantic Breaking-Change & Security-Regression Diff: Diffs against any Git ref or baseline file to catch removed hosts/routes, lowered TLS or security-header posture, upstream target changes, and newly introduced high/critical findings.
+- Hardened Reverse-Proxy & Security-Headers Generator + Exports: One-click hardened Nginx & Caddy reverse-proxy templates and remediation snippets, plus Markdown, JSON, and SARIF 2.1.0 report export.
+
+### Rule & Check Catalog (23 Identifiers)
+
+- `DIFF002` — New security regression (<value>): <value>
+- `DIFF001` — Removed Nginx server block '<value>'
+- `DIFF004` — Removed listen directive 'listen <value>'
+- `DIFF003` — Changed proxy_pass target (<value> -> <value>)
+- `NGX015` — Unreachable upstream '<value>' has no active servers
+- `PARSE` — Nginx syntax error
+- `NGX002` — Missing 'server_tokens off' (version disclosure)
+- `NGX011` — HTTP-only listener on port 80 without HTTPS redirect
+- `NGX004` — Missing security response headers (${missing.joinToString(
+- `NGX010` — Missing .git/.env dotfile access block
+- `NGX012` — Unlimited request body size ('client_max_body_size 0')
+- `NGX014` — Missing gzip/brotli response compression
+- `NGX001` — Off-by-slash 'alias' path traversal vulnerability
+- `NGX005` — 'add_header' in location drops <value> inherited parent header(s)
+- `NGX007` — SSRF / unvalidated dynamic host in 'proxy_pass' (<value>)
+- `NGX008` — Missing proxy timeout directives (${missingT.joinToString(
+- `NGX003` — Weak TLS protocol(s) enabled: ${weak.joinToString(
+- `NGX009` — 'autoindex on' enables directory listing
+- `NGX013` — 'merge_slashes off' allows path-normalization ACL bypass
+- `NGX006` — Wildcard/reflected CORS origin with Access-Control-Allow-Credentials: true
+- `NGX016` — Caddy Automatic HTTPS weakened ('auto_https <value>')
+- `BLUEPRINT-NGINX` — Hardened Nginx Reverse-Proxy & Security Headers Template
+- `BLUEPRINT-CADDY` — Hardened Caddyfile Reverse-Proxy & Security Headers Template
+
+---
+
+## 20. License & SBOM Supply Guard (Marketplace #36850)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36850-license--sbom-supply-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/sbom-license-guard.html
+- **Category:** Security & Auth
+- **Plugin ID:** `com.craftcamp.sbomguard`
+- **Product Code:** `PSBOMGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `bom.json`, `*.cdx.json`, `*.cdx.xml (CycloneDX)`, `*.spdx.json`, `*.spdx (SPDX 2.3)`, `package-lock.json`, `yarn.lock`, `pnpm-lock.yaml`, `Cargo.lock`, `go.sum`, `poetry.lock`, `gradle.lockfile`
+- **Overview:** License & SBOM Supply Guard is an offline, zero-CLI, pure-JVM supply-chain security, SPDX license compliance, and SBOM auditing studio for every JetBrains IDE (including Community Editions).
+
+### Free Tier Capabilities
+
+- Multi-Ecosystem Manifest & Lockfile Explorer: Parses package.json, package-lock.json, pnpm-lock.yaml, requirements.txt, pyproject.toml, go.mod, Cargo.lock, pom.xml, build.gradle / build.gradle.kts, CycloneDX JSON, and SPDX JSON into an interactive workspace dependency & SPDX license tree with exact line numbers and jump-to-source navigation.
+- SPDX License Risk Classifier: Evaluates simple and compound SPDX expressions (AND / OR / WITH) into Permissive (MIT, Apache-2.0, BSD, ISC), Weak Copyleft (LGPL, MPL, EPL), Strong Copyleft (GPL, AGPL), Non-OSI / Source-Available (SSPL, BSL/BUSL, Commons-Clause), and Unknown / Unlicensed tiers.
+- 12-Rule Supply-Chain & License Policy Linter (SBOM001–SBOM012): Flags strong copyleft, source-available/AGPL/SSPL, missing/unknown licenses, unpinned wildcards/latest/floating ranges, direct Git/HTTP tarball dependencies, missing lockfile integrity hashes, duplicate conflicting package versions, risky package.json install scripts, insecure http:// URLs, deprecated markers, missing lockfiles, and dual-license or custom policy conflicts.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- CycloneDX 1.5 & SPDX 2.3 JSON SBOM Generator: Produces spec-compliant JSON SBOMs with valid pkg: PURLs, component hashes, SPDX license expressions, and dependency relationships.
+- Git & File Lockfile Dependency Diff: Compares manifests and lockfiles against any Git ref or baseline file to detect added, removed, and major-bumped packages, newly introduced copyleft/source-available/unknown licenses, and integrity hash changes.
+- Compliance & Attribution Exporter: Generates THIRD_PARTY_NOTICES.txt, SARIF 2.1.0, Markdown, and CSV compliance audit reports offline.
+
+### Rule & Check Catalog (12 Identifiers)
+
+- `SBOM003` — Missing or unknown project license
+- `SBOM008` — Risky npm lifecycle script (<value>)
+- `SBOM009` — Insecure cleartext http:// <value> URL
+- `SBOM001` — Strong copyleft license (<value>)
+- `SBOM002` — Source-available / network-copyleft license (<value>)
+- `SBOM005` — Direct Git or remote tarball dependency
+- `SBOM004` — Unpinned or floating version spec (${dep.version.ifBlank {
+- `SBOM006` — Missing cryptographic integrity hash
+- `SBOM010` — Deprecated or unmaintained dependency
+- `SBOM007` — Duplicate conflicting versions (${distinctVersions.joinToString(
+- `SBOM011` — Missing lockfile for <value>
+- `SBOM012` — Incompatible compound license (<value>)
+
+---
+
+## 21. Secrets & Entropy Guard (Marketplace #36852)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36852-secrets--entropy-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/secrets-entropy-guard.html
+- **Category:** Security & Auth
+- **Plugin ID:** `com.craftcamp.secretsguard`
+- **Product Code:** `PSECRETSGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `All text source & config files (*.env, *.yml, *.yaml, *.json, *.tf, *.properties, *.kt, *.java, *.ts, *.js, *.py, *.go, *.rs, *.sh, *.xml)`
+- **Overview:** Secrets & Entropy Guard brings fast, 100% offline secret scanning, Shannon entropy analysis, Git history secret archaeology, automated env-var redaction diffs, CI secret-gate generation, and SARIF 2.1.0 security reporting to every JetBrains IDE — with zero external binaries or cloud uploads.
+
+### Free Tier Capabilities
+
+- 35+ High-Precision Secret & Credential Detector: Offline workspace scanner detecting AWS Access/Secret/Session keys, GCP Service Account JSON & API keys, Azure Storage/SAS/PAT/Client secrets, GitHub & GitLab tokens, Stripe live/test/webhook keys, Slack tokens & webhooks, OpenAI/Anthropic/HuggingFace API keys, Twilio/SendGrid/Mailgun keys, PostgreSQL/MySQL/MongoDB/Redis URIs with embedded passwords, PEM private keys, JWTs, npm/PyPI/Discord/Vault/Shopify/Cloudflare/DigitalOcean/Datadog/Linear/Notion/Supabase keys, and generic high-entropy secrets — with full .gitignore and .secretsignore support and double-click jump-to-line navigation.
+- Shannon Entropy & Contextual False-Positive Filter: Measures bits-per-character entropy near credential identifiers while automatically filtering example/placeholder values, UUIDs, commit SHAs, checksums, and base64 images, complete with 0–100 / A–F security scoring and masked previews.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Git History Secret Archaeology: Safely inspects recent Git commit history via git log -p to uncover leaked secrets even after deletion, reporting commit SHA, author, timestamp, file path, line, and whether the secret is still live in HEAD.
+- Auto-Redaction Patch & CI Secret-Gate Generator: Generates clean unified diffs replacing hardcoded secrets with process.env.*, System.getenv(...), os.environ[...], os.Getenv(...), or ${VAR} plus deduplicated .env.example entries, along with ready-to-commit .pre-commit-config.yaml and GitHub Actions secret-gate workflows.
+- SARIF 2.1.0, Markdown & JSON Security Reports + Rotation Checklists: Exports masked audit reports for GitHub Code Scanning and compliance reviews, paired with provider-specific remediation and key-rotation checklists.
+
+### Rule & Check Catalog (40 Identifiers)
+
+- `SEC001` — AWS Access Key ID
+- `SEC002` — AWS Secret Access Key
+- `SEC003` — AWS Session Token
+- `SEC004` — AWS MWS Auth Token
+- `SEC006` — Google / GCP API Key
+- `SEC007` — Google OAuth Client Secret
+- `SEC008` — Azure Storage Account Key
+- `SEC009` — Azure Shared Access Signature (SAS) Token
+- `SEC010` — Azure DevOps Personal Access Token (PAT)
+- `SEC011` — Azure Client / Service Principal Secret
+- `SEC012` — GitHub Personal Access Token (Classic)
+- `SEC013` — GitHub Fine-Grained Personal Access Token
+- `SEC014` — GitHub OAuth / App / Refresh Token
+- `SEC015` — GitLab Access / Runner / Deploy Token
+- `SEC016` — Stripe Live Secret / Restricted API Key
+- `SEC017` — Stripe Test Key / Webhook Signing Secret
+- `SEC018` — Slack API / Bot / App Token
+- `SEC019` — Slack Incoming Webhook URL
+- `SEC020` — OpenAI API Key
+- `SEC021` — Anthropic API Key
+- `SEC022` — HuggingFace Access Token
+- `SEC023` — Twilio API Key / Auth Secret
+- `SEC024` — SendGrid API Key
+- `SEC025` — Mailgun Private API Key
+- `SEC026` — PostgreSQL URI with Embedded Password
+- `SEC027` — MySQL / MariaDB URI with Embedded Password
+- `SEC028` — MongoDB URI with Embedded Password
+- `SEC029` — Redis URI with Embedded Password
+- `SEC030` — PEM Private Key Block
+- `SEC031` — Hardcoded JSON Web Token (JWT)
+- `SEC032` — npm Access / Automation Token
+- `SEC033` — PyPI API Token
+- `SEC034` — Discord Webhook Secret URL
+- `SEC035` — HashiCorp Vault Token
+- `SEC036` — Shopify Access / Private App Token
+- `SEC037` — Cloudflare API Token / Origin CA Key
+- `SEC038` — DigitalOcean Personal / OAuth Token
+- `SEC039` — SaaS API Key (Linear / Notion / New Relic / Supabase)
+- `SEC099`
+- `SEC005`
+
+---
+
+## 22. IAM & RBAC Policy Guard (Marketplace #36853)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36853-iam--rbac-policy-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/iam-rbac-guard.html
+- **Category:** Security & Auth
+- **Plugin ID:** `com.craftcamp.iamguard`
+- **Product Code:** `PIAMRBACGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `iam-*.json (AWS IAM Policy, SCP, Trust Policy)`, `*.tf (aws_iam_policy_document)`, `gcp-iam*.yaml`, `azure-rbac*.json`, `k8s-rbac*.yaml (Role, ClusterRole, RoleBinding)`
+- **Overview:** IAM & RBAC Policy Guard brings offline least-privilege auditing, privilege-escalation detection, interactive AWS IAM & Kubernetes RBAC access simulation, semantic Git escalation diffs, and scoped policy minimization to every JetBrains IDE (including Community Editions) — pure-JVM with zero cloud CLI or external binaries required.
+
+### Free Tier Capabilities
+
+- Multi-Cloud IAM & K8s RBAC Parser & Workspace Explorer: Pure-JVM offline parser for AWS IAM JSON policies (standalone, CloudFormation PolicyDocument, Terraform aws_iam_policy_document & inline JSON), Kubernetes RBAC YAML (Role, ClusterRole, RoleBinding, ClusterRoleBinding), and Azure/GCP IAM JSON role definitions with exact 1-based click-to-line navigation.
+- 16-Rule Least-Privilege & Privilege-Escalation Linter (IAM001–IAM016): Detects wildcard *:* admin, iam:PassRole + compute/Lambda escalation paths, iam:CreateAccessKey/PutUserPolicy/AttachRolePolicy escalation, public Principal: "*" without Condition, NotAction/NotResource with Allow, s3:*/kms:* on *, sts:AssumeRole trust without ExternalId or SourceArn, missing MFA conditions on sensitive actions, K8s cluster-admin bindings, wildcard secrets access, pods/exec/pods/attach/nodes/proxy, escalate/bind/impersonate verbs, wildcard verbs/resources/apiGroups, default ServiceAccount or system:anonymous/system:unauthenticated bindings, duplicate/unreferenced statements or shadowed Deny, and overbroad Azure/GCP owner/wildcard actions with a 0–100 security score.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Effective Permission & Access Simulator: Evaluates (principal, action, resource, condition context) across loaded AWS IAM or Kubernetes RBAC policies to compute EXPLICIT_DENY, ALLOW, or IMPLICIT_DENY with exact statement trace and line numbers.
+- Git & File Semantic Privilege-Escalation Diff: Diffs against any Git ref or baseline file to catch newly broadened actions/resources/wildcards, removed Deny statements or Condition guards, and newly introduced escalation paths.
+- Least-Privilege Policy Minimizer & Compliance Exports: Scoped rewrite generator for AWS IAM, Kubernetes RBAC, Azure, and GCP policies plus SARIF 2.1.0, Markdown, and JSON compliance audit report export.
+
+### Rule & Check Catalog (22 Identifiers)
+
+- `IAM015` — Duplicate IAM statement (<value> duplicates <value>)
+- `IAM001` — Wildcard admin permissions (${wildcardAdminActions.joinToString(
+- `IAM002` — Privilege escalation via iam:PassRole
+- `IAM003` — IAM privilege-escalation action (${directEsc.take(3).joinToString(
+- `IAM004` — Public Principal '*' without Condition
+- `IAM005` — <value> used with Effect: Allow
+- `IAM006` — Overbroad service wildcard (${broadWildcards.take(3).joinToString(
+- `IAM007` — sts:AssumeRole trust missing ExternalId or SourceArn
+- `IAM008` — Missing MFA condition on sensitive action (${sensitiveMatched.take(2).joinToString(
+- `IAM010` — Wildcard Kubernetes secrets access (${secretReadVerbs.joinToString(
+- `IAM011` — Container exec/attach/node proxy access (${execResources.joinToString(
+- `IAM012` — Kubernetes RBAC privilege-escalation verb (${escVerbs.joinToString(
+- `IAM013` — Kubernetes RBAC wildcard '*' in ${wildcardFields.joinToString(
+- `IAM009` — Binding grants cluster-admin superuser role
+- `IAM016` — Overbroad Azure role actions (${riskyActions.take(3).joinToString(
+- `IAM014` — default ServiceAccount or system:anonymous / system:unauthenticated
+- `DIFF002` — Explicit Deny statement removed (${bd.sid ?
+- `DIFF004` — Principal widened to public '*'
+- `DIFF001` — Broadened K8s RBAC permissions on <value>/<value>
+- `DIFF003`
+- `BLUEPRINT-AWS` — Least-Privilege AWS IAM Blueprint (Score 100/A)
+- `BLUEPRINT-K8S` — Least-Privilege Kubernetes RBAC Blueprint (Score 100/A)
+
+---
+
+## 23. Makefile & Taskfile Studio (Marketplace #36854)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36854-makefile--taskfile-studio
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/makefile-task-studio.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.taskstudio`
+- **Product Code:** `PTASKFILESTUDIO`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `Makefile`, `*.mk`, `justfile`, `Justfile`, `Taskfile.yml`, `Taskfile.yaml`, `package.json (scripts)`, `pyproject.toml (scripts)`
+- **Overview:** Makefile & Taskfile Studio delivers unified offline build-script exploration, 14-rule quality & security linting, interactive DAG parallel-stage execution simulation, cross-format translation, and semantic Git breaking-change diffs for Makefile, Taskfile.yml, justfile, and package.json scripts across every JetBrains IDE — 100% pure-JVM with zero external binaries.
+
+### Free Tier Capabilities
+
+- Unified Multi-Format Build Explorer: Pure-JVM offline parser for Makefile/*.mk, Taskfile.yml/Taskfile.yaml (go-task), justfile/.justfile, and package.json scripts with target/task tree, resolved variables, prerequisite lists, and 1-based click-to-line navigation.
+- 14-Rule Build-Script & Task Quality Linter (MK001–MK014) + 0–100 Health Score: Catches space-indented Makefile recipes instead of tabs, missing .PHONY declarations, circular dependencies, undefined prerequisites, undefined variable references, duplicate targets, unsafe unquoted rm -rf $VAR shell expansions, missing .SHELLFLAGS / set -euo pipefail, recursive = vs := $(shell ...) performance traps, hardcoded absolute machine paths, hardcoded secrets/tokens, missing .DEFAULT_GOAL / help target, invalid Taskfile v3 structure, and cross-platform portability hazards such as GNU-only sed -i.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive DAG Execution Plan & Parallel-Stage Simulator: Select any target to compute exact topological execution order, parallelizable dependency stages, transitive prerequisite chain, expanded variable values and recipes, and cycle diagnostics.
+- Cross-Format Build Translator: Cleanly converts parsed tasks between Makefile, Taskfile.yml (v3), justfile, and package.json scripts.
+- Semantic Git Breaking-Change Diff & Multi-Format Export: Diffs against Git refs (HEAD, HEAD~1, main) or baseline files to detect removed/renamed targets, prerequisite graph mutations, default-goal changes, and new CRITICAL/HIGH lint regressions, plus Mermaid/DOT DAG, Markdown Runbook, JSON, and SARIF 2.1.0 export.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `MK001` — Space-indented Makefile recipe instead of tab
+- `MK002` — Missing .PHONY declaration for non-file target '<value>'
+- `MK003` — Circular target dependency: <value>
+- `MK004` — Undefined prerequisite target '<value>'
+- `MK006` — Duplicate target definition '<value>'
+- `MK007` — Unsafe unquoted `rm -rf` shell expansion hazard
+- `MK009` — Recursive `=` with `\$(shell ...)` re-executes on every reference
+- `MK010` — Hardcoded machine-specific path '<value>'
+- `MK013` — Invalid Taskfile deps/cmds definition in '<value>'
+- `MK014` — Cross-platform portability hazard in '<value>'
+- `MK005` — Undefined variable reference '\$(<value>)'
+- `MK008` — Missing `.SHELLFLAGS` / `set -euo pipefail` in multi-line recipe '<value>'
+- `MK011` — Hardcoded secret or token in variable '<value>'
+- `MK012` — Missing explicit default goal / self-documenting `help` target
+- `DIFF001` — Removed target '<value>' (build file deleted)
+- `DIFF002` — Renamed target '<value>' -> '<value>'
+- `DIFF003` — Changed prerequisite graph for '<value>'
+- `DIFF004` — Default goal changed: '${baseDefault ?
+- `DIFF005` — New <value> lint regression (<value>): <value>
+
+---
+
+## 24. i18n & Locale Key Guard (Marketplace #36856)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36856-i18n--locale-key-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/i18n-locale-guard.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.i18nguard`
+- **Product Code:** `PLOCALEKEYGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `locales/**/*.json`, `i18n/**/*.json`, `*.properties (Java ResourceBundle)`, `*.po`, `*.pot (GNU gettext)`, `*.arb (Flutter)`, `strings.xml (Android)`, `*.xlf`, `*.xliff`, `*.yaml`
+- **Overview:** i18n & Locale Key Guard brings offline multi-format localization catalog auditing, 12-rule ICU & translation quality linting, codebase dead/missing key scanning, semantic Git coverage & placeholder diffs, and canonical stub/XLIFF/CSV/SARIF export to every JetBrains IDE (including Community Editions) — pure-JVM with zero external binaries.
+
+### Free Tier Capabilities
+
+- Multi-Format Locale Catalog Parser & Matrix Explorer: Pure-JVM offline parser for JSON (flat & nested i18next / react-intl / Next.js), YAML (Rails / Flutter), Java .properties, Android strings.xml, Apple .strings, and GNU .po gettext files with per-locale coverage percentages and exact 1-based click-to-line navigation.
+- 12-Rule Localization & ICU Quality Linter (I18N001–I18N012): Catches missing keys vs base locale, extra/orphan keys, ICU/Handlebars/printf placeholder mismatches ({name}, {{count}}, %s, %1$d), broken/unbalanced ICU MessageFormat braces & plural/select syntax, empty values, suspected untranslated copies, mismatched HTML/XML tags, duplicate keys in the same file, key naming convention drift, leading/trailing whitespace & newline mismatches, RTL/BiDi control-char hazards, and invalid BCP-47 locale tags with a 0–100 coverage & quality score.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Codebase Usage & Dead/Missing Key Scanner: Scans .ts, .tsx, .js, .jsx, .kt, .java, .py, .go, .vue, and .svelte files for t(...), $t(...), i18n.t(...), formatMessage({ id: ... }), R.string.*, and getString(...) to detect missing-in-catalog runtime bugs and unused dead keys.
+- Semantic Git Coverage & Breaking-Placeholder Diff: Diffs against HEAD or any Git ref/baseline to catch dropped translation keys, broken placeholders, and per-locale coverage regressions.
+- Auto-Sync Canonical Stub Generator & Translator Exports: Fills missing locale keys with [TODO:<locale>] stubs sorted canonically, plus XLIFF 1.2, RFC-4180 CSV translator handoff, Markdown, JSON, and SARIF 2.1.0 export.
+
+### Rule & Check Catalog (18 Identifiers)
+
+- `DIFF001` — Removed entire locale '<value>' (<value> keys)
+- `DIFF002` — Breaking base placeholder contract change on '<value>'
+- `DIFF003` — Coverage regression in '<value>': <value>% -> <value>% (-<value>%)
+- `DIFF004` — New localization quality regression (<value>): <value>
+- `USAGE001`
+- `USAGE002`
+- `I18N012` — Invalid or unrecognized BCP-47 locale tag '<value>'
+- `I18N008` — Duplicate key '<value>' in same catalog file
+- `I18N005` — Empty or whitespace-only translation value
+- `I18N004` — Broken ICU MessageFormat syntax
+- `I18N011` — RTL/bidirectional control-character hazard
+- `I18N001` — Missing translation key '<value>' in '<value>'
+- `I18N002` — Extra/orphan key '<value>' absent from base locale '<value>'
+- `I18N003` — Placeholder mismatch for '<value>' in '<value>'
+- `I18N006` — Suspected untranslated copy in '<value>'
+- `I18N007` — Mismatched HTML/XML tags for '<value>' in '<value>'
+- `I18N010` — Leading/trailing whitespace or newline mismatch
+- `I18N009` — Key naming convention drift (<value> vs <value>)
+
+---
+
+## 25. AsyncAPI & Event Guard (Marketplace #36857)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36857-asyncapi--event-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/asyncapi-event-guard.html
+- **Category:** API & Contracts
+- **Plugin ID:** `com.craftcamp.asyncapiguard`
+- **Product Code:** `PASYNCAPIGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `asyncapi.yaml`, `asyncapi.yml`, `asyncapi.json`, `*.asyncapi.yaml`, `*.asyncapi.json`
+- **Overview:** AsyncAPI & Event Guard brings fast, 100% offline event-driven contract parsing, linting, Git semantic breaking-change detection, sample envelope & test fixture generation, and SARIF 2.1.0 architecture audit reporting to every JetBrains IDE — with zero external binaries or network calls.
+
+### Free Tier Capabilities
+
+- Multi-Format Event Contract Explorer: Offline workspace parser and interactive tree for AsyncAPI 2.x/3.x (YAML/JSON), Apache Avro schemas (.avsc), CloudEvents 1.0 JSON schemas, and AWS EventBridge event pattern JSON with channel, operation, message, and schema field inspection plus exact 1-based click-to-line navigation.
+- 14-Rule Event-Driven Contract & Broker Linter (ASYNC001–ASYNC014): Detects invalid AsyncAPI versions, missing metadata, orphaned channels/messages, unresolved $ref pointers, missing payload schemas or contentType, missing correlationId/idempotency keys on command events, unversioned channel naming drift, Avro nullable unions missing default, Avro missing namespace/doc, CloudEvents missing required attributes, overly broad EventBridge wildcard patterns, duplicate IDs, deprecated operations without migration notes, and unencrypted PII/secret-like payload fields — scored 0–100 (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Semantic Breaking Event-Contract Diff (DIFF001–DIFF005): Compare working-tree contracts against any Git ref (HEAD, branches, tags) or base file to flag removed channels/operations, removed/renamed required payload fields, incompatible field type narrowing, Avro BACKWARD/FORWARD compatibility breaks, and net-new CRITICAL/HIGH lint regressions.
+- Sample Event Envelope & Contract Generator: Generates realistic JSON payloads, CloudEvents 1.0 envelopes, Kafka record headers, AWS EventBridge entries, and producer/consumer contract test fixtures from any selected message.
+- SARIF 2.1.0, Markdown & JSON Audit Export: Export architecture audit and breaking-diff reports for CI pipelines, PR reviews, and compliance documentation.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `DIFF001` — Removed channel
+- `DIFF005` — New <value> lint regression (<value>)
+- `DIFF002` — Field '<value>' was removed<value>
+- `DIFF003` — Incompatible field type change
+- `DIFF004` — Avro record full name changed
+- `ASYNC001` — Missing or invalid asyncapi version
+- `ASYNC002` — Missing info.title or info.version
+- `ASYNC003` — Channel without operations or orphaned component messages
+- `ASYNC005` — Missing payload schema or contentType
+- `ASYNC006` — Missing correlationId / idempotency key on command events
+- `ASYNC007` — Unversioned channel/topic or naming drift
+- `ASYNC004` — Unresolved <value>
+- `ASYNC010` — CloudEvents missing required attributes
+- `ASYNC011` — EventBridge overly broad wildcard pattern
+- `ASYNC012` — Duplicate message/channel/operation IDs
+- `ASYNC013` — Deprecated operations/channels/messages without migration notes
+- `ASYNC014` — PII or secret-like field names in unencrypted event payloads (all formats)
+- `ASYNC008`
+- `ASYNC009`
+
+---
+
+## 26. GitLab & Bitbucket CI Guard (Marketplace #36858)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36858-gitlab--bitbucket-ci-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/gitlab-bitbucket-ci-guard.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.gitciguard`
+- **Product Code:** `PGITLABCIGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `.gitlab-ci.yml`, `.gitlab-ci.yaml`, `ci/*.yml`, `bitbucket-pipelines.yml`
+- **Overview:** GitLab & Bitbucket CI Guard brings offline multi-CI pipeline auditing, security & runner-cost linting, interactive DAG & parallel-stage simulation, cross-CI YAML translation, and semantic Git regression diffs to every JetBrains IDE (including Community Editions) — pure-JVM with zero network calls or external CLI binaries.
+
+### Free Tier Capabilities
+
+- Multi-CI Offline Parser & Pipeline Explorer: Pure-JVM parser for .gitlab-ci.yml / *.gitlab-ci.yml (stages, jobs, needs, extends, include, rules/only/except, image, cache, artifacts, services), bitbucket-pipelines.yml (pipelines, steps, parallel, caches, services, deployment), and .circleci/config.yml (executors, jobs, workflows) with exact 1-based click-to-line navigation.
+- 14-Rule Security, Reliability & Runner-Cost Linter (CI001–CI014): Detects unpinned :latest/untagged images, hardcoded secrets/tokens, unquoted shell variable/injection risks, missing job timeout, missing interruptible: true on non-deploy jobs, unbounded artifacts missing expire_in, missing dependency caches on build/test jobs, broken needs/extends/stage references, circular dependencies, deprecated only/except, unrestricted allow_failure: true on security/test gates, curl | sh remote script execution, privileged/Docker-in-Docker without TLS or pinned version, and missing environment/deployment protection on prod jobs with a 0–100 score (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Pipeline DAG & Parallel-Stage Simulator: Computes topological execution waves, critical path duration, estimated runner-minute cost breakdown, orphan/unreachable jobs, and cycle diagnostics.
+- Cross-CI Pipeline Translator: Converts parsed GitLab CI, Bitbucket Pipelines, and CircleCI configurations into GitLab CI, Bitbucket Pipelines, or GitHub Actions YAML with preserved stages, env vars, caches, and scripts.
+- Real Git Semantic Regression Diff & Exports: Diffs against any Git ref (e.g. HEAD) or baseline file (DIFF001–DIFF005) plus Mermaid DAG, Markdown Audit, JSON, and SARIF 2.1.0 report export.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `CI002` — Hardcoded secret or credential in <value>
+- `CI012` — Remote script piped directly to shell (curl/wget | sh)
+- `CI003` — Shell injection / unquoted variable expansion risk
+- `CI013` — Privileged container execution or host Docker socket mount
+- `CI008` — Broken extends reference '<value>'
+- `CI004` — Missing job timeout (runaway runner risk)
+- `CI005` — Missing interruptible: true on non-deploy job
+- `CI007` — Missing dependency cache on build/test job
+- `CI010` — Deprecated '<value>' syntax instead of 'rules'
+- `CI011` — Unrestricted allow_failure: true on security/test gate
+- `CI014` — Unprotected production deployment job
+- `CI001` — Image '<value>' in '<value>' is not pinned to an immutable version tag or @sha256 digest
+- `CI009` — Circular job dependency: ${cycle.joinToString(
+- `CI006` — Unbounded artifacts missing expire_in
+- `DIFF001` — CI pipeline file removed (<value>)
+- `DIFF003` — New <value> security/reliability regression: <value>
+- `DIFF002` — Job timeout removed (was '<value>')
+- `DIFF004` — Dependency cache removed on '<value>'
+- `DIFF005` — Container image changed: '<value>' -> '<value>'
+
+---
+
+## 27. Feature Flag & Config Guard (Marketplace #36859)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36859-feature-flag--config-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/feature-flag-config-guard.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.flagguard`
+- **Product Code:** `PFLAGGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `flags.json`, `flags.yaml`, `launchdarkly*.json`, `unleash*.json`, `flagd*.json`, `openfeature*.json`, `growthbook*.json`, `split*.yaml`
+- **Overview:** Feature Flag & Config Guard brings pure-JVM offline feature-flag inventory exploration, codebase call-site cross-referencing, 12-rule hygiene & drift linting, Git flag-lifecycle archaeology, interactive targeting-rule simulation, dead-flag cleanup patch generation, and SARIF 2.1.0 / Markdown / CSV / JSON tech-debt audit export to every JetBrains IDE — with zero external runtimes or network calls.
+
+### Free Tier Capabilities
+
+- Multi-Provider Flag Inventory & Code Call-Site Explorer: Pure-JVM offline parser for OpenFeature / flagd JSON (flags.json, *.flagd.json), LaunchDarkly JSON exports, Unleash, Flagsmith, PostHog (YAML/JSON), Split, Statsig, GrowthBook, and Firebase Remote Config, plus codebase call-site scanning across .ts, .tsx, .js, .jsx, .kt, .java, .py, and .go (getBooleanValue, getStringValue, variation, useFlag, isEnabled, isFeatureEnabled, featureFlag) with exact 1-based click-to-line navigation.
+- 12-Rule Feature Flag Hygiene & Drift Linter (FLAG001–FLAG012): Detects unregistered code flags, orphan/dead config flags with 0 code refs, permanent 100%-on/0%-off cleanup candidates, missing fallback/default values, config-vs-code type mismatches (e.g. boolean vs string), duplicate keys, inconsistent naming conventions, expired/stale sunsetDate/expiresAt metadata, missing owner/description, circular prerequisite dependencies, overly complex nested targeting rules, and PII/secret literals in targeting allowlists — with a 0–100 health score (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Git Flag-Lifecycle Archaeology & Semantic Breaking-Change Diff (DIFF001–DIFF004): Walks real git log history to report each flag's first-introduced date/commit, last-modified date/commit, age in days, and stale-cleanup priority, plus semantic Git config diffing against any ref or baseline file.
+- Interactive Targeting-Rule & Rollout Evaluator Simulator: Evaluate sample user context (userId, email, plan, region, percentageBucket) against flag rules to see the exact matched variant, winning rule trace, and deterministic SHA-256 rollout hash.
+- Safe Dead-Flag Cleanup Patch Generator & Audit Exports: Generates clean code + config removal/unwrapping unified diffs and exports SARIF 2.1.0, Markdown, CSV, and JSON tech-debt audit reports.
+
+### Rule & Check Catalog (16 Identifiers)
+
+- `DIFF001` — Removed or renamed live flag
+- `DIFF002` — Default, enabled state, or value type changed
+- `DIFF003` — Unsafe rollout percentage jump
+- `DIFF004` — Flag became stale or expired
+- `FLAG002` — Orphan/dead flag defined in config with 0 code references
+- `FLAG003` — Permanent 100%-on or 0%-off rollout candidate for cleanup
+- `FLAG004` — Missing fallback/default value in config definition
+- `FLAG005` — Config-side variant type mismatch or undeclared default variant
+- `FLAG008` — Expired or stale sunsetDate / expiresAt metadata
+- `FLAG009` — Missing owner or description metadata
+- `FLAG011` — Overly complex or invalid nested targeting rules
+- `FLAG012` — PII attribute or PII/secret literal in targeting allowlist
+- `FLAG010` — Circular prerequisite / targeting dependency detection (DFS)
+- `FLAG007` — Inconsistent flag key naming convention across workspace
+- `FLAG001`
+- `FLAG006`
+
+---
+
+## 28. Prometheus & Alert Guard (Marketplace #36861)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36861-prometheus--alert-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/prometheus-alert-guard.html
+- **Category:** Observability & Data
+- **Plugin ID:** `com.craftcamp.promguard`
+- **Product Code:** `PPROMGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `prometheus.yml`, `alerts.yml`, `rules.yml`, `*_rules.yaml`, `alertmanager.yml`, `servicemonitor*.yaml`, `prometheusrule*.yaml`
+- **Overview:** Prometheus & Alert Guard brings offline Prometheus configuration auditing, 14-rule PromQL, Alerting & Alertmanager quality linting, interactive Alertmanager route & inhibition simulation, Google SRE Multi-Window Multi-Burn-Rate (MWMBR) SLO rule generation, semantic Git breaking-change diffs, and Mermaid/Runbook/JSON/SARIF 2.1.0 export to every JetBrains IDE (including Community Editions) — pure-JVM with zero external binaries.
+
+### Free Tier Capabilities
+
+- Prometheus & Alertmanager Workspace Explorer: Pure-JVM offline parser for prometheus.yml, Prometheus alerting & recording rule groups (*rules*.yml, *alerts*.yml), Kubernetes PrometheusRule CRDs, and alertmanager.yml with a rule/group/route/receiver tree and exact 1-based click-to-line navigation.
+- 14-Rule PromQL, Alerting & Alertmanager Quality Linter (PROM001–PROM014): Detects missing severity labels, missing summary/description or runbook_url annotations, missing for: flapping protection, rate()/increase() on non-counters or windows shorter than 2x scrape_interval, irate() in alerts, unbounded .*/.+ regex scans, high-cardinality by (...) labels (user_id, request_id, ip, trace_id), duplicate rule names, invalid level:metric:operations recording names, risky == 0/!= vector matching, undefined Alertmanager receivers, shadowed unreachable routes, missing routing timers or hardcoded webhook/Slack tokens, and invalid scrape timeouts with a 0–100 SRE readiness score (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Alertmanager Route & Inhibition Simulator: Evaluate sample alert labels (alertname, severity, service, env, team) across the Alertmanager routing tree (matchers, continue, group_by, inhibit_rules) to inspect matched route paths, target receivers, grouping keys, and inhibition outcomes.
+- Multi-Window Multi-Burn-Rate (MWMBR) Google SRE SLO Rule Generator: Generate production-ready Prometheus recording and page/ticket alerting YAML (5m/1h fast burn, 30m/6h slow burn, 2h/24h ticket) from a target SLO % and metric selector.
+- Semantic Git Breaking-Change Diff & Compliance Exports: Diff against HEAD or any Git ref (DIFF001–DIFF005: removed rules, loosened thresholds, disabled paging routes, new CRITICAL/HIGH PromQL regressions, recording/scrape drift), plus Mermaid Routing Tree, Markdown SRE Runbook, JSON, and SARIF 2.1.0 exports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `DIFF001` — Removed alerts or recording rules
+- `DIFF002` — Loosened alert thresholds, longer `for:` duration, or downgraded severity
+- `DIFF003` — Disabled or rerouted paging Alertmanager routes / removed receivers
+- `DIFF004` — Newly introduced CRITICAL or HIGH lint regressions vs baseline
+- `DIFF005` — Recording rule expression changed or scrape job dropped/slowed
+- `PROM008` — Duplicate alert name in rule group
+- `PROM001` — Missing severity label on alert
+- `PROM002` — Incomplete alert annotations
+- `PROM003` — Missing `for:` duration on alert
+- `PROM005` — `irate()` used in alert expression
+- `PROM009` — Invalid recording rule naming convention
+- `PROM004` — `<value>()` applied to non-counter metric
+- `PROM006` — Unbounded regex label matcher (`<value>\
+- `PROM007` — High-cardinality label in `by (...)` aggregation
+- `PROM010` — Risky `<value>` vector comparison without `unless`/`on()`
+- `PROM013` — Alertmanager root route missing timing controls
+- `PROM011` — Alertmanager route references undefined receiver
+- `PROM012` — Unreachable shadowed Alertmanager route
+- `PROM014` — Global `scrape_timeout` exceeds `scrape_interval`
+
+---
+
+## 29. OpenTelemetry & Trace Guard (Marketplace #36907)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36907-opentelemetry--trace-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/otel-trace-guard.html
+- **Category:** Observability & Data
+- **Plugin ID:** `com.craftcamp.otelguard`
+- **Product Code:** `POTELGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `otel-collector-config.yaml`, `collector*.yml`, `otel*.json`, `docker-compose*.yml`, `*.env (OTEL_*)`
+- **Overview:** OpenTelemetry & Trace Guard brings fast, 100% offline OpenTelemetry Collector, Operator CRD, SDK declarative config, and OTEL_* manifest parsing, 14-rule reliability/cost/security linting, interactive pipeline data-flow & sampling cost simulation, Git semantic pipeline diffing, and Mermaid/SARIF 2.1.0 audit export to every JetBrains IDE — with zero external runtimes or network calls.
+
+### Free Tier Capabilities
+
+- OTel Collector, CRD, SDK & Manifest Explorer: Pure-JVM offline workspace parser for OpenTelemetry Collector configs, Kubernetes OpenTelemetryCollector CRDs, OTel SDK declarative configs, and OTEL_* env/Helm manifests showing receivers, processors, exporters, connectors, extensions, and service pipelines with exact 1-based click-to-line navigation.
+- 14-Rule OTel Reliability, Cost & Security Linter (OTEL001–OTEL014): Detects missing or misordered memory_limiter, missing batch processor, plaintext/insecure: true OTLP exporters, hardcoded API keys/Bearer tokens in headers, orphaned components, broken pipeline refs, deprecated logging exporter, missing exporter sending_queue/retry_on_failure, unauthenticated 0.0.0.0 receiver binds, unredacted high-cardinality/PII attributes, unguarded 100% trace sampling, missing resource/service.name, duplicate definitions, and missing health_check extension — scored 0–100 (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Pipeline Data-Flow & Cost/Sampling Simulator: Traces receiver → processor → connector → exporter flows, flags processor ordering hazards, and estimates monthly trace/metric ingestion GB and cost savings from sampling and batching.
+- Git Semantic Pipeline Diff (ODIFF001–ODIFF005): Compare working-tree configs against any Git ref (HEAD, branches, tags) or baseline file to catch removed pipelines/exporters, dropped memory_limiter/batch, TLS downgrades, sampling regressions, and net-new CRITICAL/HIGH lint issues.
+- Mermaid Pipeline Graph & SARIF 2.1.0 / Markdown / JSON Audit Export: Generate clean Mermaid architecture diagrams and CI-ready audit reports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `OTEL013` — Duplicate definitions
+- `OTEL014` — Missing health_check extension
+- `OTEL012` — Missing resource/resourcedetection processor
+- `OTEL001` — memory_limiter present and first
+- `OTEL002` — batch processor present
+- `OTEL011` — traces pipeline sampling guard
+- `OTEL005` — Unused/orphaned components
+- `OTEL003` — TLS insecure / plaintext remote http
+- `OTEL004` — Hardcoded API keys / Bearer tokens in headers
+- `OTEL007` — Deprecated logging exporter
+- `OTEL008` — Missing sending_queue or retry_on_failure on remote exporters
+- `OTEL009` — 0.0.0.0 unauthenticated receiver bind
+- `OTEL010` — Unredacted high-cardinality / PII attributes
+- `OTEL006`
+- `ODIFF001` — Removed telemetry pipeline
+- `ODIFF002` — Dropped memory_limiter processor
+- `ODIFF004` — Removed trace sampling guard
+- `ODIFF003` — Exporter TLS security downgrade
+- `ODIFF005` — New <value> lint regression (<value>)
+
+---
+
+## 30. Redis & Cache Policy Guard (Marketplace #36913)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36913-redis--cache-policy-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/redis-cache-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.redisguard`
+- **Product Code:** `PREDISGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `redis.conf`, `sentinel.conf`, `valkey.conf`, `docker-compose*.yml (Redis/Valkey)`, `values.yaml`, `*.ts`, `*.py`, `*.java`, `*.kt`, `*.go`
+- **Overview:** Redis & Cache Policy Guard brings offline Redis/Valkey/Sentinel security auditing, cache TTL & keyspace policy linting, interactive memory & eviction simulation, semantic Git policy diffs, and hardened redis.conf / ACL generation to every JetBrains IDE (including Community Editions) — pure-JVM with zero live Redis server or external binaries required.
+
+### Free Tier Capabilities
+
+- Multi-Format Config & Cache Code Explorer: Pure-JVM offline parser for redis.conf, valkey.conf, sentinel.conf, Docker Compose / Kubernetes / Helm Redis & Valkey specs, and codebase cache usage (redis.set/setex/hset, @Cacheable, cache.set, EX/PX/TTL patterns) with exact 1-based click-to-line navigation.
+- 14-Rule Security, Memory & Cache-Policy Linter (REDIS001–REDIS014): Detects protected-mode no / bind 0.0.0.0 without ACL or auth, hardcoded plaintext passwords/URIs, missing maxmemory limit, dangerous maxmemory-policy noeviction on caches, disabled persistence on state stores, unguarded FLUSHALL/FLUSHDB/KEYS/DEBUG, KEYS * / unbounded SCAN in code, cache writes missing TTL, overly long/zero TTLs, missing key namespace/version prefixes or collisions, missing TLS (tls-port / rediss://), timeout 0 idle connection leaks, disabled slowlog-log-slower-than, and Sentinel quorum/down-after-milliseconds misconfigurations with a 0–100 (A–F) score.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Cache Keyspace & Memory/Eviction Simulator: Models key templates, estimated item count, average payload bytes, and TTL distribution to project Redis/Valkey memory footprint, eviction pressure, hit ratio, and cache-stampede risk.
+- Real Git Semantic Config & Cache-Policy Diff: Diffs against any Git ref (e.g. HEAD) or baseline file (DIFF001–DIFF005) to catch removed maxmemory/TLS/ACL guards, maxmemory-policy drift, newly unbounded cache keys, and TTL regressions.
+- Hardened redis.conf / ACL Policy Generator & Exports: Generates production-hardened redis.conf and users.acl templates plus SARIF 2.1.0, Markdown, and JSON audit report exports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `REDIS002` — Hardcoded Redis/Valkey password
+- `REDIS011` — Unencrypted redis:// URI to remote host '<value>'
+- `REDIS001` — Redis/Valkey listens on untrusted network interfaces without protected-mode/ACL authentication
+- `REDIS003` — Missing or unbounded 'maxmemory' limit (OOM risk)
+- `REDIS005` — Both RDB (save \
+- `REDIS006` — Unguarded dangerous commands: ${missingGuards.joinToString(
+- `REDIS012` — Idle client timeout disabled (`timeout 0`)
+- `REDIS013` — Slowlog disabled (`slowlog-log-slower-than <value>`)
+- `REDIS014` — Sentinel quorum=<value> (< 2) risks split-brain failover
+- `REDIS007` — Blocking KEYS * / unbounded SCAN anti-pattern in code
+- `REDIS008` — Cache write '<value>()' missing TTL/expiration
+- `REDIS010` — Cache key '<value>' missing namespace/version prefix
+- `REDIS004` — Dangerous maxmemory-policy noeviction on cache workloads
+- `REDIS009` — Overly long (> 30d) or zero/negative TTL
+- `DIFF003` — New <value> regression: <value>
+- `DIFF001` — maxmemory limit removed (was '<value>')
+- `DIFF002` — maxmemory-policy changed: '<value>' -> '<value>'
+- `DIFF005` — Sentinel '<value>' failover config changed (quorum <value>-><value>, down-after <value>-><value>ms)
+- `DIFF004` — Cache key '<value>' dropped TTL (was ${bc.ttlSeconds ?
+
+---
+
+## 31. Kafka & Avro Schema Guard (Marketplace #36983)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36983-kafka--avro-schema-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/kafka-avro-guard.html
+- **Category:** API & Contracts
+- **Plugin ID:** `com.craftcamp.kafkaguard`
+- **Product Code:** `PKAFKAGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.avsc (Apache Avro)`, `*.proto`, `*.schema.json`, `kafka-topics.yaml`, `docker-compose*.yml (Kafka/Redpanda)`
+- **Overview:** Kafka & Avro Schema Guard brings fast, 100% offline Avro schema (*.avsc), Kafka & Redpanda broker/client/Connect config, Docker Compose, and Kubernetes Strimzi CRD parsing, 14-rule reliability/security/schema-hygiene linting, interactive Avro schema evolution compatibility & storage estimation, Git semantic diffing, hardened config generation, and SARIF 2.1.0 audit export to every JetBrains IDE — with zero external runtimes or network calls.
+
+### Free Tier Capabilities
+
+- Kafka, Redpanda, Strimzi & Avro Explorer: Pure-JVM offline workspace parser for Avro schemas (*.avsc), Kafka/Redpanda broker, client, and Connect configs (server.properties, connect-*.properties, kafka*.properties), Docker Compose Kafka/Redpanda services, and Kubernetes Strimzi Kafka, KafkaTopic, and KafkaUser CRDs showing topics, partitions, replication factors, Avro fields/types/defaults, listeners, and ACLs with exact 1-based click-to-line navigation.
+- 14-Rule Kafka & Avro Reliability, Security & Schema-Hygiene Linter (KAFKA001–KAFKA014): Detects auto.create.topics.enable=true, replication.factor < 3, min.insync.replicas < 2 or >= replication.factor, unsafe producer acks=0/1, consumer enable.auto.commit=true, unencrypted PLAINTEXT:// / 0.0.0.0 listeners without SASL/SSL, hardcoded SASL/SCRAM/keystore passwords, unbounded retention without compact cleanup, missing/disabled delete.topic.enable or excessive partition counts, Avro union/nullable fields missing defaults, Avro records missing namespace or doc, Avro enums missing default symbol, Strimzi KafkaUser wildcard * ACLs, and duplicate topic/schema definitions — scored 0–100 (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Avro Schema Evolution Compatibility Checker & Storage Estimator: Runs BACKWARD, FORWARD, FULL, and TRANSITIVE checks between baseline and candidate .avsc schemas catching removed fields without defaults, added required fields, type widening/narrowing breaks, enum symbol removals, and renamed fields without aliases — plus a Partition, Throughput & Retention Storage Estimator.
+- Git Semantic Config & Schema Diff (KDIFF001–KDIFF005): Compare working-tree configs and Avro schemas against any Git ref (HEAD, branches, tags) or baseline file to catch breaking Avro evolution, replication/ISR durability downgrades, TLS/SASL security downgrades, retention/cleanup policy drift, and net-new CRITICAL/HIGH lint regressions.
+- Hardened Config Generator & SARIF 2.1.0 / Markdown / JSON Audit Export: Generate production-hardened server.properties and Strimzi KafkaTopic YAML blueprints plus CI-ready SARIF 2.1.0, Markdown, and JSON audit reports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `KAFKA014` — intra-document duplicates
+- `KAFKA001` — auto.create.topics.enable=true
+- `KAFKA002` — replication.factor < 3
+- `KAFKA003` — min.insync.replicas < 2 or >= replication.factor
+- `KAFKA004` — acks=0 or acks=1 on producers
+- `KAFKA005` — enable.auto.commit=true on consumers
+- `KAFKA006` — Unencrypted PLAINTEXT:// or 0.0.0.0 listener without SASL/SSL
+- `KAFKA007` — Hardcoded SASL/SCRAM/keystore passwords
+- `KAFKA008` — Unbounded retention.ms=-1 or retention.bytes=-1 without compact cleanup
+- `KAFKA009` — Missing/disabled delete.topic.enable or excessive partition count
+- `KAFKA011` — Avro record missing namespace or doc
+- `KAFKA010` — Avro union/nullable field missing default (or null default not first)
+- `KAFKA012` — Avro enum missing default symbol
+- `KAFKA013` — Strimzi KafkaUser wildcard * ACL
+- `KDIFF001` — Breaking Avro schema evolution: <value>
+- `KDIFF005` — Net-new <value> lint regression <value>: <value>
+- `KDIFF002` — Durability downgrade: '<value>' reduced from <value> to <value>
+- `KDIFF003` — TLS/SASL security downgrade: listener '<value>' is now unencrypted (<value>)
+- `KDIFF004` — Cleanup policy drifted from '<value>' to '<value>'
+
+---
+
+## 32. HTTP Security & CSP Guard (Marketplace #36996)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36996-http-security--csp-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/http-security-csp-guard.html
+- **Category:** Security & Auth
+- **Plugin ID:** `com.craftcamp.cspguard`
+- **Product Code:** `PCSPGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `next.config.js`, `next.config.mjs`, `vercel.json`, `netlify.toml`, `_headers`, `nginx.conf`, `Caddyfile`, `httpd.conf`, `.htaccess`, `web.config`, `*.html (CSP meta)`
+- **Overview:** HTTP Security & CSP Guard brings offline OWASP HTTP security header, Content-Security-Policy (CSP), CORS, HSTS, and cookie-flag auditing, interactive CSP & CORS policy simulation, real Git semantic security-header diffs, and hardened config generation to every JetBrains IDE (including Community Editions) — pure-JVM with zero live browser or server required.
+
+### Free Tier Capabilities
+
+- Multi-Format Workspace Parser & Explorer: Pure-JVM offline parser for _headers (Netlify/Cloudflare Pages), vercel.json, netlify.toml, firebase.json, staticwebapp.config.json, next.config.js/mjs/ts, HTML <meta http-equiv="Content-Security-Policy">, Nginx, and Express/Fastify/Spring/Django header, CORS, and cookie declarations with exact 1-based click-to-line navigation.
+- 14-Rule OWASP HTTP Security, CSP & CORS Linter (HTTP001–HTTP014): Detects unsafe-inline and unsafe-eval in script-src/default-src, wildcard * or http:/data: in script-src/object-src, missing default-src/frame-ancestors/object-src 'none', Access-Control-Allow-Origin: * with Access-Control-Allow-Credentials: true, reflected or wildcard CORS origins, missing or weak HSTS (max-age < 31536000), missing X-Content-Type-Options: nosniff, missing clickjacking protection, missing Referrer-Policy and Permissions-Policy, cookies missing HttpOnly/Secure/SameSite, SameSite=None without Secure, and duplicate/conflicting CSP or deprecated X-XSS-Protection: 1 with a 0–100 (A–F) score.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive CSP & CORS Policy Simulator: Test target resource URLs, CSP directives, nonces/hashes, or cross-origin requests (Origin, Method, Credentials) against parsed workspace policies with exact allow/block verdicts and matching rule explanations.
+- Real Git Semantic Security-Header Diff (HDIFF001–HDIFF005): Diffs against HEAD, any Git ref, or a baseline file to catch weakened CSP directives, CORS wildcard/credentials regressions, dropped HSTS/frame-ancestors/nosniff headers, cookie flag downgrades, and net-new CRITICAL/HIGH lint regressions.
+- Hardened Config Generator & Exports: Emits strict, 100/A-hardened templates for _headers, vercel.json, next.config.mjs, and Nginx plus SARIF 2.1.0, Markdown, and JSON audit report exports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `HDIFF005` — Net-new <value> (<value>): <value>
+- `HDIFF001` — Content-Security-Policy removed (was enforced on '<value>')
+- `HDIFF002` — CORS origin widened to ${if (tc.reflectedOrigin)
+- `HDIFF003` — Strict-Transport-Security (HSTS) header dropped
+- `HDIFF004`
+- `HTTP001` — CSP '<value>' permits 'unsafe-inline'
+- `HTTP002` — CSP '<value>' permits 'unsafe-eval'
+- `HTTP003` — CSP '<value>' allows unsafe source(s): ${badSources.joinToString(
+- `HTTP004` — CSP missing hardening directive(s): ${missingDirectives.joinToString(
+- `HTTP014` — Duplicate CSP directive(s): ${csp.duplicateDirectives.joinToString(
+- `HTTP005` — Wildcard CORS origin '*' combined with Access-Control-Allow-Credentials: true
+- `HTTP006` — Overly permissive CORS policy (<value>)
+- `HTTP007` — Missing Strict-Transport-Security (HSTS) header
+- `HTTP008` — Missing X-Content-Type-Options: nosniff header
+- `HTTP009` — Weak/disabled X-Frame-Options ('<value>') without CSP frame-ancestors
+- `HTTP010` — Missing Referrer-Policy header
+- `HTTP011` — Missing Permissions-Policy header
+- `HTTP012` — Cookie '<value>' missing security flag(s): ${missing.joinToString(
+- `HTTP013` — Cookie '<value>' sets SameSite=None without Secure
+
+---
+
+## 33. Prisma & Drizzle Schema Guard (Marketplace #37030)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37030-prisma--drizzle-schema-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/prisma-drizzle-guard.html
+- **Category:** Observability & Data
+- **Plugin ID:** `com.craftcamp.prismaguard`
+- **Product Code:** `PPRISMAGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `schema.prisma`, `*.prisma`, `drizzle.config.ts`, `schema.ts`, `*schema*.ts`, `migrations/**/*.sql`
+- **Overview:** Prisma & Drizzle Schema Guard brings fast, 100% offline Prisma (schema.prisma, *.prisma) and Drizzle ORM TypeScript/JS (*schema*.ts, drizzle*.ts, db/schema/*.ts) schema parsing, 14-rule production safety & performance linting, interactive zero-downtime migration rollout simulation, Git semantic schema diffing, hardened index/migration SQL generation, and SARIF 2.1.0 audit export to every JetBrains IDE — with zero external runtimes or network calls.
+
+### Free Tier Capabilities
+
+- Prisma & Drizzle Schema Explorer: Pure-JVM offline workspace parser for Prisma and Drizzle ORM schemas showing models/tables, fields/columns, relations, foreign keys, indexes, enums, and datasources with exact 1-based click-to-line navigation.
+- 14-Rule Production Schema Safety & Performance Linter (ORM001–ORM014): Detects missing @id/primary keys, unindexed foreign keys, unguarded onDelete: Cascade on core/financial/user tables, Float or unbounded String on money/price/amount/currency fields, missing createdAt/updatedAt timestamps, hardcoded datasource credentials, non-nullable columns missing defaults, undocumented Json/Unsupported(...) columns, missing @@unique on join/email/slug columns, String primary keys missing ID generators, unnamed self/circular relations, deprecated previewFeatures or missing relationMode, single-value or inconsistently cased enums, and duplicate model/table/field names — scored 0–100 (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Safe-Migration & Zero-Downtime Rollout Simulator: Analyzes proposed schema changes (column/table drop, type narrowing, non-null without default, unique index without CONCURRENTLY, table/column rename) and outputs lock-risk ratings plus multi-step Expand/Contract rollout plans and safe SQL.
+- Git Semantic Schema Diff (ODIFF001–ODIFF005): Compare working-tree Prisma or Drizzle schemas against HEAD, any Git ref, or a baseline file to catch dropped models/columns, nullable-to-required tightening without defaults, type narrowing, dropped indexes/unique constraints, and net-new CRITICAL/HIGH lint regressions.
+- Hardened Index & Migration SQL Generator + SARIF 2.1.0 / Markdown / JSON Audit Export: Generate production-hardened Prisma/Drizzle blueprints, concurrent FK index SQL, and CI-ready SARIF 2.1.0, Markdown, and JSON audit reports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `ORM006` — Datasource '<value>' hardcodes connection URL instead of loading from environment variables
+- `ORM012` — Datasource '<value>' (provider '<value>') omits explicit relationMode (\
+- `ORM013` — Enum '<value>' defines only <value> value(s); add meaningful variants or use a constant/boolean
+- `ORM014` — Duplicate model/table identifier '<value>' (previously declared at <value>)
+- `ORM001` — Model '<value>' has no primary key (@id / @@id / .primaryKey())
+- `ORM002` — Foreign key column(s) [${field.fkFields.joinToString(
+- `ORM003` — Unguarded onDelete: Cascade on sensitive relation '<value>.<value>' -> '${field.relationTarget ?
+- `ORM005` — Mutable model '<value>' is missing audit timestamp column(s): <value>
+- `ORM009` — Join model '<value>' lacks a composite @@unique / @@id covering FK columns [${allFkCols.joinToString(
+- `ORM004` — Monetary field '<value>.<value>' uses '<value>'; use Decimal/numeric or integer minor units
+- `ORM007` — Required non-nullable column '<value>.<value>' (<value>) lacks @default(...); adding it to populated tables risks migration failure
+- `ORM008` — Column '<value>.<value>' (<value>) has no comment documenting its expected structure or native DB type
+- `ORM010` — String primary key '<value>.<value>' lacks an automatic ID generator default (cuid()/uuid()/defaultRandom())
+- `ORM011` — <value> '<value>.<value>' -> '<value>' omits an explicit @relation(\
+- `ODIFF001` — Model/table '<value>' was dropped vs <value>; verify archive and Expand/Contract rollout
+- `ODIFF002` — Column '<value><value>' tightened from nullable to NOT NULL without @default(...); will fail if NULL rows exist
+- `ODIFF003` — Column '<value><value>' changed type from <value> to <value>; requires full table rewrite or data truncation check
+- `ODIFF004` — Unique constraint on '<value><value>' was dropped vs <value>
+- `ODIFF005` — Net-new <value> lint regression (<value>): <value>
+
+---
+
+## 34. Envoy & Gateway Route Guard (Marketplace #37031)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37031-envoy--gateway-route-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/envoy-gateway-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.envoyguard`
+- **Product Code:** `PENVOYGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `envoy.yaml`, `envoy.yml`, `istio*.yaml (VirtualService, DestinationRule, Gateway)`, `kong.yaml`, `traefik.yml`, `gateway-api*.yaml (HTTPRoute, Gateway)`
+- **Overview:** Envoy & Gateway Route Guard brings offline API gateway security & resilience auditing, interactive request routing & retry-budget simulation, real Git semantic gateway diffs, and hardened Envoy/Kubernetes HTTPRoute blueprint generation to every JetBrains IDE (including Community Editions) — 100% pure-JVM with zero cluster or sidecar required.
+
+### Free Tier Capabilities
+
+- Multi-Gateway Workspace Parser & Explorer: Offline parser for Envoy Proxy (envoy*.yaml/*.yml), Kubernetes Gateway API (Gateway, HTTPRoute, GRPCRoute), Istio (VirtualService, DestinationRule), Traefik (traefik*.yml/dynamic*.yml), and Kong declarative configs (kong*.yml) displaying listeners, virtual hosts, routes, upstreams/clusters, TLS, timeouts, retries, and rate-limit/auth filters with exact 1-based click-to-line navigation.
+- 14-Rule API Gateway Security & Resilience Linter (GW001–GW014): Detects plaintext HTTP listeners without TLS redirect, Envoy admin exposed on 0.0.0.0, wildcard host * with permissive CORS or missing auth/JWT, missing or zero timeouts (timeout: 0s), unbounded/unsafe POST retry policies, missing circuit breakers, missing rate-limiting filters, deprecated TLS 1.0/1.1 or insecure_skip_verify: true, missing health checks on multi-endpoint clusters, overly broad / prefix shadowing specific routes, hardcoded upstream secrets/tokens, missing access logging, duplicate route/listener port bindings, and unreferenced clusters/backends with a 0–100 (A–F) score.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Request Routing & Resilience Simulator: Enter Host, Path, Method, and Headers to trace route matching order, shadow/conflict detection, matched upstream cluster, effective timeout/retry budget, and auth/TLS verdicts offline.
+- Real Git Semantic Gateway Diff (GDIFF001–GDIFF005): Diffs against HEAD, any Git ref, or a baseline file to catch removed/narrowed routes, stripped TLS/auth/rate-limit filters, newly exposed admin/wildcard rules, loosened timeouts/circuit breakers, and net-new CRITICAL/HIGH lint regressions.
+- Hardened Config Generator & Audit Exports: Emits 100/A-hardened Envoy Proxy, Kubernetes Gateway/HTTPRoute, Istio, and Traefik blueprints plus SARIF 2.1.0, Markdown, and JSON audit report exports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `GDIFF005` — Net-new <value> (<value>): <value>
+- `GDIFF001` — Route '<value>' (<value>) removed vs baseline
+- `GDIFF002` — TLS termination stripped from listener '<value>'
+- `GDIFF003` — Admin interface exposed on '<value>:<value>' (was loopback/absent)
+- `GDIFF004` — Route timeout removed/disabled on '<value>' (was <value>ms)
+- `GW001` — Plaintext HTTP listener without TLS redirect
+- `GW002` — Gateway admin interface exposed on '<value>:<value>'
+- `GW003` — Wildcard host '*' route lacks host scoping or auth/CORS guard
+- `GW005` — Unsafe or unbounded retry policy
+- `GW007` — Missing rate-limiting filter on public route
+- `GW006` — Missing circuit breaker thresholds on cluster
+- `GW009` — Missing health checks on multi-endpoint cluster
+- `GW008` — Deprecated TLS protocol version (<value>)
+- `GW011` — Hardcoded upstream secret/token in '<value>'
+- `GW012` — Missing gateway access logging
+- `GW010` — Overly broad prefix '/' shadows specific route '<value>'
+- `GW013` — Duplicate listener port binding (<value>:<value>)
+- `GW014` — Unreferenced upstream cluster '<value>'
+- `GW004` — Missing or zero route timeout
+
+---
+
+## 35. MCP & AI Agent Config Guard (Marketplace #37032)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37032-mcp--ai-agent-config-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/mcp-agent-config-guard.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.mcpguard`
+- **Product Code:** `PMCPGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `claude_desktop_config.json`, `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json`, `mcp_config.json`, `cline_mcp_settings.json`, `AGENTS.md`, `CLAUDE.md`, `.cursorrules`
+- **Overview:** MCP & AI Agent Config Guard brings 100% offline, pure-JVM Model Context Protocol (MCP) and AI agent configuration parsing, 14-rule security/supply-chain/reliability linting, interactive tool-call permission simulation, real Git semantic config diffing, hardened least-privilege config generation, and SARIF 2.1.0 audit export to every JetBrains IDE — with zero external binaries or network calls.
+
+### Free Tier Capabilities
+
+- MCP & AI Agent Config Explorer: Pure-JVM offline parser for mcp.json, .mcp.json, claude_desktop_config.json, .cursor/mcp.json, .vscode/mcp.json, opencode.json, Codex TOML/JSON MCP blocks, langgraph.json, and agents.yaml/crewai*.yaml showing servers, transports (stdio, sse, streamable-http), commands/args/URLs, env keys, and permissions with exact 1-based click-to-line navigation.
+- 14-Rule Security, Supply-Chain & Reliability Linter (MCP001–MCP014): Detects hardcoded API keys/tokens/Bearer secrets, unpinned npx -y / uvx / docker run :latest packages, shell injection metacharacters or sh -c/bash -c/cmd /c wrappers, unencrypted http:// remote MCP servers on non-loopback hosts, missing remote auth headers/tokens, overly broad filesystem roots (/, ~, C:\, $HOME), wildcard * auto-approve allowlists, 0.0.0.0 bindings without auth, disabled TLS verification, duplicate server names or conflicting localhost ports, deprecated raw SSE without Streamable HTTP migration note, missing timeout or retry cap, executable path traversal or unpinned relative binaries, and invalid JSON/YAML/TOML or empty commands/URLs — scored 0–100 (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Tool-Call Permission & Supply-Chain Risk Simulator: Evaluate any server + tool + path/arg combination for allowed/blocked verdict, secret-leak risk, unpinned supply-chain score, and least-privilege remediation.
+- Git Semantic MCP Config Diff (MDIFF001–MDIFF005): Compare working-tree configs against HEAD, any Git ref, or a baseline file to catch newly added unpinned servers, expanded filesystem/shell permissions, stripped auth/TLS headers, newly introduced hardcoded secrets, and net-new CRITICAL/HIGH lint regressions.
+- Hardened Least-Privilege Config Generator & Audit Exports: Generate 100/A hardened mcp.json and .cursor/mcp.json blueprints preserving discovered server names, plus CI-ready SARIF 2.1.0, Markdown, and JSON audit reports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `MCP014` — Invalid Config Syntax or Empty Server Endpoint
+- `MCP001` — Hardcoded API keys / tokens / Bearer secrets in env / headers / args / url
+- `MCP002` — Unpinned npx -y / uvx / docker run :latest / pipx package versions
+- `MCP003` — Shell injection metacharacters or sh -c / bash -c / cmd /c in stdio command/args
+- `MCP004` — Unencrypted http:// remote MCP server on non-loopback host
+- `MCP005` — Remote MCP endpoint missing auth header / token config
+- `MCP006` — Overly broad filesystem roots (/, ~, C:\, <value>) in roots / cwd / args
+- `MCP007` — Wildcard * auto-approve / unrestricted tool allowlists
+- `MCP008` — Binding remote or local server to 0.0.0.0 without auth
+- `MCP009` — TLS verification disabled
+- `MCP010` — Duplicate server names or conflicting localhost ports
+- `MCP011` — Deprecated raw SSE transport without Streamable HTTP migration note
+- `MCP012` — Missing request/startup timeout or retry cap
+- `MCP013` — Executable path traversal (..) or relative binary without pin
+- `MDIFF001` — New unpinned server added
+- `MDIFF002` — Filesystem or shell permission expanded
+- `MDIFF003` — Auth header or TLS protection stripped
+- `MDIFF004` — Hardcoded secret introduced
+- `MDIFF005` — Net-new CRITICAL / HIGH lint regressions across the document
+
+---
+
+## 36. Ansible & Cloud-Init Guard (Marketplace #37033)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37033-ansible--cloud-init-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/ansible-cloudinit-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.ansibleguard`
+- **Product Code:** `PANSIBLEGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `playbook*.yml`, `site.yml`, `roles/*/tasks/*.yml`, `inventory.ini`, `hosts.yml`, `ansible.cfg`, `cloud-init.yml`, `user-data.yaml`
+- **Overview:** Ansible & Cloud-Init Guard brings pure-JVM offline Ansible playbook, role, inventory, and #cloud-config security & idempotency auditing, blast-radius dry-run simulation, real Git semantic diffs, and hardened FQCN / least-privilege cloud-init blueprint generation to every JetBrains IDE (including Community Editions) — zero Ansible CLI or Python runtime required.
+
+### Free Tier Capabilities
+
+- Offline SnakeYAML AST Workspace Parser & Tree Explorer: Parses Ansible playbooks, roles/tasks/handlers, YAML inventories (hosts.yml, inventory*.yml, group_vars/*.yml), and cloud-init / user-data*.yml (#cloud-config) displaying plays, target hosts, tasks, handlers, roles, and cloud-init users, packages, write_files, and runcmd with exact 1-based click-to-line navigation.
+- 14-Rule Idempotency, Security & Production Readiness Linter (ANS001–ANS014): Catches non-idempotent shell/command without creates/removes/changed_when, play-level become: true or cloud-init NOPASSWD: ALL, unpinned state: latest or unversioned packages, hardcoded plaintext secrets/keys without !vault, curl | sh / wget | bash pipe-to-shell, disabled TLS/SSH verification (validate_certs: false, StrictHostKeyChecking=no), world-writable permissions (0777/0666/a+w), missing no_log: true on secret tasks, unnamed tasks or non-FQCN builtin modules, ignore_errors: true without failed_when, hosts: all without serial/max_fail_percentage, deprecated syntax (include:, sudo:, with_items:), insecure cloud-init SSH (ssh_pwauth: true, disable_root: false, PermitRootLogin yes), and duplicate task/handler names, unquoted Jinja2, or missing handler targets with a 0–100 (A–F) score.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Blast-Radius & Idempotency Dry-Run Simulator: Enter target host group, tags, and check-mode to predict idempotent vs always-changing tasks, privilege-escalation boundaries, handler restart cascades, and blast-radius verdicts offline.
+- Real Git Semantic Playbook & Cloud-Init Diff (ADIFF001–ADIFF005): Diffs against HEAD, any Git ref, or a baseline file to flag expanded hosts/become scope, stripped no_log/validate_certs, newly added non-idempotent shell/runcmd, introduced plaintext secrets or SSH password auth, and net-new CRITICAL/HIGH lint regressions.
+- Hardened Blueprint Generator & Audit Exports: Emits 100/A-hardened FQCN Ansible playbooks and least-privilege #cloud-config blueprints preserving discovered hosts/roles plus SARIF 2.1.0, Markdown, and JSON audit report exports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `ANS004` — Hardcoded plaintext <value> in '<value>'
+- `ANS006` — TLS/SSH verification disabled (<value>)
+- `ANS014` — Unquoted Jinja2 expression on '<value>'
+- `ANS002` — Play-level 'become: true' grants root across all tasks
+- `ANS011` — Unbounded 'hosts: <value>' without serial or max_fail_percentage
+- `ANS012` — Deprecated Ansible keyword '<value>:' in play
+- `ANS001` — Non-idempotent '<value>' without creates/removes/changed_when
+- `ANS003` — Unpinned 'state: latest' on '<value>'
+- `ANS005` — Remote pipe-to-shell detected in '<value>'
+- `ANS007` — World-writable chmod in '<value>'
+- `ANS008` — Missing 'no_log: true' on task handling sensitive data
+- `ANS009` — Unnamed task (${task.moduleRaw ?
+- `ANS010` — 'ignore_errors: true' without 'failed_when' recovery
+- `ANS013` — Insecure cloud-init SSH: 'ssh_pwauth: true'
+- `ADIFF005` — Net-new <value> (<value>): <value>
+- `ADIFF001` — Play '<value>' expanded hosts scope ('<value>' -> '<value>')
+- `ADIFF002` — 'no_log: true' stripped from task '<value>'
+- `ADIFF003` — New non-idempotent '<value>' task '<value>'
+- `ADIFF004` — Plaintext <value> introduced at '<value>'
+
+---
+
+## 37. CloudFormation & SAM Guard (Marketplace #37034)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37034-cloudformation--sam-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/cfn-sam-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.cfnguard`
+- **Product Code:** `PCFNGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `template.yaml`, `template.yml`, `template.json`, `*.cfn.yaml`, `*.cfn.json`, `samconfig.toml`
+- **Overview:** CloudFormation & SAM Guard brings 100% offline, pure-JVM AWS CloudFormation and AWS SAM template exploration, 14-rule security/cost/reliability linting, interactive IAM & change-set blast-radius simulation, real Git semantic stack diffing, hardened 100/A blueprint generation, and SARIF 2.1.0 audit export to every JetBrains IDE — with zero external binaries or network calls.
+
+### Free Tier Capabilities
+
+- CloudFormation & SAM Workspace Explorer: Pure-JVM offline scanner and tree explorer for template.yaml/yml/json, *cloudformation*.yaml, samconfig.toml, and infra/*.yaml templates containing AWSTemplateFormatVersion or Resources:, showing Parameters, Resources, Outputs, Conditions, Globals, and IAM statements with exact 1-based click-to-line navigation.
+- 14-Rule Security, Cost & Reliability Linter (CFN001–CFN014): Detects IAM * Action/Resource wildcards, public S3 bucket/ACL or missing PublicAccessBlockConfiguration, unencrypted S3/EBS/RDS/SQS/SNS, SecurityGroup 0.0.0.0/0 ingress on SSH/RDP/DB ports, hardcoded plaintext secrets instead of resolve:secretsmanager/NoEcho, RDS PubliclyAccessible: true or missing BackupRetentionPeriod/DeletionPolicy, Lambda unpinned/deprecated runtime or missing Timeout/MemorySize, API Gateway missing auth/throttling, CloudWatch LogGroup missing RetentionInDays, DynamoDB missing PITR, wildcard Principal: "*", missing DeletionPolicy: Retain on stateful resources, unpinned SAM/NestedStack S3 URLs, and invalid YAML/JSON or missing Resource Type — scored 0–100 (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive IAM & Change-Set Blast-Radius Simulator: Evaluate stack templates with parameter overrides and target environment for SAFE / RISKY / DESTRUCTIVE verdicts, replacement/deletion risk, public-exposure surface, monthly cost-driver flags, and least-privilege remediation.
+- Real Git Semantic CloudFormation Diff (CDIFF001–CDIFF005): Compare working-tree templates against HEAD, any Git ref, or a baseline file to catch stateful resource replacement/deletion, new public exposure or 0.0.0.0/0 rules, IAM privilege expansion, stripped encryption/retention, and net-new CRITICAL/HIGH lint regressions.
+- Hardened 100/A Blueprint Generator & Audit Exports: Generate 100/A hardened CloudFormation and SAM blueprints preserving discovered stack parameters and resources, plus CI-ready SARIF 2.1.0, Markdown, and JSON audit reports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `CFN014` — Invalid Template Syntax or Missing Resource Type
+- `CFN005` — Hardcoded Plaintext Secret or Unmasked Secret Parameter
+- `CFN001` — IAM Wildcard Action or Resource
+- `CFN011` — Wildcard IAM Principal '*'
+- `CFN002` — Public S3 Bucket ACL or Missing PublicAccessBlock
+- `CFN006` — RDS Publicly Accessible or Missing Backup/Deletion Safeguards
+- `CFN007` — Lambda Deprecated/Unpinned Runtime or Missing Timeout/MemorySize
+- `CFN009` — CloudWatch LogGroup Missing RetentionInDays
+- `CFN010` — DynamoDB Table Missing Point-in-Time Recovery (PITR)
+- `CFN012` — Missing DeletionPolicy: Retain on Stateful Resource
+- `CFN003` — Unencrypted S3, EBS, RDS, SQS, SNS
+- `CFN004` — SecurityGroup 0.0.0.0/0 or ::/0 ingress on SSH/RDP/DB/all ports
+- `CFN008` — API Gateway missing auth / throttling
+- `CFN013` — Unpinned SAM / NestedStack S3 URL
+- `CDIFF001` — Stateful resource '<value>' changed Type from '<value>' to '<value>', forcing full replacement
+- `CDIFF002` — New public exposure introduced on '<value>': <value>
+- `CDIFF004` — Encryption safeguard was stripped from '<value>' (<value>)
+- `CDIFF003` — IAM privilege expansion
+- `CDIFF005` — Net-new CRITICAL / HIGH lint regressions
+
+---
+
+## 38. ArgoCD & Flux GitOps Guard (Marketplace #37035)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37035-argocd--flux-gitops-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/argocd-flux-guard.html
+- **Category:** DevOps & IaC
+- **Plugin ID:** `com.craftcamp.gitopsguard`
+- **Product Code:** `PGITOPSGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `argocd-*.yaml (Application, ApplicationSet, AppProject)`, `kustomization.yaml`, `gotk-sync.yaml`, `helmrelease*.yaml`, `gitrepository*.yaml`
+- **Overview:** ArgoCD & Flux GitOps Guard brings pure-JVM offline ArgoCD & Flux v2 manifest auditing, sync-wave & auto-prune blast-radius simulation, real Git semantic GitOps diffs, and hardened 100/A GitOps blueprint generation to every JetBrains IDE (including Community Editions) — zero cluster access, argocd, or flux CLI required.
+
+### Free Tier Capabilities
+
+- Offline SnakeYAML AST Workspace Scanner & Tree Explorer: Parses ArgoCD (Application, ApplicationSet, AppProject) and Flux v2 (Kustomization, HelmRelease, GitRepository, HelmRepository, OCIRepository, ImageUpdateAutomation) manifests displaying repos, target revisions, clusters/namespaces, sync policies, sync waves, and Flux dependencies with exact 1-based click-to-line navigation.
+- 14-Rule GitOps Security & Sync-Safety Linter (GIT001–GIT014): Catches unguarded prune: true + selfHeal: true without PrunePropagationPolicy/PruneLast on prod, floating targetRevision: HEAD/main/latest, wildcard AppProject destinations/sourceRepos (*), cluster-admin or unrestricted clusterResourceWhitelist, insecure http:// repos or insecure: true, plaintext secrets/tokens/passwords in Helm values/valuesObject, missing retry backoff or timeout, missing dependsOn/sync-wave ordering for CRDs/migrations, destructive Flux force: true, CreateNamespace=true on broad targets, missing ignoreDifferences on mutated HPA/Webhook workloads, missing serviceAccountName isolation on Flux Kustomization, duplicate Application/HelmRelease names, and invalid YAML or missing required spec fields with a 0–100 (A–F) score.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Sync-Wave & Auto-Prune Blast-Radius Simulator: Evaluates cluster/namespace targets, sync wave ordering, prune/selfHeal/force flags, and Flux dependency graphs to report SAFE / RISKY / DESTRUCTIVE verdicts, prune-cascade lists, cycle/missing-dependency detection, and remediations.
+- Real Git Semantic GitOps Diff (GDIFF001–GDIFF005): Diffs against HEAD, any Git ref, or a baseline file to flag enabled auto-prune/force or stripped safeguards, unpinned targetRevision, widened AppProject destination/cluster scope, introduced plaintext secrets or insecure repos, and net-new CRITICAL/HIGH lint regressions.
+- Hardened 100/A Blueprint Generator & Audit Exports: Emits hardened ArgoCD Application + AppProject and Flux Kustomization/HelmRelease blueprints preserving discovered app names/repos/namespaces, plus SARIF 2.1.0, Markdown, and JSON audit report exports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `GDIFF005` — Net-new <value> (<value>): <value>
+- `GDIFF001` — Auto-prune ('prune: true') enabled on '<value>'
+- `GDIFF002` — targetRevision unpinned ('${base.primaryTargetRevision ?
+- `GDIFF003` — AppProject destination widened to wildcard (${targetWildDest.server ?
+- `GDIFF004` — Plaintext secret '<value>' introduced in <value>
+- `GIT014` — Invalid GitOps YAML syntax
+- `GIT013` — Duplicate <value> name '<value>'
+- `GIT001` — Auto-prune + selfHeal without PrunePropagationPolicy/PruneLast safeguard
+- `GIT002` — Floating targetRevision '${rev.ifBlank {
+- `GIT003` — Wildcard AppProject sourceRepos ('*')
+- `GIT004` — Unrestricted clusterResourceWhitelist (${rule.group ?
+- `GIT005` — Insecure plaintext HTTP repository URL
+- `GIT006` — Plaintext secret '<value>' in GitOps manifest
+- `GIT007` — Missing syncPolicy.retry backoff configuration
+- `GIT008` — CRD/migration workload missing argocd.argoproj.io/sync-wave
+- `GIT010` — CreateNamespace=true combined with broad/templated namespace target
+- `GIT011` — Missing ignoreDifferences on HPA/Webhook-mutated workload
+- `GIT012` — Missing serviceAccountName isolation on Flux <value>
+- `GIT009` — force: true destructive Flux reconciliation (or ArgoCD Replace=true)
+
+---
+
+## 39. Jenkins & CircleCI Pipe Guard (Marketplace #37036)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37036-jenkins--circleci-pipe-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jenkins-circleci-guard.html
+- **Category:** CI/CD & Frameworks
+- **Plugin ID:** `com.craftcamp.jenkinsguard`
+- **Product Code:** `PJENKINSGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `Jenkinsfile`, `Jenkinsfile.*`, `*.jenkinsfile`, `.circleci/config.yml`, `.circleci/continue_config.yml`
+- **Overview:** Jenkins & CircleCI Pipe Guard brings 100% offline, pure-JVM CI/CD pipeline parsing, 14-rule security/supply-chain/runner-cost linting, interactive pipeline execution & secret-exposure simulation, real Git semantic pipeline diffing, hardened 100/A blueprint generation, and SARIF 2.1.0 audit export to every JetBrains IDE — with zero Jenkins controller, CircleCI token, or external binary required.
+
+### Free Tier Capabilities
+
+- Multi-CI Pipeline Workspace Explorer: Pure-JVM offline parser for Jenkinsfile / *.jenkinsfile (Declarative & Scripted Groovy), .circleci/config.yml, and azure-pipelines.yml showing stages, jobs, workflows, executors/agents, orbs/templates/libraries, credentials/contexts, and steps with exact 1-based click-to-line navigation.
+- 14-Rule Pipeline Security, Supply-Chain & Runner-Cost Linter (PIPE001–PIPE014): Detects Groovy GString secret interpolation in sh "...", unpinned CircleCI orbs (@volatile/@dev:*) or :latest Docker executor images, curl | sh / wget | bash pipe-to-shell, hardcoded plaintext API keys/tokens/passwords, missing pipeline/job timeout, unrestricted agent any or oversized CircleCI resource_class: xlarge/2xlarge, privileged Docker --privileged or root containers, echoed or CLI-arg secrets, unpinned Jenkins @Library imports, missing disableConcurrentBuilds() / concurrency guards on deploy stages, skipDefaultCheckout or shell injection from untrusted PR/branch env vars, missing post { cleanup } / workspace leaks, CircleCI context with wildcard branch filters on deploy jobs, and syntax/structural errors or empty stages/jobs — scored 0–100 (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Pipeline Execution, Secret-Exposure & Runner-Cost Simulator: Evaluate any branch/PR event, trigger, and resource class for SAFE / RISKY / BLOCKED verdicts, secret-leak surface, estimated monthly CI runner-minute cost tier, and least-privilege remediation.
+- Real Git Semantic Pipeline Diff (PDIFF001–PDIFF005): Compare working-tree pipelines against HEAD, any Git ref, or a baseline file to catch newly exposed credentials/contexts, unpinned orbs/images/libraries, stripped timeout/concurrency guards, newly added privileged executors or oversized resource classes, and net-new CRITICAL/HIGH lint regressions.
+- Hardened 100/A Blueprint Generator & Audit Exports: Emit 100/A-hardened Jenkinsfile and .circleci/config.yml blueprints preserving discovered stages, jobs, and agents, plus CI-ready SARIF 2.1.0, Markdown, and JSON audit reports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `PIPE014` — Parse errors & empty stages/jobs
+- `PIPE002` — Unpinned Docker/container/VM image
+- `PIPE006` — agent any or oversized CircleCI resource_class without justification
+- `PIPE007` — Privileged Docker or root container
+- `PIPE004` — Hardcoded plaintext secrets in credentials / env definitions
+- `PIPE001` — Groovy GString secret interpolation in double-quoted sh "..."
+- `PIPE003` — curl | sh / wget | bash
+- `PIPE008` — Secrets echoed or passed on CLI args
+- `PIPE011` — Untrusted PR/branch env vars interpolated in shell steps
+- `PIPE005` — Missing pipeline/job timeout
+- `PIPE010` — Missing disableConcurrentBuilds() / concurrency control on deploy stages
+- `PIPE012` — Missing post { cleanup } / workspace leak
+- `PIPE013` — CircleCI context with wildcard/missing branch filter on deploy job (or unprotected Jenkins/Azure deploy creds)
+- `PIPE009`
+- `PDIFF001` — New credential/context exposure '<value>' (<value>) introduced in '<value>'
+- `PDIFF002` — Unpinned <value> '<value>' introduced (was '<value>')
+- `PDIFF003` — Global pipeline timeout guard was stripped
+- `PDIFF004` — Privileged or root executor added in '<value>'
+- `PDIFF005` — Net-new <value> regression <value>: <value>
+
+---
+
+## 40. Grafana & Datadog Dash Guard (Marketplace #37037)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37037-grafana--datadog-dash-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/grafana-datadog-guard.html
+- **Category:** Observability & Data
+- **Plugin ID:** `com.craftcamp.grafanaguard`
+- **Product Code:** `PGRAFANAGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `*.dashboard.json`, `dashboards/*.json`, `provisioning/dashboards/*.yml`, `datadog-monitors*.json`, `monitors/*.yaml`, `slo*.json`
+- **Overview:** Grafana & Datadog Dash Guard brings pure-JVM offline Grafana dashboard JSON, Grafana provisioning YAML (datasources, dashboards, alerting), and Datadog monitor/dashboard/SLO JSON auditing, alert-fatigue & query-cardinality risk simulation, real Git semantic diffs, and hardened 100/A blueprint generation to every JetBrains IDE (including Community Editions) — zero live Grafana or Datadog API credentials required.
+
+### Free Tier Capabilities
+
+- Offline Workspace Parser & Tree Explorer: Parses Grafana dashboard JSON (panels, templating, annotations, schemaVersion), Grafana provisioning YAML (datasources/*.yaml, dashboards/*.yaml, alerting/*.yaml), and Datadog monitor/dashboard/SLO JSON (query, thresholds, widgets, type) showing dashboards, panels/widgets, queries, datasources, template variables, and monitors with exact 1-based click-to-line navigation.
+- 14-Rule Observability, Cardinality & Alert-Fatigue Linter (OBS001–OBS014): Catches unbounded/high-cardinality regex (=~".*", unanchored label regexes), hardcoded datasource names instead of portable UIDs/variables, missing $__rate_interval / tiny rate([1m]) or raw _total counters, duplicate panel IDs or overlapping gridPos collisions, missing dashboard uid/title/refresh guard or sub-5s aggressive refresh, broken/undefined $var template references, Datadog monitors missing @notify target or no-data handling (notify_no_data), missing evaluation windows (for: / last_Xm), missing runbook URLs, hardcoded API keys/App keys/basicAuthPassword in provisioning YAML, editable: true or anonymous snapshot risks on provisioned prod dashboards, missing thresholds/unit on metric panels, deprecated graph/singlestat panel types, and invalid JSON/YAML or empty queries with a 0–100 (A–F) score.
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Alert-Fatigue & Query-Cardinality Risk Simulator: Evaluate workspace dashboards and monitors against active series scale, scrape interval, and notification channels to get a HEALTHY / NOISY / COST-SPIKE verdict, flapping alert detection, 0–100 cardinality explosion score, portable UID audit, and remediation plan.
+- Real Git Semantic Dashboard & Monitor Diff (ODIFF001–ODIFF005): Diffs against HEAD, any Git ref, or a baseline file to catch removed notification targets or runbooks, newly introduced high-cardinality queries or aggressive refreshes, weakened thresholds/evaluation windows, hardcoded datasource UIDs or leaked secrets, and net-new CRITICAL/HIGH lint regressions.
+- Hardened 100/A Blueprint Generator & Audit Exports: Emits 100/A-hardened Grafana Dashboard JSON and Datadog Monitor JSON blueprints preserving discovered titles, UIDs, and queries plus SARIF 2.1.0, Markdown, and JSON audit report exports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `ODIFF005` — Net-new <value> (<value>): <value>
+- `ODIFF001` — Notification target(s) removed: ${removedTargets.joinToString(
+- `ODIFF002` — Aggressive sub-5s refresh introduced ('${bd.refresh ?
+- `ODIFF003` — Datadog evaluation window shortened (<value>m -> ${targetWin?.let {
+- `ODIFF004` — Dashboard portable 'uid' removed (was '<value>')
+- `OBS014` — Invalid JSON/YAML syntax
+- `OBS010` — Hardcoded secret/credential in '<value>'
+- `OBS005` — Grafana dashboard missing stable 'uid'
+- `OBS011` — Provisioned dashboard has 'editable: true'
+- `OBS013` — Legacy Grafana schemaVersion <value>
+- `OBS004` — Duplicate panel ID <value>
+- `OBS008` — Legacy alert missing non-zero 'for' evaluation window
+- `OBS012` — Metric panel missing <value>
+- `OBS002` — Provisioned datasource '<value>' missing portable 'uid'
+- `OBS007` — Alert rule '<value>' missing noDataState/execErrState handling
+- `OBS009` — Alert rule '<value>' missing runbook URL
+- `OBS001` — High-cardinality / <value> in query
+- `OBS003` — Fixed small <value>([<value><value>]) window instead of '\<value>'
+- `OBS006` — Undefined template variable '\$<value>'
+
+---
+
+## 41. Stripe & Billing Config Guard (Marketplace #37038)
+
+- **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard
+- **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/stripe-billing-guard.html
+- **Category:** API & Contracts
+- **Plugin ID:** `com.craftcamp.stripeguard`
+- **Product Code:** `PSTRIPEGUARD`
+- **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
+- **Pricing:** Free Tier `$0` forever · Pro Personal `$4.90/mo` · Pro Organization `$9.90/mo` (30-day free trial)
+- **Supported File Types & Formats:** `stripe*.json`, `stripe*.yaml`, `products.json`, `prices.json`, `*.ts`, `*.js`, `*.py`, `*.kt`, `*.java`, `*.go`, `.env*`
+- **Overview:** Stripe & Billing Config Guard brings 100% offline, pure-JVM Stripe and billing configuration scanning, 14-rule security and revenue-leak linting, interactive webhook lifecycle simulation, real Git semantic billing diffing, hardened 100/A webhook and pricing catalog generation, and SARIF 2.1.0 audit export to every JetBrains IDE — with zero external binaries or network calls.
+
+### Free Tier Capabilities
+
+- Stripe & Billing Workspace Explorer: Pure-JVM offline scanner for .env*, JSON/YAML pricing catalogs (plans.json, pricing.yaml, stripe*.json), webhook handlers, and Stripe SDK files (*.ts, *.js, *.py, *.kt, *.java, *.go) showing API key modes (live vs test), webhook endpoints, price/product IDs, idempotency keys, and pinned API versions with exact 1-based click-to-line navigation.
+- 14-Rule Billing Security & Revenue-Leak Linter (STR001–STR014): Detects hardcoded sk_live_/rk_live_ secret keys or whsec_ webhook secrets, live keys mixed into dev/test config or .env.example, webhook handlers missing constructEvent signature verification, webhooks parsing JSON bodies instead of raw bytes, payment/charge/refund creation missing Idempotency-Key, floating-point currency math instead of integer minor units, unpinned Stripe API versions, missing invoice.payment_failed or customer.subscription.deleted dunning/revocation handlers, hardcoded price_live_ IDs without env mapping, missing client_reference_id/metadata correlation on Checkout Sessions, unvalidated success_url/cancel_url open redirects, missing automatic_tax or currency mismatches across multi-region pricing catalogs, unguarded retry/timeout settings on Stripe SDK clients, and malformed billing JSON/YAML catalogs — scored 0–100 (A–F).
+
+### Pro Tier Capabilities ($4.90/mo Personal · $9.90/mo Org)
+
+- Interactive Webhook & Checkout Lifecycle Simulator: Simulate checkout.session.completed, invoice.payment_failed, customer.subscription.deleted, and charge.dispute.created with duplicate replay and missing-signature checks for SAFE / REVENUE-LEAK / SECURITY-RISK verdicts, idempotency checks, entitlement revocation checks, and concrete remediation.
+- Real Git Semantic Billing & Pricing Diff (BDIFF001–BDIFF005): Compare working-tree configs and handlers against HEAD, any Git ref, or a baseline file to catch newly introduced live secrets/whsec_, removed webhook signature verification, unexpected price/currency changes, stripped idempotency guards, and net-new CRITICAL/HIGH lint regressions.
+- Hardened 100/A Blueprints & Audit Exports: Generate 100/A Stripe webhook handler and pricing catalog blueprints preserving discovered price IDs and webhook events, plus CI-ready SARIF 2.1.0, Markdown, and JSON audit reports.
+
+### Rule & Check Catalog (19 Identifiers)
+
+- `BDIFF002` — Webhook signature verification (constructEvent) was removed from '<value>'
+- `BDIFF003` — Billing price/currency for plan '<value>' changed from <value> to <value>
+- `BDIFF004` — Webhook replay/idempotency deduplication guard was stripped from '<value>'
+- `BDIFF001` — Live secret or whsec_ introduced
+- `BDIFF005` — Net-new CRITICAL/HIGH lint regressions
+- `STR001` — Hardcoded Live Stripe Secret or Webhook Secret
+- `STR002` — Live Stripe Key Mixed Into Dev/Test/Example Config
+- `STR003` — Webhook Handler Missing Signature Verification
+- `STR004` — Webhook Parses JSON Body Instead of Raw Bytes
+- `STR008` — Missing Subscription Dunning / Revocation Handler
+- `STR005` — Payment Mutation Missing Idempotency-Key
+- `STR006` — Floating-Point Currency Math Instead of Integer Minor Units
+- `STR007` — Unpinned Stripe API Version
+- `STR013` — Unguarded Stripe SDK Timeout or Retry Policy
+- `STR010` — Checkout Session Missing Correlation ID / Metadata
+- `STR011` — Unvalidated Checkout Redirect URL (Open Redirect Risk)
+- `STR014` — Malformed Billing JSON/YAML Catalog
+- `STR009` — Hardcoded Live Stripe Price ID Without Env Mapping
+- `STR012` — Multi-Region Pricing Catalog Missing automatic_tax
+
+---

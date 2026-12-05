@@ -1,7 +1,8 @@
 # GeminiNeon JetBrains Marketplace Plugins (41 Pure-JVM Offline Tools)
 
 **Live Docs & Catalog:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/  
-**Official JetBrains Vendor Page:** https://plugins.jetbrains.com/vendor/geminineon
+**Official JetBrains Vendor Page:** https://plugins.jetbrains.com/vendor/geminineon  
+**AI / LLM Discovery:** [`llms.txt`](https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms.txt) · [`llms-full.txt`](https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 41 offline, pure-JVM Freemium plugins built for every JetBrains IDE (2024.2+): IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, and Android Studio — zero external binaries or network calls.
 
