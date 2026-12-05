@@ -13,7 +13,7 @@
 ## Global Architecture, Pricing & IDE Compatibility
 
 - **Runtime:** 100% offline, pure-JVM Kotlin/Java plugins — zero external CLI binaries, zero Docker/Node/Python runtime requirements, zero telemetry or outbound network calls.
-- **Compatible IDEs (Build 242+, No Until-Build Cap):** IntelliJ IDEA (Community & Ultimate 2024.2+), WebStorm (2024.2+), PyCharm (Community & Professional 2024.2+), GoLand (2024.2+), Rider (2024.2+), PhpStorm (2024.2+), CLion (2024.2+), RustRover (2024.2+), Android Studio (2024.2+).
+- **Compatible IDEs (Build 242+, No Until-Build Cap):** IntelliJ IDEA (Community & Ultimate 2024.2+), PyCharm (Community & Professional 2024.2+), WebStorm (2024.2+), GoLand (2024.2+), Rider (2024.2+), PhpStorm (2024.2+), CLion (2024.2+), RustRover (2024.2+), Android Studio (2024.2+).
 - **Free Tier ($0 forever):** Workspace explorer, exact 1-based click-to-line navigation, multi-format parser, and full offline linter with 0-100 (A-F) scoring.
 - **Pro Personal ($4.90/month, 30-day free trial):** Interactive simulators, real Git semantic diffs vs `HEAD` or any ref, hardened 100/A blueprint & patch generators, and CI-ready SARIF 2.1.0 / Markdown / JSON exports.
 - **Pro Organization ($9.90/month, 30-day free trial):** Full Pro suite with JetBrains Account / License Vault team seat management.
@@ -24,7 +24,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36829-openapi-contract-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/openapi-contract-guard.html
-- **Category:** API & Contracts
+- **Category:** APIs & Schemas
 - **Plugin ID:** `com.craftcamp.openapiguard`
 - **Product Code:** `POPENAPIGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -66,7 +66,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/logpulse-studio.html
-- **Category:** Observability & Data
+- **Category:** Data & Observability
 - **Plugin ID:** `com.craftcamp.logpulse`
 - **Product Code:** `PLOGPULSESTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -97,7 +97,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36830-har-trace-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/har-trace-studio.html
-- **Category:** Observability & Data
+- **Category:** Data & Observability
 - **Plugin ID:** `com.craftcamp.hartracestudio`
 - **Product Code:** `PHARTRACESTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -129,7 +129,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/envmatrix-guard.html
-- **Category:** Security & Auth
+- **Category:** Security & Secrets
 - **Plugin ID:** `com.craftcamp.envmatrix`
 - **Product Code:** `PENVMATRIX`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -181,7 +181,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36832-proto--grpc-contract-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/proto-grpc-guard.html
-- **Category:** API & Contracts
+- **Category:** APIs & Schemas
 - **Plugin ID:** `com.craftcamp.protoguard`
 - **Product Code:** `PPROTOGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -226,7 +226,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36833-graphql-contract-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/graphql-contract-guard.html
-- **Category:** API & Contracts
+- **Category:** APIs & Schemas
 - **Plugin ID:** `com.craftcamp.graphqlguard`
 - **Product Code:** `PGRAPHQLGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -269,7 +269,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36834-actionsguard-github-actions-security-lint--runner-cost-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/actions-guard-studio.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.actionsguard`
 - **Product Code:** `PACTIONSGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -311,7 +311,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36835-webhook--hmac-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/webhook-replay-studio.html
-- **Category:** API & Contracts
+- **Category:** APIs & Schemas
 - **Plugin ID:** `com.craftcamp.webhookstudio`
 - **Product Code:** `PWEBHOOKSTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -342,7 +342,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jwt-oauth-studio.html
-- **Category:** Security & Auth
+- **Category:** Security & Secrets
 - **Plugin ID:** `com.craftcamp.jwtstudio`
 - **Product Code:** `PJWTTOKENSTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -390,7 +390,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36839-docker--compose-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/docker-compose-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.dockerguard`
 - **Product Code:** `PDOCKERGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -435,7 +435,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36840-sql-migration--query-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/sql-migration-guard.html
-- **Category:** Observability & Data
+- **Category:** Data & Observability
 - **Plugin ID:** `com.craftcamp.sqlmigrationguard`
 - **Product Code:** `PSQLMIGRATE`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -495,7 +495,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36841-cron--rrule-schedule-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/cron-rrule-studio.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.cronstudio`
 - **Product Code:** `PCRONSTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -526,7 +526,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/k8s-helm-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.k8sguard`
 - **Product Code:** `PKUBEGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -570,7 +570,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36844-tls--x-509-cert-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/tls-cert-studio.html
-- **Category:** Security & Auth
+- **Category:** Security & Secrets
 - **Plugin ID:** `com.craftcamp.certstudio`
 - **Product Code:** `PCERTSTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -612,7 +612,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/terraform-hcl-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.terraformguard`
 - **Product Code:** `PTERRAFORMGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -667,7 +667,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36847-regex--glob-pattern-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/regex-glob-studio.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.regexstudio`
 - **Product Code:** `PREGEXSTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -703,7 +703,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36851-json-schema--payload-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/json-schema-studio.html
-- **Category:** API & Contracts
+- **Category:** APIs & Schemas
 - **Plugin ID:** `com.craftcamp.jsonschemastudio`
 - **Product Code:** `PGNJSONSCHEMA`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -740,7 +740,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36848-csv--tabular-data-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/csv-data-studio.html
-- **Category:** Observability & Data
+- **Category:** Data & Observability
 - **Plugin ID:** `com.craftcamp.csvstudio`
 - **Product Code:** `PCSVDATASTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -778,7 +778,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/nginx-caddy-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.nginxguard`
 - **Product Code:** `PNGINXGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -829,7 +829,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36850-license--sbom-supply-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/sbom-license-guard.html
-- **Category:** Security & Auth
+- **Category:** Security & Secrets
 - **Plugin ID:** `com.craftcamp.sbomguard`
 - **Product Code:** `PSBOMGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -870,7 +870,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36852-secrets--entropy-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/secrets-entropy-guard.html
-- **Category:** Security & Auth
+- **Category:** Security & Secrets
 - **Plugin ID:** `com.craftcamp.secretsguard`
 - **Product Code:** `PSECRETSGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -938,7 +938,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36853-iam--rbac-policy-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/iam-rbac-guard.html
-- **Category:** Security & Auth
+- **Category:** Security & Secrets
 - **Plugin ID:** `com.craftcamp.iamguard`
 - **Product Code:** `PIAMRBACGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -988,7 +988,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36854-makefile--taskfile-studio
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/makefile-task-studio.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.taskstudio`
 - **Product Code:** `PTASKFILESTUDIO`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1035,7 +1035,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36856-i18n--locale-key-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/i18n-locale-guard.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.i18nguard`
 - **Product Code:** `PLOCALEKEYGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1081,7 +1081,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36857-asyncapi--event-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/asyncapi-event-guard.html
-- **Category:** API & Contracts
+- **Category:** APIs & Schemas
 - **Plugin ID:** `com.craftcamp.asyncapiguard`
 - **Product Code:** `PASYNCAPIGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1128,7 +1128,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36858-gitlab--bitbucket-ci-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/gitlab-bitbucket-ci-guard.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.gitciguard`
 - **Product Code:** `PGITLABCIGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1175,7 +1175,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36859-feature-flag--config-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/feature-flag-config-guard.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.flagguard`
 - **Product Code:** `PFLAGGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1219,7 +1219,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36861-prometheus--alert-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/prometheus-alert-guard.html
-- **Category:** Observability & Data
+- **Category:** Data & Observability
 - **Plugin ID:** `com.craftcamp.promguard`
 - **Product Code:** `PPROMGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1266,7 +1266,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36907-opentelemetry--trace-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/otel-trace-guard.html
-- **Category:** Observability & Data
+- **Category:** Data & Observability
 - **Plugin ID:** `com.craftcamp.otelguard`
 - **Product Code:** `POTELGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1313,7 +1313,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36913-redis--cache-policy-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/redis-cache-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.redisguard`
 - **Product Code:** `PREDISGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1360,7 +1360,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36983-kafka--avro-schema-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/kafka-avro-guard.html
-- **Category:** API & Contracts
+- **Category:** APIs & Schemas
 - **Plugin ID:** `com.craftcamp.kafkaguard`
 - **Product Code:** `PKAFKAGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1407,7 +1407,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/36996-http-security--csp-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/http-security-csp-guard.html
-- **Category:** Security & Auth
+- **Category:** Security & Secrets
 - **Plugin ID:** `com.craftcamp.cspguard`
 - **Product Code:** `PCSPGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1454,7 +1454,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37030-prisma--drizzle-schema-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/prisma-drizzle-guard.html
-- **Category:** Observability & Data
+- **Category:** Data & Observability
 - **Plugin ID:** `com.craftcamp.prismaguard`
 - **Product Code:** `PPRISMAGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1501,7 +1501,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37031-envoy--gateway-route-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/envoy-gateway-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.envoyguard`
 - **Product Code:** `PENVOYGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1548,7 +1548,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37032-mcp--ai-agent-config-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/mcp-agent-config-guard.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.mcpguard`
 - **Product Code:** `PMCPGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1595,7 +1595,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37033-ansible--cloud-init-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/ansible-cloudinit-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.ansibleguard`
 - **Product Code:** `PANSIBLEGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1642,7 +1642,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37034-cloudformation--sam-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/cfn-sam-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.cfnguard`
 - **Product Code:** `PCFNGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1689,7 +1689,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37035-argocd--flux-gitops-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/argocd-flux-guard.html
-- **Category:** DevOps & IaC
+- **Category:** Cloud & DevOps
 - **Plugin ID:** `com.craftcamp.gitopsguard`
 - **Product Code:** `PGITOPSGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1736,7 +1736,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37036-jenkins--circleci-pipe-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jenkins-circleci-guard.html
-- **Category:** CI/CD & Frameworks
+- **Category:** CI/CD & Workflows
 - **Plugin ID:** `com.craftcamp.jenkinsguard`
 - **Product Code:** `PJENKINSGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1783,7 +1783,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37037-grafana--datadog-dash-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/grafana-datadog-guard.html
-- **Category:** Observability & Data
+- **Category:** Data & Observability
 - **Plugin ID:** `com.craftcamp.grafanaguard`
 - **Product Code:** `PGRAFANAGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)
@@ -1830,7 +1830,7 @@
 
 - **JetBrains Marketplace URL:** https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard
 - **Docs Page:** https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/stripe-billing-guard.html
-- **Category:** API & Contracts
+- **Category:** APIs & Schemas
 - **Plugin ID:** `com.craftcamp.stripeguard`
 - **Product Code:** `PSTRIPEGUARD`
 - **Version:** `2026.1.0` (JetBrains IDE Build `242+`)

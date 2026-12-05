@@ -7,15 +7,16 @@
   --border: #24324b;
   --border-strong: #334669;
   --text: #f1f5f9;
-  --text-muted: #94a3b8;
-  --text-dim: #64748b;
+  --text-muted: #cbd5e1;
+  --text-dim: #94a3b8;
   --accent: #38bdf8;
-  --accent-strong: #0ea5e9;
-  --accent-bg: rgba(56, 189, 248, 0.12);
-  --pro: #a78bfa;
-  --pro-bg: rgba(167, 139, 250, 0.14);
-  --free: #34d399;
-  --free-bg: rgba(52, 211, 153, 0.12);
+  --accent-strong: #38bdf8;
+  --btn-primary-fg: #06131f;
+  --accent-bg: rgba(56, 189, 248, 0.14);
+  --pro: #c4b5fd;
+  --pro-bg: rgba(167, 139, 250, 0.16);
+  --free: #6ee7b7;
+  --free-bg: rgba(52, 211, 153, 0.14);
   --radius: 12px;
   --radius-sm: 8px;
   --max-w: 1180px;
@@ -30,11 +31,12 @@
     --border: #e2e8f0;
     --border-strong: #cbd5e1;
     --text: #0f172a;
-    --text-muted: #475569;
-    --text-dim: #64748b;
-    --accent: #0284c7;
+    --text-muted: #334155;
+    --text-dim: #475569;
+    --accent: #0369a1;
     --accent-strong: #0369a1;
-    --accent-bg: rgba(2, 132, 199, 0.08);
+    --btn-primary-fg: #ffffff;
+    --accent-bg: rgba(3, 105, 161, 0.08);
     --pro: #6d28d9;
     --pro-bg: rgba(109, 40, 217, 0.09);
     --free: #047857;
@@ -145,6 +147,45 @@ code {
 }
 .hero-stats strong { color: var(--text); }
 
+/* IDE Compatibility Chip Bar */
+.ide-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.ide-strip-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-dim);
+  margin-right: 4px;
+}
+.ide-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 4px 11px;
+}
+.ide-chip::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--free);
+  flex-shrink: 0;
+}
+
 /* Tier Comparison Strip */
 .tier-grid {
   display: grid;
@@ -161,17 +202,20 @@ code {
 .tier-card.pro { border-color: rgba(167, 139, 250, 0.45); }
 .tier-head {
   display: flex;
-  align-items: baseline;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px 12px;
   margin-bottom: 8px;
 }
 .tier-head h2 { margin: 0; font-size: 1.05rem; }
 .price-tag {
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  padding: 3px 9px;
+  padding: 3px 10px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .price-tag.free { color: var(--free); background: var(--free-bg); }
 .price-tag.pro { color: var(--pro); background: var(--pro-bg); }
@@ -217,7 +261,7 @@ code {
 .pill.active {
   background: var(--accent-strong);
   border-color: var(--accent-strong);
-  color: #ffffff;
+  color: var(--btn-primary-fg);
 }
 .result-meta {
   font-size: 0.88rem;
@@ -307,7 +351,7 @@ code {
 }
 .btn-primary {
   background: var(--accent-strong);
-  color: #ffffff;
+  color: var(--btn-primary-fg);
 }
 .btn-primary:hover { opacity: 0.92; text-decoration: none; }
 .btn-ghost {
@@ -418,11 +462,72 @@ code {
 .empty-state {
   display: none;
   text-align: center;
-  padding: 40px 20px;
+  padding: 36px 20px;
   border: 1px dashed var(--border-strong);
   border-radius: var(--radius);
   color: var(--text-muted);
   margin-bottom: 32px;
+}
+.empty-state p { margin: 0 0 12px; }
+
+/* Local Offline IDE vs Cloud SaaS Comparison Table */
+.compare-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  margin: 28px 0;
+}
+.compare-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 16px;
+}
+.compare-head h2 { margin: 0; font-size: 1.2rem; }
+.compare-head p { margin: 0; font-size: 0.88rem; color: var(--text-muted); }
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.compare-table th,
+.compare-table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-top: 1px solid var(--border);
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+.compare-table thead th {
+  border-top: none;
+  border-bottom: 2px solid var(--border-strong);
+  font-size: 0.84rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-dim);
+}
+.compare-table th.col-local,
+.compare-table td.col-local {
+  background: var(--accent-bg);
+}
+.compare-table thead th.col-local {
+  color: var(--accent);
+}
+.compare-table td.col-dim {
+  font-weight: 700;
+  color: var(--text);
+  width: 22%;
+}
+.compare-table td.col-local {
+  color: var(--text);
+  width: 41%;
+}
+.compare-table td.col-cloud {
+  color: var(--text-muted);
+  width: 37%;
 }
 
 .cross-promo {
@@ -490,13 +595,17 @@ code {
   gap: 12px;
 }
 
+#catalog, #pricing, #compare, #faq, .cat-section { scroll-margin-top: 76px; }
+
 @media (max-width: 960px) {
   .plugin-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .detail-sections { grid-template-columns: 1fr; }
   .ide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
-  .header-inner { flex-wrap: wrap; padding: 10px 0; }
+  #catalog, #pricing, #compare, #faq, .cat-section { scroll-margin-top: 132px; }
+  .header-inner { flex-wrap: wrap; padding: 10px 20px; }
+  .hero-kicker { border-radius: 8px; line-height: 1.35; }
   .tier-grid { grid-template-columns: 1fr; }
   .plugin-grid { grid-template-columns: 1fr; }
   .ide-grid { grid-template-columns: 1fr; }
@@ -505,4 +614,38 @@ code {
   .cta-box { width: 100%; min-width: 0; }
   .cross-promo .btn { width: 100%; }
   .card-actions { flex-wrap: wrap; }
+  .compare-section { padding: 16px; }
+  .compare-table thead { display: none; }
+  .compare-table,
+  .compare-table tbody,
+  .compare-table tr,
+  .compare-table td { display: block; width: 100%; }
+  .compare-table tr {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  .compare-table tr:last-child { margin-bottom: 0; }
+  .compare-table td {
+    width: 100% !important;
+    padding: 10px 12px;
+    border-top: 1px solid var(--border);
+  }
+  .compare-table td.col-dim {
+    border-top: none;
+    background: var(--bg-elevated);
+    font-size: 0.92rem;
+  }
+  .compare-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--text-dim);
+    margin-bottom: 4px;
+  }
+  .compare-table td.col-local[data-label]::before { color: var(--accent); }
 }
