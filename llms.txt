@@ -7,8 +7,9 @@
 - Official JetBrains Marketplace Vendor Page: https://plugins.jetbrains.com/vendor/geminineon
 - GitHub Repository: https://github.com/CraftCamp1/geminineon-jetbrains-plugins
 - Sitemap: https://craftcamp1.github.io/geminineon-jetbrains-plugins/sitemap.xml
-- Sibling Hub (Hosted Apify Remote MCP Servers): https://craftcamp1.github.io/apify-mcp-servers/
-- Sibling Tool (MCP Config Guard — CLI, Reusable GitHub Action & VS Code Extension): https://craftcamp1.github.io/mcp-config-guard/
+- Sibling Hub (Hosted Apify Remote MCP Servers — 10 Public Actors): https://craftcamp1.github.io/apify-mcp-servers/
+- Sibling Tool (MCP Config Guard v1.1.0 — npm `npx mcp-config-guard`, PyPI `pip install mcp-config-guard`, GitHub Action & VS Code Extension): https://craftcamp1.github.io/mcp-config-guard/
+- Sibling App (LongTail Pulse — Solana Pre-Swap Risk Check): https://craftcamp1.github.io/coingecko-longtail-web/
 
 ## Licensing, Compatibility & Local-First Advantage
 
@@ -82,3 +83,18 @@ GitHub Actions, GitLab/Bitbucket CI, Jenkins/CircleCI, Cron, Regex, Makefiles, i
 - [Feature Flag & Config Guard](https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/feature-flag-config-guard.html) (Marketplace #36859: https://plugins.jetbrains.com/plugin/36859-feature-flag--config-guard) — Files: `flags.json, flags.yaml, launchdarkly*.json, unleash*.json` — Feature Flag & Config Guard brings pure-JVM offline feature-flag inventory exploration, codebase call-site cross-referencing, 12-rule hygiene & drift linting...
 - [MCP & AI Agent Config Guard](https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/mcp-agent-config-guard.html) (Marketplace #37032: https://plugins.jetbrains.com/plugin/37032-mcp--ai-agent-config-guard) — Files: `claude_desktop_config.json, .mcp.json, .cursor/mcp.json, .vscode/mcp.json` — MCP & AI Agent Config Guard brings 100% offline, pure-JVM Model Context Protocol (MCP) and AI agent configuration parsing, 14-rule...
 - [Jenkins & CircleCI Pipe Guard](https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jenkins-circleci-guard.html) (Marketplace #37036: https://plugins.jetbrains.com/plugin/37036-jenkins--circleci-pipe-guard) — Files: `Jenkinsfile, Jenkinsfile.*, *.jenkinsfile, .circleci/config.yml` — Jenkins & CircleCI Pipe Guard brings 100% offline, pure-JVM CI/CD pipeline parsing, 14-rule security/supply-chain/runner-cost linting, interactive pipeline...
+
+## CraftCamp1 Hosted Apify MCP Servers (10 Public Actors) & MCP Config Guard CLI
+
+- Hub & Zero-Auth Starters: https://craftcamp1.github.io/apify-mcp-servers/
+- [ATS Career Jobs MCP](https://apify.com/salmon_chaparral/ats-career-jobs-mcp) — Greenhouse, Lever, and Ashby career-site jobs
+- [Domain Contact & Tech Enricher MCP](https://apify.com/salmon_chaparral/domain-contact-tech-enricher) — B2B contacts, emails, and tech stack detection
+- [Shopify Store Intel MCP](https://apify.com/salmon_chaparral/shopify-store-intel) — Store catalogs, apps, themes, and contacts
+- [SEO & LLMs.txt Auditor MCP](https://apify.com/salmon_chaparral/seo-llms-auditor) — Technical SEO, schema, and AI-crawlability audits
+- [Mobile App Store Intel MCP](https://apify.com/salmon_chaparral/mobile-app-store-intel) — iOS App Store and Google Play metadata and reviews
+- [News & RSS Article MCP](https://apify.com/salmon_chaparral/news-rss-article-mcp) — Real-time news feeds and clean article extraction
+- [Prediction Markets MCP](https://apify.com/salmon_chaparral/prediction-markets-mcp) — Polymarket and Kalshi live odds and orderbooks
+- [SEC EDGAR Filings MCP](https://apify.com/salmon_chaparral/sec-edgar-filings-mcp) — 10-K, 8-K, XBRL, Form 4, and Form D filings
+- [Substack & Podcast Intel MCP](https://apify.com/salmon_chaparral/substack-podcast-intel) — Newsletters, podcast episodes, and transcripts
+- [Extension & Plugin Intel MCP](https://apify.com/salmon_chaparral/extension-plugin-intel) — Chrome Web Store, VS Code, and JetBrains marketplace data
+- [MCP Config Guard CLI & GitHub Action (v1.1.0)](https://craftcamp1.github.io/mcp-config-guard/) — Free offline security linter (`npx mcp-config-guard` / `pip install mcp-config-guard`) matching Marketplace #37032 rules in CI
