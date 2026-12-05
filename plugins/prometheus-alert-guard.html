@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prometheus &amp; Alert Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Prometheus &amp; Alert Guard brings offline Prometheus configuration auditing, 14-rule PromQL, Alerting &amp; Alertmanager quality linting, interactive...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/prometheus-alert-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Prometheus &amp; Alert Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Prometheus &amp; Alert Guard brings offline Prometheus configuration auditing, 14-rule PromQL, Alerting &amp; Alertmanager quality linting, interactive...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/prometheus-alert-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Prometheus &amp; Alert Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="Prometheus &amp; Alert Guard brings offline Prometheus configuration auditing, 14-rule PromQL, Alerting &amp; Alertmanager quality linting, interactive...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Prometheus & Alert Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Observability & Data", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Prometheus & Alert Guard brings offline Prometheus configuration auditing, 14-rule PromQL, Alerting & Alertmanager quality linting, interactive Alertmanager route & inhibition simulation, Google SRE Multi-Window Multi-Burn-Rate (MWMBR) SLO rule generation, semantic Git breaking-change diffs, and Mermaid/Runbook/JSON/SARIF 2.1.0 export to every JetBrains IDE (including Community Editions) — pure-JVM with zero external binaries.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/prometheus-alert-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36861-prometheus--alert-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36861-prometheus--alert-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Prometheus & Alertmanager Workspace Explorer: Pure-JVM offline parser for prometheus.yml, Prometheus alerting & recording rule groups (*rules*.yml, *alerts*.yml), Kubernetes PrometheusRule CRDs, and alertmanager.yml with a rule/group/route/receiver tree and exact 1-based click-to-line navigation.", "14-Rule PromQL, Alerting & Alertmanager Quality Linter (PROM001–PROM014): Detects missing severity labels, missing summary/description or runbook_url annotations, missing for: flapping protection, rate()/increase() on non-counters or windows shorter than 2x scrape_interval, irate() in alerts, unbounded .*/.+ regex scans, high-cardinality by (...) labels (user_id, request_id, ip, trace_id), duplicate rule names, invalid level:metric:operations recording names, risky == 0/!= vector matching, undefined Alertmanager receivers, shadowed unreachable routes, missing routing timers or hardcoded webhook/Slack tokens, and invalid scrape timeouts with a 0–100 SRE readiness score (A–F).", "Interactive Alertmanager Route & Inhibition Simulator: Evaluate sample alert labels (alertname, severity, service, env, team) across the Alertmanager routing tree (matchers, continue, group_by, inhibit_rules) to inspect matched route paths, target receivers, grouping keys, and inhibition outcomes.", "Multi-Window Multi-Burn-Rate (MWMBR) Google SRE SLO Rule Generator: Generate production-ready Prometheus recording and page/ticket alerting YAML (5m/1h fast burn, 30m/6h slow burn, 2h/24h ticket) from a target SLO % and metric selector.", "Semantic Git Breaking-Change Diff & Compliance Exports: Diff against HEAD or any Git ref (DIFF001–DIFF005: removed rules, loosened thresholds, disabled paging routes, new CRITICAL/HIGH PromQL regressions, recording/scrape drift), plus Mermaid Routing Tree, Markdown SRE Runbook, JSON, and SARIF 2.1.0 exports."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36861-prometheus--alert-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36861-prometheus--alert-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36861-prometheus--alert-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-observability-data">Observability &amp; Data</a> /
+    <span>Prometheus &amp; Alert Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/prometheus-alert-guard.svg" alt="Prometheus &amp; Alert Guard icon" width="56" height="56">
+      <div>
+        <h1>Prometheus &amp; Alert Guard</h1>
+        <p class="detail-lead"><b>Prometheus &amp; Alert Guard</b> brings offline Prometheus configuration auditing, 14-rule PromQL, Alerting &amp; Alertmanager quality linting, interactive Alertmanager route &amp; inhibition simulation, Google SRE Multi-Window Multi-Burn-Rate (MWMBR) SLO rule generation, semantic Git breaking-change diffs, and Mermaid/Runbook/JSON/SARIF 2.1.0 export to every JetBrains IDE (including Community Editions) — pure-JVM with zero external binaries.</p>
+        <div class="badge-row">
+          <span class="badge">Observability &amp; Data</span>
+          <span class="badge">Marketplace #36861</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.promguard</span>
+          <span class="badge">Product Code: PPROMGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36861-prometheus--alert-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Prometheus &amp; Alertmanager Workspace Explorer:</b> Pure-JVM offline parser for <code>prometheus.yml</code>, Prometheus alerting &amp; recording rule groups (<code>*rules*.yml</code>, <code>*alerts*.yml</code>), Kubernetes <code>PrometheusRule</code> CRDs, and <code>alertmanager.yml</code> with a rule/group/route/receiver tree and exact 1-based click-to-line navigation.</li>
+          <li><b>14-Rule PromQL, Alerting &amp; Alertmanager Quality Linter (<code>PROM001</code>–<code>PROM014</code>):</b> Detects missing <code>severity</code> labels, missing <code>summary</code>/<code>description</code> or <code>runbook_url</code> annotations, missing <code>for:</code> flapping protection, <code>rate()</code>/<code>increase()</code> on non-counters or windows shorter than 2x <code>scrape_interval</code>, <code>irate()</code> in alerts, unbounded <code>.*</code>/<code>.+</code> regex scans, high-cardinality <code>by (...)</code> labels (<code>user_id</code>, <code>request_id</code>, <code>ip</code>, <code>trace_id</code>), duplicate rule names, invalid <code>level:metric:operations</code> recording names, risky <code>== 0</code>/<code>!=</code> vector matching, undefined Alertmanager receivers, shadowed unreachable routes, missing routing timers or hardcoded webhook/Slack tokens, and invalid scrape timeouts with a 0–100 SRE readiness score (A–F).</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Interactive Alertmanager Route &amp; Inhibition Simulator:</b> Evaluate sample alert labels (<code>alertname</code>, <code>severity</code>, <code>service</code>, <code>env</code>, <code>team</code>) across the Alertmanager routing tree (<code>matchers</code>, <code>continue</code>, <code>group_by</code>, <code>inhibit_rules</code>) to inspect matched route paths, target receivers, grouping keys, and inhibition outcomes.</li>
+          <li><b>Multi-Window Multi-Burn-Rate (MWMBR) Google SRE SLO Rule Generator:</b> Generate production-ready Prometheus recording and page/ticket alerting YAML (5m/1h fast burn, 30m/6h slow burn, 2h/24h ticket) from a target SLO % and metric selector.</li>
+          <li><b>Semantic Git Breaking-Change Diff &amp; Compliance Exports:</b> Diff against <code>HEAD</code> or any Git ref (<code>DIFF001</code>–<code>DIFF005</code>: removed rules, loosened thresholds, disabled paging routes, new CRITICAL/HIGH PromQL regressions, recording/scrape drift), plus Mermaid Routing Tree, Markdown SRE Runbook, JSON, and SARIF 2.1.0 exports.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More Observability &amp; Data Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/logpulse-studio.svg" alt="LogPulse JSON Log Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="logpulse-studio.html">LogPulse JSON Log Studio</a></h3>
+              <div class="card-meta">#36836 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">LogPulse is a fast, all-IDE structured log studio for .log, .jsonl, and .ndjson files across IntelliJ IDEA (Community &amp; Ultimate), WebStorm, PyCharm, GoLand...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="logpulse-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/har-trace-studio.svg" alt="HAR Trace Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="har-trace-studio.html">HAR Trace Studio</a></h3>
+              <div class="card-meta">#36830 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">HAR Trace Studio turns unreadable minified .har HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast, native...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="har-trace-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36830-har-trace-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/sql-migration-guard.svg" alt="SQL Migration &amp; Query Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="sql-migration-guard.html">SQL Migration &amp; Query Guard</a></h3>
+              <div class="card-meta">#36840 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">SQL Migration &amp; Query Guard catches production database lock hazards, destructive DDL, schema drift, and slow query plans before merge — offline, with zero...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="sql-migration-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36840-sql-migration--query-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

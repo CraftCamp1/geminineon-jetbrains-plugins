@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#141B2D"/>
+  <!-- Pipeline Guard Shield -->
+  <path d="M20 6L31.5 10.6V20.2C31.5 27 26.6 32.1 20 34.4C13.4 32.1 8.5 27 8.5 20.2V10.6L20 6Z" fill="#1E3A5F" stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- CI Pipeline DAG Nodes & Edges -->
+  <path d="M14.5 16.5H19.5L22.5 13.5H25.5M19.5 16.5L22.5 21.5H25.5" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14.5" cy="16.5" r="2.2" fill="#F97316" stroke="#FFF7ED" stroke-width="1"/>
+  <circle cx="25.5" cy="13.5" r="2.2" fill="#38BDF8" stroke="#F0F9FF" stroke-width="1"/>
+  <circle cx="25.5" cy="21.5" r="2.2" fill="#38BDF8" stroke="#F0F9FF" stroke-width="1"/>
+  <!-- Verified Guard Badge -->
+  <circle cx="30.5" cy="29.5" r="5.5" fill="#10B981" stroke="#ECFDF5" stroke-width="1.2"/>
+  <path d="M28.1 29.5L29.7 31.1L33 27.7" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

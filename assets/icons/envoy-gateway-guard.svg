@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#18122B"/>
+  <!-- Gateway Route Shield -->
+  <path d="M20 5.5L31.5 10.2V20.4C31.5 27.2 26.6 32.3 20 34.5C13.4 32.3 8.5 27.2 8.5 20.4V10.2L20 5.5Z" fill="#3B1D74" stroke="#A78BFA" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Ingress Split Route Paths -->
+  <circle cx="14.2" cy="20" r="2.2" fill="#EDE9FE"/>
+  <circle cx="25.6" cy="14.5" r="2.1" fill="#38BDF8"/>
+  <circle cx="25.6" cy="25.5" r="2.1" fill="#34D399"/>
+  <path d="M16.4 19.3L23.5 15.2M16.4 20.7L23.5 24.8" stroke="#DDD6FE" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Guard Check Badge -->
+  <circle cx="30.5" cy="29.8" r="5.2" fill="#10B981" stroke="#ECFDF5" stroke-width="1.2"/>
+  <path d="M28.2 29.8L29.7 31.3L32.9 28.1" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

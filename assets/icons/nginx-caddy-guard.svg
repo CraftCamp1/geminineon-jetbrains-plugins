@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#0B2219"/>
+  <!-- Reverse proxy routing hexagon (Nginx emerald + Caddy cyan split) -->
+  <path d="M18.5 7.5L28 13V24L18.5 29.5L9 24V13L18.5 7.5Z" fill="#065F46" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Proxy routing arrow paths -->
+  <path d="M13.5 22.5V14.5L23.5 22.5V14.5" stroke="#A7F3D0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cyan/Emerald Guard Shield -->
+  <path d="M28.5 18.2L35 20.6V26.3C35 30.2 32.1 33 28.5 34.4C24.9 33 22 30.2 22 26.3V20.6L28.5 18.2Z" fill="#0284C7" stroke="#7DD3FC" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M25.8 26.3L27.7 28.2L31.4 24.3" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

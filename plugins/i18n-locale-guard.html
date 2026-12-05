@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>i18n &amp; Locale Key Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="i18n &amp; Locale Key Guard brings offline multi-format localization catalog auditing, 12-rule ICU &amp; translation quality linting, codebase dead/missing key...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/i18n-locale-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="i18n &amp; Locale Key Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="i18n &amp; Locale Key Guard brings offline multi-format localization catalog auditing, 12-rule ICU &amp; translation quality linting, codebase dead/missing key...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/i18n-locale-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="i18n &amp; Locale Key Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="i18n &amp; Locale Key Guard brings offline multi-format localization catalog auditing, 12-rule ICU &amp; translation quality linting, codebase dead/missing key...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "i18n & Locale Key Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "CI/CD & Frameworks", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "i18n & Locale Key Guard brings offline multi-format localization catalog auditing, 12-rule ICU & translation quality linting, codebase dead/missing key scanning, semantic Git coverage & placeholder diffs, and canonical stub/XLIFF/CSV/SARIF export to every JetBrains IDE (including Community Editions) — pure-JVM with zero external binaries.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/i18n-locale-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36856-i18n--locale-key-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36856-i18n--locale-key-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Multi-Format Locale Catalog Parser & Matrix Explorer: Pure-JVM offline parser for JSON (flat & nested i18next / react-intl / Next.js), YAML (Rails / Flutter), Java .properties, Android strings.xml, Apple .strings, and GNU .po gettext files with per-locale coverage percentages and exact 1-based click-to-line navigation.", "12-Rule Localization & ICU Quality Linter (I18N001–I18N012): Catches missing keys vs base locale, extra/orphan keys, ICU/Handlebars/printf placeholder mismatches ({name}, {{count}}, %s, %1$d), broken/unbalanced ICU MessageFormat braces & plural/select syntax, empty values, suspected untranslated copies, mismatched HTML/XML tags, duplicate keys in the same file, key naming convention drift, leading/trailing whitespace & newline mismatches, RTL/BiDi control-char hazards, and invalid BCP-47 locale tags with a 0–100 coverage & quality score.", "Codebase Usage & Dead/Missing Key Scanner: Scans .ts, .tsx, .js, .jsx, .kt, .java, .py, .go, .vue, and .svelte files for t(...), $t(...), i18n.t(...), formatMessage({ id: ... }), R.string.*, and getString(...) to detect missing-in-catalog runtime bugs and unused dead keys.", "Semantic Git Coverage & Breaking-Placeholder Diff: Diffs against HEAD or any Git ref/baseline to catch dropped translation keys, broken placeholders, and per-locale coverage regressions.", "Auto-Sync Canonical Stub Generator & Translator Exports: Fills missing locale keys with [TODO:<locale>] stubs sorted canonically, plus XLIFF 1.2, RFC-4180 CSV translator handoff, Markdown, JSON, and SARIF 2.1.0 export."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36856-i18n--locale-key-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36856-i18n--locale-key-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36856-i18n--locale-key-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-cicd-frameworks">CI/CD &amp; Frameworks</a> /
+    <span>i18n &amp; Locale Key Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/i18n-locale-guard.svg" alt="i18n &amp; Locale Key Guard icon" width="56" height="56">
+      <div>
+        <h1>i18n &amp; Locale Key Guard</h1>
+        <p class="detail-lead"><b>i18n &amp; Locale Key Guard</b> brings offline multi-format localization catalog auditing, 12-rule ICU &amp; translation quality linting, codebase dead/missing key scanning, semantic Git coverage &amp; placeholder diffs, and canonical stub/XLIFF/CSV/SARIF export to every JetBrains IDE (including Community Editions) — pure-JVM with zero external binaries.</p>
+        <div class="badge-row">
+          <span class="badge">CI/CD &amp; Frameworks</span>
+          <span class="badge">Marketplace #36856</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.i18nguard</span>
+          <span class="badge">Product Code: PLOCALEKEYGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36856-i18n--locale-key-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Format Locale Catalog Parser &amp; Matrix Explorer:</b> Pure-JVM offline parser for JSON (flat &amp; nested i18next / react-intl / Next.js), YAML (Rails / Flutter), Java <code>.properties</code>, Android <code>strings.xml</code>, Apple <code>.strings</code>, and GNU <code>.po</code> gettext files with per-locale coverage percentages and exact 1-based click-to-line navigation.</li>
+          <li><b>12-Rule Localization &amp; ICU Quality Linter (<code>I18N001</code>–<code>I18N012</code>):</b> Catches missing keys vs base locale, extra/orphan keys, ICU/Handlebars/printf placeholder mismatches (<code>{name}</code>, <code>{{count}}</code>, <code>%s</code>, <code>%1&#36;d</code>), broken/unbalanced ICU MessageFormat braces &amp; plural/select syntax, empty values, suspected untranslated copies, mismatched HTML/XML tags, duplicate keys in the same file, key naming convention drift, leading/trailing whitespace &amp; newline mismatches, RTL/BiDi control-char hazards, and invalid BCP-47 locale tags with a 0–100 coverage &amp; quality score.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Codebase Usage &amp; Dead/Missing Key Scanner:</b> Scans <code>.ts</code>, <code>.tsx</code>, <code>.js</code>, <code>.jsx</code>, <code>.kt</code>, <code>.java</code>, <code>.py</code>, <code>.go</code>, <code>.vue</code>, and <code>.svelte</code> files for <code>t(...)</code>, <code>&#36;t(...)</code>, <code>i18n.t(...)</code>, <code>formatMessage({ id: ... })</code>, <code>R.string.*</code>, and <code>getString(...)</code> to detect missing-in-catalog runtime bugs and unused dead keys.</li>
+          <li><b>Semantic Git Coverage &amp; Breaking-Placeholder Diff:</b> Diffs against HEAD or any Git ref/baseline to catch dropped translation keys, broken placeholders, and per-locale coverage regressions.</li>
+          <li><b>Auto-Sync Canonical Stub Generator &amp; Translator Exports:</b> Fills missing locale keys with <code>[TODO:&lt;locale&gt;]</code> stubs sorted canonically, plus XLIFF 1.2, RFC-4180 CSV translator handoff, Markdown, JSON, and SARIF 2.1.0 export.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More CI/CD &amp; Frameworks Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/actions-guard-studio.svg" alt="ActionsGuard CI Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="actions-guard-studio.html">ActionsGuard CI Studio</a></h3>
+              <div class="card-meta">#36834 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">ActionsGuard audits GitHub Actions workflows for supply-chain security vulnerabilities, CI lint defects, job DAG bugs, and runner billing explosions across every...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="actions-guard-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36834-actionsguard-github-actions-security-lint--runner-cost-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/cron-rrule-studio.svg" alt="Cron &amp; RRule Schedule Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="cron-rrule-studio.html">Cron &amp; RRule Schedule Studio</a></h3>
+              <div class="card-meta">#36841 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Cron &amp; RRule Schedule Studio is an offline, zero-dependency in-IDE workbench for parsing, explaining, simulating, auditing, and converting Cron and RFC 5545...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="cron-rrule-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36841-cron--rrule-schedule-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/regex-glob-studio.svg" alt="Regex &amp; Glob Pattern Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="regex-glob-studio.html">Regex &amp; Glob Pattern Studio</a></h3>
+              <div class="card-meta">#36847 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Regex &amp; Glob Pattern Studio is an offline, zero-dependency in-IDE workbench for testing, explaining, auditing, and translating Regular Expressions and...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="regex-glob-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36847-regex--glob-pattern-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#0F1F1C"/>
+  <!-- Outer Guard Shield -->
+  <path d="M20 5.5L32.5 10.2V20.4C32.5 27.6 27.1 32.6 20 35C12.9 32.6 7.5 27.6 7.5 20.4V10.2L20 5.5Z" fill="#065F46" stroke="#34D399" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Feature Flag Mast & Pennant -->
+  <path d="M15 11.8V28.2" stroke="#ECFDF5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M15.8 12.6H26.8L24.1 16.6L26.8 20.6H15.8V12.6Z" fill="#FBBF24" stroke="#FEF3C7" stroke-width="1.1" stroke-linejoin="round"/>
+  <!-- Toggle Switch Pill -->
+  <rect x="18" y="23.2" width="10" height="4.8" rx="2.4" fill="#10B981" stroke="#ECFDF5" stroke-width="1"/>
+  <circle cx="25.5" cy="25.6" r="1.5" fill="#FFFFFF"/>
+</svg>

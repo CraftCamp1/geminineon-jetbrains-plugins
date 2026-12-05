@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#0F172A"/>
+  <!-- Outer Guard Shield -->
+  <path d="M20 5.5L32.5 10.2V20.4C32.5 27.6 27.1 32.6 20 35C12.9 32.6 7.5 27.6 7.5 20.4V10.2L20 5.5Z" fill="#1E293B" stroke="#F97316" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- CI/CD Pipeline Flow Tracks -->
+  <path d="M13 15.5H27M13 22.5H20L24 18.5H27" stroke="#94A3B8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Stage & Job Nodes -->
+  <circle cx="13" cy="15.5" r="2.3" fill="#FB923C" stroke="#FFF7ED" stroke-width="1.1"/>
+  <circle cx="20" cy="15.5" r="2.3" fill="#38BDF8" stroke="#F0F9FF" stroke-width="1.1"/>
+  <circle cx="27" cy="15.5" r="2.3" fill="#34D399" stroke="#ECFDF5" stroke-width="1.1"/>
+  <circle cx="13" cy="22.5" r="2.1" fill="#FBBF24"/>
+  <circle cx="20" cy="26.5" r="2.4" fill="#10B981" stroke="#ECFDF5" stroke-width="1.1"/>
+  <path d="M20 22.5V24.1" stroke="#34D399" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

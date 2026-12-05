@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenTelemetry &amp; Trace Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="OpenTelemetry &amp; Trace Guard brings fast, 100% offline OpenTelemetry Collector, Operator CRD, SDK declarative config, and OTEL_* manifest parsing, 14-rule...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/otel-trace-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="OpenTelemetry &amp; Trace Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="OpenTelemetry &amp; Trace Guard brings fast, 100% offline OpenTelemetry Collector, Operator CRD, SDK declarative config, and OTEL_* manifest parsing, 14-rule...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/otel-trace-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OpenTelemetry &amp; Trace Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="OpenTelemetry &amp; Trace Guard brings fast, 100% offline OpenTelemetry Collector, Operator CRD, SDK declarative config, and OTEL_* manifest parsing, 14-rule...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OpenTelemetry & Trace Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Observability & Data", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "OpenTelemetry & Trace Guard brings fast, 100% offline OpenTelemetry Collector, Operator CRD, SDK declarative config, and OTEL_* manifest parsing, 14-rule reliability/cost/security linting, interactive pipeline data-flow & sampling cost simulation, Git semantic pipeline diffing, and Mermaid/SARIF 2.1.0 audit export to every JetBrains IDE — with zero external runtimes or network calls.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/otel-trace-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36907-opentelemetry--trace-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36907-opentelemetry--trace-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["OTel Collector, CRD, SDK & Manifest Explorer: Pure-JVM offline workspace parser for OpenTelemetry Collector configs, Kubernetes OpenTelemetryCollector CRDs, OTel SDK declarative configs, and OTEL_* env/Helm manifests showing receivers, processors, exporters, connectors, extensions, and service pipelines with exact 1-based click-to-line navigation.", "14-Rule OTel Reliability, Cost & Security Linter (OTEL001–OTEL014): Detects missing or misordered memory_limiter, missing batch processor, plaintext/insecure: true OTLP exporters, hardcoded API keys/Bearer tokens in headers, orphaned components, broken pipeline refs, deprecated logging exporter, missing exporter sending_queue/retry_on_failure, unauthenticated 0.0.0.0 receiver binds, unredacted high-cardinality/PII attributes, unguarded 100% trace sampling, missing resource/service.name, duplicate definitions, and missing health_check extension — scored 0–100 (A–F).", "Interactive Pipeline Data-Flow & Cost/Sampling Simulator: Traces receiver → processor → connector → exporter flows, flags processor ordering hazards, and estimates monthly trace/metric ingestion GB and cost savings from sampling and batching.", "Git Semantic Pipeline Diff (ODIFF001–ODIFF005): Compare working-tree configs against any Git ref (HEAD, branches, tags) or baseline file to catch removed pipelines/exporters, dropped memory_limiter/batch, TLS downgrades, sampling regressions, and net-new CRITICAL/HIGH lint issues.", "Mermaid Pipeline Graph & SARIF 2.1.0 / Markdown / JSON Audit Export: Generate clean Mermaid architecture diagrams and CI-ready audit reports."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36907-opentelemetry--trace-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36907-opentelemetry--trace-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36907-opentelemetry--trace-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-observability-data">Observability &amp; Data</a> /
+    <span>OpenTelemetry &amp; Trace Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/otel-trace-guard.svg" alt="OpenTelemetry &amp; Trace Guard icon" width="56" height="56">
+      <div>
+        <h1>OpenTelemetry &amp; Trace Guard</h1>
+        <p class="detail-lead"><b>OpenTelemetry &amp; Trace Guard</b> brings fast, 100% offline OpenTelemetry Collector, Operator CRD, SDK declarative config, and <code>OTEL_*</code> manifest parsing, 14-rule reliability/cost/security linting, interactive pipeline data-flow &amp; sampling cost simulation, Git semantic pipeline diffing, and Mermaid/SARIF 2.1.0 audit export to every JetBrains IDE — with zero external runtimes or network calls.</p>
+        <div class="badge-row">
+          <span class="badge">Observability &amp; Data</span>
+          <span class="badge">Marketplace #36907</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.otelguard</span>
+          <span class="badge">Product Code: POTELGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36907-opentelemetry--trace-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>OTel Collector, CRD, SDK &amp; Manifest Explorer:</b> Pure-JVM offline workspace parser for OpenTelemetry Collector configs, Kubernetes <code>OpenTelemetryCollector</code> CRDs, OTel SDK declarative configs, and <code>OTEL_*</code> env/Helm manifests showing receivers, processors, exporters, connectors, extensions, and service pipelines with exact 1-based click-to-line navigation.</li>
+          <li><b>14-Rule OTel Reliability, Cost &amp; Security Linter (OTEL001–OTEL014):</b> Detects missing or misordered <code>memory_limiter</code>, missing <code>batch</code> processor, plaintext/<code>insecure: true</code> OTLP exporters, hardcoded API keys/Bearer tokens in headers, orphaned components, broken pipeline refs, deprecated <code>logging</code> exporter, missing exporter <code>sending_queue</code>/<code>retry_on_failure</code>, unauthenticated <code>0.0.0.0</code> receiver binds, unredacted high-cardinality/PII attributes, unguarded 100% trace sampling, missing <code>resource</code>/<code>service.name</code>, duplicate definitions, and missing <code>health_check</code> extension — scored 0–100 (A–F).</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Interactive Pipeline Data-Flow &amp; Cost/Sampling Simulator:</b> Traces receiver &rarr; processor &rarr; connector &rarr; exporter flows, flags processor ordering hazards, and estimates monthly trace/metric ingestion GB and cost savings from sampling and batching.</li>
+          <li><b>Git Semantic Pipeline Diff (ODIFF001–ODIFF005):</b> Compare working-tree configs against any Git ref (<code>HEAD</code>, branches, tags) or baseline file to catch removed pipelines/exporters, dropped <code>memory_limiter</code>/<code>batch</code>, TLS downgrades, sampling regressions, and net-new CRITICAL/HIGH lint issues.</li>
+          <li><b>Mermaid Pipeline Graph &amp; SARIF 2.1.0 / Markdown / JSON Audit Export:</b> Generate clean Mermaid architecture diagrams and CI-ready audit reports.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More Observability &amp; Data Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/logpulse-studio.svg" alt="LogPulse JSON Log Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="logpulse-studio.html">LogPulse JSON Log Studio</a></h3>
+              <div class="card-meta">#36836 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">LogPulse is a fast, all-IDE structured log studio for .log, .jsonl, and .ndjson files across IntelliJ IDEA (Community &amp; Ultimate), WebStorm, PyCharm, GoLand...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="logpulse-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/har-trace-studio.svg" alt="HAR Trace Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="har-trace-studio.html">HAR Trace Studio</a></h3>
+              <div class="card-meta">#36830 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">HAR Trace Studio turns unreadable minified .har HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast, native...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="har-trace-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36830-har-trace-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/sql-migration-guard.svg" alt="SQL Migration &amp; Query Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="sql-migration-guard.html">SQL Migration &amp; Query Guard</a></h3>
+              <div class="card-meta">#36840 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">SQL Migration &amp; Query Guard catches production database lock hazards, destructive DDL, schema drift, and slow query plans before merge — offline, with zero...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="sql-migration-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36840-sql-migration--query-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

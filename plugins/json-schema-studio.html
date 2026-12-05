@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSON Schema &amp; Payload Studio — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="JSON Schema &amp; Payload Studio is a pure-JVM, offline-first JSON Schema Draft 2020-12 &amp; Draft-07 validator, workspace explorer, schema inferrer...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/json-schema-studio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="JSON Schema &amp; Payload Studio — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="JSON Schema &amp; Payload Studio is a pure-JVM, offline-first JSON Schema Draft 2020-12 &amp; Draft-07 validator, workspace explorer, schema inferrer...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/json-schema-studio.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="JSON Schema &amp; Payload Studio — JetBrains Plugin">
+  <meta name="twitter:description" content="JSON Schema &amp; Payload Studio is a pure-JVM, offline-first JSON Schema Draft 2020-12 &amp; Draft-07 validator, workspace explorer, schema inferrer...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "JSON Schema & Payload Studio", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "API & Contracts", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "JSON Schema & Payload Studio is a pure-JVM, offline-first JSON Schema Draft 2020-12 & Draft-07 validator, workspace explorer, schema inferrer, JSONPath/JSON Pointer evaluator, breaking-change auditor, deterministic mock generator, and multi-language type generator across every JetBrains IDE (including Community Editions) — with zero external CLIs required.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/json-schema-studio.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36851-json-schema--payload-studio", "installUrl": "https://plugins.jetbrains.com/plugin/36851-json-schema--payload-studio", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["JSON, YAML & TOML Workspace Explorer: Discover schemas and payloads across your workspace with Draft detection and double-click jump-to-line navigation.", "JSON Schema Draft 2020-12 & Draft-07 Validator: Validate types, required, enum, const, string format (email, uuid, uri, date, date-time, ipv4, ipv6, hostname), numeric bounds, regex pattern, oneOf/anyOf/allOf/not/if-then-else, local $ref/$defs/definitions, nested objects, and tuple/typed arrays with exact RFC 6901 JSON Pointer error paths and line numbers.", "Schema Inference from Sample Payloads: Infer clean Draft 2020-12 or Draft-07 JSON Schemas from sample JSON, YAML, or TOML payloads with automatic format detection and required-field analysis.", "Interactive JSONPath & JSON Pointer Evaluator: Query payloads using RFC 6901 JSON Pointers or JSONPath expressions (wildcards, slices, recursive descent .., and filter predicates [?(@.price < 50)]).", "Semantic JSON Schema Breaking-Change Diff: Compare schemas file-to-file or against real git HEAD to catch tightened numeric/string/array constraints, removed enum values, newly required fields, type narrowing, and additionalProperties: false regressions.", "Deterministic Realistic Mock Payload Generator: Generate reproducible, schema-compliant realistic mock JSON payloads from any JSON Schema using a configurable seed.", "Multi-Language Type Codegen: Generate TypeScript interfaces + Zod schemas, Kotlin @Serializable data classes, Go structs with json tags, and Python Pydantic v2 BaseModel classes in one click.", "SARIF 2.1.0, Markdown & JSON Report Export: Export validation and breaking-change audit reports for CI/CD pipelines and PR reviews."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36851-json-schema--payload-studio"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36851-json-schema--payload-studio"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36851-json-schema--payload-studio"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-api-contracts">API &amp; Contracts</a> /
+    <span>JSON Schema &amp; Payload Studio</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/json-schema-studio.svg" alt="JSON Schema &amp; Payload Studio icon" width="56" height="56">
+      <div>
+        <h1>JSON Schema &amp; Payload Studio</h1>
+        <p class="detail-lead"><b>JSON Schema &amp; Payload Studio</b> is a pure-JVM, offline-first JSON Schema Draft 2020-12 &amp; Draft-07 validator, workspace explorer, schema inferrer, JSONPath/JSON Pointer evaluator, breaking-change auditor, deterministic mock generator, and multi-language type generator across every JetBrains IDE (including Community Editions) — with zero external CLIs required.</p>
+        <div class="badge-row">
+          <span class="badge">API &amp; Contracts</span>
+          <span class="badge">Marketplace #36851</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.jsonschemastudio</span>
+          <span class="badge">Product Code: PGNJSONSCHEMA</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36851-json-schema--payload-studio" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>JSON, YAML &amp; TOML Workspace Explorer:</b> Discover schemas and payloads across your workspace with Draft detection and double-click jump-to-line navigation.</li>
+          <li><b>JSON Schema Draft 2020-12 &amp; Draft-07 Validator:</b> Validate types, <code>required</code>, <code>enum</code>, <code>const</code>, string <code>format</code> (<code>email</code>, <code>uuid</code>, <code>uri</code>, <code>date</code>, <code>date-time</code>, <code>ipv4</code>, <code>ipv6</code>, <code>hostname</code>), numeric bounds, regex <code>pattern</code>, <code>oneOf</code>/<code>anyOf</code>/<code>allOf</code>/<code>not</code>/<code>if-then-else</code>, local <code>$ref</code>/<code>$defs</code>/<code>definitions</code>, nested objects, and tuple/typed arrays with exact RFC 6901 JSON Pointer error paths and line numbers.</li>
+          <li><b>Schema Inference from Sample Payloads:</b> Infer clean Draft 2020-12 or Draft-07 JSON Schemas from sample JSON, YAML, or TOML payloads with automatic format detection and required-field analysis.</li>
+          <li><b>Interactive JSONPath &amp; JSON Pointer Evaluator:</b> Query payloads using RFC 6901 JSON Pointers or JSONPath expressions (wildcards, slices, recursive descent <code>..</code>, and filter predicates <code>[?(@.price &lt; 50)]</code>).</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Semantic JSON Schema Breaking-Change Diff:</b> Compare schemas file-to-file or against real <code>git HEAD</code> to catch tightened numeric/string/array constraints, removed enum values, newly required fields, type narrowing, and <code>additionalProperties: false</code> regressions.</li>
+          <li><b>Deterministic Realistic Mock Payload Generator:</b> Generate reproducible, schema-compliant realistic mock JSON payloads from any JSON Schema using a configurable seed.</li>
+          <li><b>Multi-Language Type Codegen:</b> Generate TypeScript interfaces + Zod schemas, Kotlin <code>@Serializable</code> data classes, Go structs with <code>json</code> tags, and Python Pydantic v2 <code>BaseModel</code> classes in one click.</li>
+          <li><b>SARIF 2.1.0, Markdown &amp; JSON Report Export:</b> Export validation and breaking-change audit reports for CI/CD pipelines and PR reviews.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More API &amp; Contracts Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/openapi-contract-guard.svg" alt="OpenAPI Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="openapi-contract-guard.html">OpenAPI Contract Guard</a></h3>
+              <div class="card-meta">#36829 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">OpenAPI Contract Guard brings instant OpenAPI 3.0 / 3.1 and Swagger 2.0 contract inspection, linting, Git breaking-change detection, and a zero-dependency local...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="openapi-contract-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36829-openapi-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/proto-grpc-guard.svg" alt="Proto &amp; gRPC Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="proto-grpc-guard.html">Proto &amp; gRPC Contract Guard</a></h3>
+              <div class="card-meta">#36832 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Proto &amp; gRPC Contract Guard provides zero-dependency Protobuf (proto2/proto3) &amp; gRPC schema exploration, 14-rule Buf-style linting, wire-level Git...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="proto-grpc-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36832-proto--grpc-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/graphql-contract-guard.svg" alt="GraphQL Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="graphql-contract-guard.html">GraphQL Contract Guard</a></h3>
+              <div class="card-meta">#36833 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">GraphQL Contract Guard brings zero-dependency GraphQL SDL schema exploration, 12-rule contract linting, Git breaking-change detection, and an embedded local...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="graphql-contract-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36833-graphql-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

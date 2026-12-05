@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docker &amp; Compose Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Docker &amp; Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/docker-compose-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Docker &amp; Compose Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Docker &amp; Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/docker-compose-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Docker &amp; Compose Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="Docker &amp; Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Docker & Compose Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "DevOps & IaC", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Docker & Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE (IntelliJ IDEA Community & Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover).", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/docker-compose-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36839-docker--compose-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36839-docker--compose-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Workspace Container Explorer: Automatically discovers every Dockerfile, Containerfile, docker-compose.yml, compose.yaml, and .dockerignore across your repository.", "14-Rule Security & Layer-Bloat Linter: Catches root execution / missing USER, unpinned :latest tags, hardcoded ENV/ARG/Compose secrets, curl | sh remote execution, uncleaned apt-get/apk/yum caches, COPY . . before lockfile cache busting, privileged: true, host network/PID/IPC namespaces & Docker socket mounts, 0.0.0.0 exposed database ports, missing HEALTHCHECK, missing CPU/memory limits, unsafe ADD, dangerous Linux capabilities, and bloated runtime images — with exact click-to-line navigation.", ".dockerignore Gap Detector: Flags missing .dockerignore files and detects unprotected context paths (.git, .env*, node_modules, keys, build outputs) before they leak into image layers.", "Multi-Stage Build & Layer-Bloat Estimator: Maps every stage, detects orphaned build stages, breaks down per-layer MB footprint, and estimates concrete image-size reductions.", "Compose Dependency DAG & Host-Port Collision Validator: Computes topological startup stages, flags dependency cycles and invalid service_healthy conditions, and detects overlapping host port bindings across IP/protocol scopes.", "Git Base-Branch Security & Bloat Regression Diff: Compares your working tree against any Git ref (HEAD, main, origin/main) to isolate newly introduced vulnerabilities, score deltas, and MB regressions — with Markdown, JSON, and SARIF 2.1.0 export.", "One-Click Hardening Patch Generator: Produces minimal hardened Dockerfile and Compose quick-fix patches with live unified diff and direct editor apply."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36839-docker--compose-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36839-docker--compose-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36839-docker--compose-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-devops-iac">DevOps &amp; IaC</a> /
+    <span>Docker &amp; Compose Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/docker-compose-guard.svg" alt="Docker &amp; Compose Guard icon" width="56" height="56">
+      <div>
+        <h1>Docker &amp; Compose Guard</h1>
+        <p class="detail-lead"><b>Docker &amp; Compose Guard</b> is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE (IntelliJ IDEA Community &amp; Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover).</p>
+        <div class="badge-row">
+          <span class="badge">DevOps &amp; IaC</span>
+          <span class="badge">Marketplace #36839</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.dockerguard</span>
+          <span class="badge">Product Code: PDOCKERGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36839-docker--compose-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Workspace Container Explorer:</b> Automatically discovers every <code>Dockerfile</code>, <code>Containerfile</code>, <code>docker-compose.yml</code>, <code>compose.yaml</code>, and <code>.dockerignore</code> across your repository.</li>
+          <li><b>14-Rule Security &amp; Layer-Bloat Linter:</b> Catches root execution / missing <code>USER</code>, unpinned <code>:latest</code> tags, hardcoded <code>ENV</code>/<code>ARG</code>/Compose secrets, <code>curl | sh</code> remote execution, uncleaned <code>apt-get</code>/<code>apk</code>/<code>yum</code> caches, <code>COPY . .</code> before lockfile cache busting, <code>privileged: true</code>, host network/PID/IPC namespaces &amp; Docker socket mounts, <code>0.0.0.0</code> exposed database ports, missing <code>HEALTHCHECK</code>, missing CPU/memory limits, unsafe <code>ADD</code>, dangerous Linux capabilities, and bloated runtime images — with exact click-to-line navigation.</li>
+          <li><b>.dockerignore Gap Detector:</b> Flags missing <code>.dockerignore</code> files and detects unprotected context paths (<code>.git</code>, <code>.env*</code>, <code>node_modules</code>, keys, build outputs) before they leak into image layers.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Stage Build &amp; Layer-Bloat Estimator:</b> Maps every stage, detects orphaned build stages, breaks down per-layer MB footprint, and estimates concrete image-size reductions.</li>
+          <li><b>Compose Dependency DAG &amp; Host-Port Collision Validator:</b> Computes topological startup stages, flags dependency cycles and invalid <code>service_healthy</code> conditions, and detects overlapping host port bindings across IP/protocol scopes.</li>
+          <li><b>Git Base-Branch Security &amp; Bloat Regression Diff:</b> Compares your working tree against any Git ref (<code>HEAD</code>, <code>main</code>, <code>origin/main</code>) to isolate newly introduced vulnerabilities, score deltas, and MB regressions — with Markdown, JSON, and SARIF 2.1.0 export.</li>
+          <li><b>One-Click Hardening Patch Generator:</b> Produces minimal hardened Dockerfile and Compose quick-fix patches with live unified diff and direct editor apply.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More DevOps &amp; IaC Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/k8s-helm-guard.svg" alt="Kubernetes &amp; Helm Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="k8s-helm-guard.html">Kubernetes &amp; Helm Guard</a></h3>
+              <div class="card-meta">#36845 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Kubernetes &amp; Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic breaking-change...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="k8s-helm-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/terraform-hcl-guard.svg" alt="Terraform &amp; HCL Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="terraform-hcl-guard.html">Terraform &amp; HCL Guard</a></h3>
+              <div class="card-meta">#36846 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Terraform &amp; HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="terraform-hcl-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/nginx-caddy-guard.svg" alt="Nginx &amp; Caddy Config Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="nginx-caddy-guard.html">Nginx &amp; Caddy Config Guard</a></h3>
+              <div class="card-meta">#36849 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Nginx &amp; Caddy Config Guard brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change diffs...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="nginx-caddy-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

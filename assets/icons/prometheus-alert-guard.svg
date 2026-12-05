@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#1E1B4B"/>
+  <!-- Prometheus-style flame ring -->
+  <circle cx="17" cy="18.5" r="9.2" fill="#7C2D12" stroke="#FB923C" stroke-width="1.6"/>
+  <path d="M17 11.4C15.5 14 14 15.6 14 18.2C14 20.1 15.3 21.5 17 21.5C18.7 21.5 20 20.1 20 18.2C20 16.5 19.1 15.1 18.1 13.7C17.8 14.9 17.3 15.6 16.7 15.9C17.2 14.3 17.4 12.8 17 11.4Z" fill="#FDBA74"/>
+  <path d="M12.6 23.6H21.4M14.3 25.8H19.7" stroke="#FED7AA" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Emerald SRE guard shield -->
+  <path d="M28.5 18.2L35 20.6V26.3C35 30.2 32.1 33 28.5 34.4C24.9 33 22 30.2 22 26.3V20.6L28.5 18.2Z" fill="#059669" stroke="#6EE7B7" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M25.8 26.3L27.7 28.2L31.4 24.3" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

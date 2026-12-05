@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ansible &amp; Cloud-Init Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Ansible &amp; Cloud-Init Guard brings pure-JVM offline Ansible playbook, role, inventory, and #cloud-config security &amp; idempotency auditing, blast-radius...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/ansible-cloudinit-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Ansible &amp; Cloud-Init Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Ansible &amp; Cloud-Init Guard brings pure-JVM offline Ansible playbook, role, inventory, and #cloud-config security &amp; idempotency auditing, blast-radius...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/ansible-cloudinit-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ansible &amp; Cloud-Init Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="Ansible &amp; Cloud-Init Guard brings pure-JVM offline Ansible playbook, role, inventory, and #cloud-config security &amp; idempotency auditing, blast-radius...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ansible & Cloud-Init Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "DevOps & IaC", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Ansible & Cloud-Init Guard brings pure-JVM offline Ansible playbook, role, inventory, and #cloud-config security & idempotency auditing, blast-radius dry-run simulation, real Git semantic diffs, and hardened FQCN / least-privilege cloud-init blueprint generation to every JetBrains IDE (including Community Editions) — zero Ansible CLI or Python runtime required.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/ansible-cloudinit-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/37033-ansible--cloud-init-guard", "installUrl": "https://plugins.jetbrains.com/plugin/37033-ansible--cloud-init-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Offline SnakeYAML AST Workspace Parser & Tree Explorer: Parses Ansible playbooks, roles/tasks/handlers, YAML inventories (hosts.yml, inventory*.yml, group_vars/*.yml), and cloud-init / user-data*.yml (#cloud-config) displaying plays, target hosts, tasks, handlers, roles, and cloud-init users, packages, write_files, and runcmd with exact 1-based click-to-line navigation.", "14-Rule Idempotency, Security & Production Readiness Linter (ANS001–ANS014): Catches non-idempotent shell/command without creates/removes/changed_when, play-level become: true or cloud-init NOPASSWD: ALL, unpinned state: latest or unversioned packages, hardcoded plaintext secrets/keys without !vault, curl | sh / wget | bash pipe-to-shell, disabled TLS/SSH verification (validate_certs: false, StrictHostKeyChecking=no), world-writable permissions (0777/0666/a+w), missing no_log: true on secret tasks, unnamed tasks or non-FQCN builtin modules, ignore_errors: true without failed_when, hosts: all without serial/max_fail_percentage, deprecated syntax (include:, sudo:, with_items:), insecure cloud-init SSH (ssh_pwauth: true, disable_root: false, PermitRootLogin yes), and duplicate task/handler names, unquoted Jinja2, or missing handler targets with a 0–100 (A–F) score.", "Interactive Blast-Radius & Idempotency Dry-Run Simulator: Enter target host group, tags, and check-mode to predict idempotent vs always-changing tasks, privilege-escalation boundaries, handler restart cascades, and blast-radius verdicts offline.", "Real Git Semantic Playbook & Cloud-Init Diff (ADIFF001–ADIFF005): Diffs against HEAD, any Git ref, or a baseline file to flag expanded hosts/become scope, stripped no_log/validate_certs, newly added non-idempotent shell/runcmd, introduced plaintext secrets or SSH password auth, and net-new CRITICAL/HIGH lint regressions.", "Hardened Blueprint Generator & Audit Exports: Emits 100/A-hardened FQCN Ansible playbooks and least-privilege #cloud-config blueprints preserving discovered hosts/roles plus SARIF 2.1.0, Markdown, and JSON audit report exports."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/37033-ansible--cloud-init-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/37033-ansible--cloud-init-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/37033-ansible--cloud-init-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-devops-iac">DevOps &amp; IaC</a> /
+    <span>Ansible &amp; Cloud-Init Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/ansible-cloudinit-guard.svg" alt="Ansible &amp; Cloud-Init Guard icon" width="56" height="56">
+      <div>
+        <h1>Ansible &amp; Cloud-Init Guard</h1>
+        <p class="detail-lead"><b>Ansible &amp; Cloud-Init Guard</b> brings pure-JVM offline Ansible playbook, role, inventory, and <code>#cloud-config</code> security &amp; idempotency auditing, blast-radius dry-run simulation, real Git semantic diffs, and hardened FQCN / least-privilege cloud-init blueprint generation to every JetBrains IDE (including Community Editions) — zero Ansible CLI or Python runtime required.</p>
+        <div class="badge-row">
+          <span class="badge">DevOps &amp; IaC</span>
+          <span class="badge">Marketplace #37033</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.ansibleguard</span>
+          <span class="badge">Product Code: PANSIBLEGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/37033-ansible--cloud-init-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Offline SnakeYAML AST Workspace Parser &amp; Tree Explorer:</b> Parses Ansible playbooks, roles/tasks/handlers, YAML inventories (<code>hosts.yml</code>, <code>inventory*.yml</code>, <code>group_vars/*.yml</code>), and <code>cloud-init</code> / <code>user-data*.yml</code> (<code>#cloud-config</code>) displaying plays, target hosts, tasks, handlers, roles, and cloud-init <code>users</code>, <code>packages</code>, <code>write_files</code>, and <code>runcmd</code> with exact 1-based click-to-line navigation.</li>
+          <li><b>14-Rule Idempotency, Security &amp; Production Readiness Linter (<code>ANS001</code>–<code>ANS014</code>):</b> Catches non-idempotent <code>shell</code>/<code>command</code> without <code>creates</code>/<code>removes</code>/<code>changed_when</code>, play-level <code>become: true</code> or cloud-init <code>NOPASSWD: ALL</code>, unpinned <code>state: latest</code> or unversioned packages, hardcoded plaintext secrets/keys without <code>!vault</code>, <code>curl | sh</code> / <code>wget | bash</code> pipe-to-shell, disabled TLS/SSH verification (<code>validate_certs: false</code>, <code>StrictHostKeyChecking=no</code>), world-writable permissions (<code>0777</code>/<code>0666</code>/<code>a+w</code>), missing <code>no_log: true</code> on secret tasks, unnamed tasks or non-FQCN builtin modules, <code>ignore_errors: true</code> without <code>failed_when</code>, <code>hosts: all</code> without <code>serial</code>/<code>max_fail_percentage</code>, deprecated syntax (<code>include:</code>, <code>sudo:</code>, <code>with_items:</code>), insecure cloud-init SSH (<code>ssh_pwauth: true</code>, <code>disable_root: false</code>, <code>PermitRootLogin yes</code>), and duplicate task/handler names, unquoted Jinja2, or missing handler targets with a 0–100 (A–F) score.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Interactive Blast-Radius &amp; Idempotency Dry-Run Simulator:</b> Enter target host group, tags, and check-mode to predict idempotent vs always-changing tasks, privilege-escalation boundaries, handler restart cascades, and blast-radius verdicts offline.</li>
+          <li><b>Real Git Semantic Playbook &amp; Cloud-Init Diff (<code>ADIFF001</code>–<code>ADIFF005</code>):</b> Diffs against <code>HEAD</code>, any Git ref, or a baseline file to flag expanded <code>hosts</code>/<code>become</code> scope, stripped <code>no_log</code>/<code>validate_certs</code>, newly added non-idempotent <code>shell</code>/<code>runcmd</code>, introduced plaintext secrets or SSH password auth, and net-new CRITICAL/HIGH lint regressions.</li>
+          <li><b>Hardened Blueprint Generator &amp; Audit Exports:</b> Emits 100/A-hardened FQCN Ansible playbooks and least-privilege <code>#cloud-config</code> blueprints preserving discovered hosts/roles plus SARIF 2.1.0, Markdown, and JSON audit report exports.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More DevOps &amp; IaC Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/docker-compose-guard.svg" alt="Docker &amp; Compose Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="docker-compose-guard.html">Docker &amp; Compose Guard</a></h3>
+              <div class="card-meta">#36839 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Docker &amp; Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE (IntelliJ IDEA...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="docker-compose-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36839-docker--compose-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/k8s-helm-guard.svg" alt="Kubernetes &amp; Helm Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="k8s-helm-guard.html">Kubernetes &amp; Helm Guard</a></h3>
+              <div class="card-meta">#36845 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Kubernetes &amp; Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic breaking-change...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="k8s-helm-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/terraform-hcl-guard.svg" alt="Terraform &amp; HCL Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="terraform-hcl-guard.html">Terraform &amp; HCL Guard</a></h3>
+              <div class="card-meta">#36846 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Terraform &amp; HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="terraform-hcl-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

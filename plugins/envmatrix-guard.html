@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EnvMatrix Dotenv Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="EnvMatrix Guard keeps your .env files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/envmatrix-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="EnvMatrix Dotenv Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="EnvMatrix Guard keeps your .env files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/envmatrix-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="EnvMatrix Dotenv Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="EnvMatrix Guard keeps your .env files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "EnvMatrix Dotenv Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Security & Auth", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "EnvMatrix Guard keeps your .env files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA Community & Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover).", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/envmatrix-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio", "installUrl": "https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": [".env Linter & Inspector: Instant syntax, duplicate/shadowed key, unterminated quote, trailing whitespace, unresolved ${VAR} interpolation, and real-secret-in-.env.example diagnostics with click-to-jump navigation.", "Screen-Share Safe Secret Masking: Automatically masks sensitive values (API_KEY, SECRET, TOKEN, PASSWORD, DATABASE_URL) with a one-click reveal toggle.", ".env vs .env.example Drift Diff: Side-by-side missing, empty, extra, and changed key detection with one-click missing-key sync patch generation.", "Multi-Environment Matrix Studio: View and audit .env.example, .env.local, .env.staging, and .env.prod side-by-side with missing/empty cell highlights.", "Typed .env Schema Validator: Validate keys against .env.schema.json or inline @type/@enum/@regex annotations (url, port, int, boolean, email, enum, regex) plus one-click starter schema inference.", "Secret Leak Scanner (Workspace & Staged Git Diff): Catch leaked AWS, Stripe, GitHub, Slack, OpenAI/Anthropic, Google, PEM private keys, JWTs, DB URLs, and high-entropy credentials before committing.", "Redacted Infrastructure Export: Export sanitized configs to Docker Compose, Kubernetes ConfigMap + Secret YAML, GitHub Actions (secrets.* / vars.*), Terraform variables.tf, or clean .env.example."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-security-auth">Security &amp; Auth</a> /
+    <span>EnvMatrix Dotenv Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/envmatrix-guard.svg" alt="EnvMatrix Dotenv Guard icon" width="56" height="56">
+      <div>
+        <h1>EnvMatrix Dotenv Guard</h1>
+        <p class="detail-lead"><b>EnvMatrix Guard</b> keeps your <code>.env</code> files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA Community &amp; Ultimate, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover).</p>
+        <div class="badge-row">
+          <span class="badge">Security &amp; Auth</span>
+          <span class="badge">Marketplace #36831</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.envmatrix</span>
+          <span class="badge">Product Code: PENVMATRIX</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>.env Linter &amp; Inspector:</b> Instant syntax, duplicate/shadowed key, unterminated quote, trailing whitespace, unresolved <code>${VAR}</code> interpolation, and real-secret-in-<code>.env.example</code> diagnostics with click-to-jump navigation.</li>
+          <li><b>Screen-Share Safe Secret Masking:</b> Automatically masks sensitive values (<code>API_KEY</code>, <code>SECRET</code>, <code>TOKEN</code>, <code>PASSWORD</code>, <code>DATABASE_URL</code>) with a one-click reveal toggle.</li>
+          <li><b>.env vs .env.example Drift Diff:</b> Side-by-side missing, empty, extra, and changed key detection with one-click missing-key sync patch generation.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Environment Matrix Studio:</b> View and audit <code>.env.example</code>, <code>.env.local</code>, <code>.env.staging</code>, and <code>.env.prod</code> side-by-side with missing/empty cell highlights.</li>
+          <li><b>Typed .env Schema Validator:</b> Validate keys against <code>.env.schema.json</code> or inline <code>@type</code>/<code>@enum</code>/<code>@regex</code> annotations (<code>url</code>, <code>port</code>, <code>int</code>, <code>boolean</code>, <code>email</code>, <code>enum</code>, <code>regex</code>) plus one-click starter schema inference.</li>
+          <li><b>Secret Leak Scanner (Workspace &amp; Staged Git Diff):</b> Catch leaked AWS, Stripe, GitHub, Slack, OpenAI/Anthropic, Google, PEM private keys, JWTs, DB URLs, and high-entropy credentials before committing.</li>
+          <li><b>Redacted Infrastructure Export:</b> Export sanitized configs to Docker Compose, Kubernetes ConfigMap + Secret YAML, GitHub Actions (<code>secrets.*</code> / <code>vars.*</code>), Terraform <code>variables.tf</code>, or clean <code>.env.example</code>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More Security &amp; Auth Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/jwt-oauth-studio.svg" alt="JWT &amp; OAuth2 Token Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="jwt-oauth-studio.html">JWT &amp; OAuth2 Token Studio</a></h3>
+              <div class="card-meta">#36838 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">JWT &amp; OAuth2 Token Studio is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT security...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="jwt-oauth-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/tls-cert-studio.svg" alt="TLS &amp; X.509 Cert Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="tls-cert-studio.html">TLS &amp; X.509 Cert Studio</a></h3>
+              <div class="card-meta">#36844 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">TLS &amp; X.509 Cert Studio is a pure-JVM offline certificate inspector, 12-rule X.509 security auditor, live TLS handshake prober, and local dev CA/SAN generator...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="tls-cert-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36844-tls--x-509-cert-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/sbom-license-guard.svg" alt="License &amp; SBOM Supply Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="sbom-license-guard.html">License &amp; SBOM Supply Guard</a></h3>
+              <div class="card-meta">#36850 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">License &amp; SBOM Supply Guard is an offline, zero-CLI, pure-JVM supply-chain security, SPDX license compliance, and SBOM auditing studio for every JetBrains IDE...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="sbom-license-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36850-license--sbom-supply-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

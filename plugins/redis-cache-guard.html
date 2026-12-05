@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redis &amp; Cache Policy Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Redis &amp; Cache Policy Guard brings offline Redis/Valkey/Sentinel security auditing, cache TTL &amp; keyspace policy linting, interactive memory &amp; eviction...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/redis-cache-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Redis &amp; Cache Policy Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Redis &amp; Cache Policy Guard brings offline Redis/Valkey/Sentinel security auditing, cache TTL &amp; keyspace policy linting, interactive memory &amp; eviction...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/redis-cache-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Redis &amp; Cache Policy Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="Redis &amp; Cache Policy Guard brings offline Redis/Valkey/Sentinel security auditing, cache TTL &amp; keyspace policy linting, interactive memory &amp; eviction...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Redis & Cache Policy Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "DevOps & IaC", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Redis & Cache Policy Guard brings offline Redis/Valkey/Sentinel security auditing, cache TTL & keyspace policy linting, interactive memory & eviction simulation, semantic Git policy diffs, and hardened redis.conf / ACL generation to every JetBrains IDE (including Community Editions) — pure-JVM with zero live Redis server or external binaries required.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/redis-cache-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36913-redis--cache-policy-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36913-redis--cache-policy-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Multi-Format Config & Cache Code Explorer: Pure-JVM offline parser for redis.conf, valkey.conf, sentinel.conf, Docker Compose / Kubernetes / Helm Redis & Valkey specs, and codebase cache usage (redis.set/setex/hset, @Cacheable, cache.set, EX/PX/TTL patterns) with exact 1-based click-to-line navigation.", "14-Rule Security, Memory & Cache-Policy Linter (REDIS001–REDIS014): Detects protected-mode no / bind 0.0.0.0 without ACL or auth, hardcoded plaintext passwords/URIs, missing maxmemory limit, dangerous maxmemory-policy noeviction on caches, disabled persistence on state stores, unguarded FLUSHALL/FLUSHDB/KEYS/DEBUG, KEYS * / unbounded SCAN in code, cache writes missing TTL, overly long/zero TTLs, missing key namespace/version prefixes or collisions, missing TLS (tls-port / rediss://), timeout 0 idle connection leaks, disabled slowlog-log-slower-than, and Sentinel quorum/down-after-milliseconds misconfigurations with a 0–100 (A–F) score.", "Interactive Cache Keyspace & Memory/Eviction Simulator: Models key templates, estimated item count, average payload bytes, and TTL distribution to project Redis/Valkey memory footprint, eviction pressure, hit ratio, and cache-stampede risk.", "Real Git Semantic Config & Cache-Policy Diff: Diffs against any Git ref (e.g. HEAD) or baseline file (DIFF001–DIFF005) to catch removed maxmemory/TLS/ACL guards, maxmemory-policy drift, newly unbounded cache keys, and TTL regressions.", "Hardened redis.conf / ACL Policy Generator & Exports: Generates production-hardened redis.conf and users.acl templates plus SARIF 2.1.0, Markdown, and JSON audit report exports."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36913-redis--cache-policy-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36913-redis--cache-policy-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36913-redis--cache-policy-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-devops-iac">DevOps &amp; IaC</a> /
+    <span>Redis &amp; Cache Policy Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/redis-cache-guard.svg" alt="Redis &amp; Cache Policy Guard icon" width="56" height="56">
+      <div>
+        <h1>Redis &amp; Cache Policy Guard</h1>
+        <p class="detail-lead"><b>Redis &amp; Cache Policy Guard</b> brings offline Redis/Valkey/Sentinel security auditing, cache TTL &amp; keyspace policy linting, interactive memory &amp; eviction simulation, semantic Git policy diffs, and hardened <code>redis.conf</code> / ACL generation to every JetBrains IDE (including Community Editions) — pure-JVM with zero live Redis server or external binaries required.</p>
+        <div class="badge-row">
+          <span class="badge">DevOps &amp; IaC</span>
+          <span class="badge">Marketplace #36913</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.redisguard</span>
+          <span class="badge">Product Code: PREDISGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36913-redis--cache-policy-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Format Config &amp; Cache Code Explorer:</b> Pure-JVM offline parser for <code>redis.conf</code>, <code>valkey.conf</code>, <code>sentinel.conf</code>, Docker Compose / Kubernetes / Helm Redis &amp; Valkey specs, and codebase cache usage (<code>redis.set</code>/<code>setex</code>/<code>hset</code>, <code>@Cacheable</code>, <code>cache.set</code>, <code>EX</code>/<code>PX</code>/TTL patterns) with exact 1-based click-to-line navigation.</li>
+          <li><b>14-Rule Security, Memory &amp; Cache-Policy Linter (<code>REDIS001</code>–<code>REDIS014</code>):</b> Detects <code>protected-mode no</code> / <code>bind 0.0.0.0</code> without ACL or auth, hardcoded plaintext passwords/URIs, missing <code>maxmemory</code> limit, dangerous <code>maxmemory-policy noeviction</code> on caches, disabled persistence on state stores, unguarded <code>FLUSHALL</code>/<code>FLUSHDB</code>/<code>KEYS</code>/<code>DEBUG</code>, <code>KEYS *</code> / unbounded <code>SCAN</code> in code, cache writes missing TTL, overly long/zero TTLs, missing key namespace/version prefixes or collisions, missing TLS (<code>tls-port</code> / <code>rediss://</code>), <code>timeout 0</code> idle connection leaks, disabled <code>slowlog-log-slower-than</code>, and Sentinel quorum/<code>down-after-milliseconds</code> misconfigurations with a 0–100 (A–F) score.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Interactive Cache Keyspace &amp; Memory/Eviction Simulator:</b> Models key templates, estimated item count, average payload bytes, and TTL distribution to project Redis/Valkey memory footprint, eviction pressure, hit ratio, and cache-stampede risk.</li>
+          <li><b>Real Git Semantic Config &amp; Cache-Policy Diff:</b> Diffs against any Git ref (e.g. <code>HEAD</code>) or baseline file (<code>DIFF001</code>–<code>DIFF005</code>) to catch removed <code>maxmemory</code>/TLS/ACL guards, <code>maxmemory-policy</code> drift, newly unbounded cache keys, and TTL regressions.</li>
+          <li><b>Hardened <code>redis.conf</code> / ACL Policy Generator &amp; Exports:</b> Generates production-hardened <code>redis.conf</code> and <code>users.acl</code> templates plus SARIF 2.1.0, Markdown, and JSON audit report exports.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More DevOps &amp; IaC Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/docker-compose-guard.svg" alt="Docker &amp; Compose Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="docker-compose-guard.html">Docker &amp; Compose Guard</a></h3>
+              <div class="card-meta">#36839 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Docker &amp; Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE (IntelliJ IDEA...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="docker-compose-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36839-docker--compose-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/k8s-helm-guard.svg" alt="Kubernetes &amp; Helm Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="k8s-helm-guard.html">Kubernetes &amp; Helm Guard</a></h3>
+              <div class="card-meta">#36845 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Kubernetes &amp; Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic breaking-change...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="k8s-helm-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/terraform-hcl-guard.svg" alt="Terraform &amp; HCL Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="terraform-hcl-guard.html">Terraform &amp; HCL Guard</a></h3>
+              <div class="card-meta">#36846 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Terraform &amp; HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="terraform-hcl-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

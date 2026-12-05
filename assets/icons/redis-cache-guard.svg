@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#230E14"/>
+  <!-- Cache Policy Guard Shield -->
+  <path d="M20 6L31.5 10.6V20.2C31.5 27 26.6 32.1 20 34.4C13.4 32.1 8.5 27 8.5 20.2V10.6L20 6Z" fill="#881337" stroke="#FB7185" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Stacked In-Memory Cache Layers -->
+  <ellipse cx="20" cy="14.2" rx="6.2" ry="2.4" fill="#FDA4AF" stroke="#FFF1F2" stroke-width="1.1"/>
+  <path d="M13.8 18.2C13.8 19.6 16.6 20.6 20 20.6C23.4 20.6 26.2 19.6 26.2 18.2" stroke="#FFE4E6" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M13.8 22.4C13.8 23.8 16.6 24.8 20 24.8C23.4 24.8 26.2 23.8 26.2 22.4" stroke="#FFE4E6" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Verified Guard Badge -->
+  <circle cx="30.5" cy="29.5" r="5.5" fill="#10B981" stroke="#ECFDF5" stroke-width="1.2"/>
+  <path d="M28.1 29.5L29.7 31.1L33 27.7" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JWT &amp; OAuth2 Token Studio — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="JWT &amp; OAuth2 Token Studio is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jwt-oauth-studio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="JWT &amp; OAuth2 Token Studio — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="JWT &amp; OAuth2 Token Studio is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jwt-oauth-studio.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="JWT &amp; OAuth2 Token Studio — JetBrains Plugin">
+  <meta name="twitter:description" content="JWT &amp; OAuth2 Token Studio is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "JWT & OAuth2 Token Studio", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Security & Auth", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "JWT & OAuth2 Token Studio is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT security audit, computing RFC 7638 JWK/JWKS SHA-256 thumbprints, signing and verifying HS256/HS384/HS512/RS256/ES256 tokens, inspecting live OIDC discovery and JWKS endpoints, and diffing token claims across every JetBrains IDE (including Community Editions).", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jwt-oauth-studio.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio", "installUrl": "https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Offline JWT, JWS, JWE, OIDC & SAML Decoder: Inspect decoded headers and claims in a live structured tree, unpack 5-part JWE envelopes, and decode Base64, HTTP-Redirect deflated, or raw SAML XML assertions with XXE-safe parsing.", "Expiration Countdown & Clock-Skew Diagnostics: Human-readable UTC timestamps, live relative countdowns, and clock-skew warnings for exp, nbf, iat, and auth_time.", "10-Rule JWT Security Audit: Detect alg: none, weak or default HS256/384/512 secrets, missing exp/iss/aud/sub/jti, over-long TTLs, sensitive PII or credentials in payloads, dangerous jku/x5u/kid header injection vectors, asymmetric confusion patterns, and oversized or wildcard-scoped tokens with a 0–100 score.", "RFC 7638 JWK / JWKS Thumbprint Calculator: Compute exact canonical JSON and SHA-256 Base64URL and Hex thumbprints for RSA, EC, OKP, and oct keys from single JWKs or full JWKS sets.", "Pure-JDK Signer & Signature Verifier: Sign and verify HS256, HS384, HS512, RS256, and ES256 tokens using secrets, PKCS#8/X.509 PEM keys, certificates, or JWK/JWKS JSON, plus one-click RSA/EC P-256 keypair generation.", "Live OIDC Discovery & JWKS Verification: Fetch /.well-known/openid-configuration and remote jwks_uri key sets to verify token signatures and claims against live identity providers.", "Side-by-Side JWT & Claims Diff: Compare two tokens across headers, claims, TTL, and signatures, and copy structured Markdown or JSON diff reports.", "One-Click Test Token & Auth Snippet Export: Mint fresh signed test tokens and copy ready-to-run Authorization: Bearer cURL and IntelliJ HTTP Client (.http) snippets."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-security-auth">Security &amp; Auth</a> /
+    <span>JWT &amp; OAuth2 Token Studio</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/jwt-oauth-studio.svg" alt="JWT &amp; OAuth2 Token Studio icon" width="56" height="56">
+      <div>
+        <h1>JWT &amp; OAuth2 Token Studio</h1>
+        <p class="detail-lead"><b>JWT &amp; OAuth2 Token Studio</b> is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT security audit, computing RFC 7638 JWK/JWKS SHA-256 thumbprints, signing and verifying HS256/HS384/HS512/RS256/ES256 tokens, inspecting live OIDC discovery and JWKS endpoints, and diffing token claims across every JetBrains IDE (including Community Editions).</p>
+        <div class="badge-row">
+          <span class="badge">Security &amp; Auth</span>
+          <span class="badge">Marketplace #36838</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.jwtstudio</span>
+          <span class="badge">Product Code: PJWTTOKENSTUDIO</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Offline JWT, JWS, JWE, OIDC &amp; SAML Decoder:</b> Inspect decoded headers and claims in a live structured tree, unpack 5-part JWE envelopes, and decode Base64, HTTP-Redirect deflated, or raw SAML XML assertions with XXE-safe parsing.</li>
+          <li><b>Expiration Countdown &amp; Clock-Skew Diagnostics:</b> Human-readable UTC timestamps, live relative countdowns, and clock-skew warnings for <code>exp</code>, <code>nbf</code>, <code>iat</code>, and <code>auth_time</code>.</li>
+          <li><b>10-Rule JWT Security Audit:</b> Detect <code>alg: none</code>, weak or default HS256/384/512 secrets, missing <code>exp</code>/<code>iss</code>/<code>aud</code>/<code>sub</code>/<code>jti</code>, over-long TTLs, sensitive PII or credentials in payloads, dangerous <code>jku</code>/<code>x5u</code>/<code>kid</code> header injection vectors, asymmetric confusion patterns, and oversized or wildcard-scoped tokens with a 0–100 score.</li>
+          <li><b>RFC 7638 JWK / JWKS Thumbprint Calculator:</b> Compute exact canonical JSON and SHA-256 Base64URL and Hex thumbprints for RSA, EC, OKP, and oct keys from single JWKs or full JWKS sets.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Pure-JDK Signer &amp; Signature Verifier:</b> Sign and verify <code>HS256</code>, <code>HS384</code>, <code>HS512</code>, <code>RS256</code>, and <code>ES256</code> tokens using secrets, PKCS#8/X.509 PEM keys, certificates, or JWK/JWKS JSON, plus one-click RSA/EC P-256 keypair generation.</li>
+          <li><b>Live OIDC Discovery &amp; JWKS Verification:</b> Fetch <code>/.well-known/openid-configuration</code> and remote <code>jwks_uri</code> key sets to verify token signatures and claims against live identity providers.</li>
+          <li><b>Side-by-Side JWT &amp; Claims Diff:</b> Compare two tokens across headers, claims, TTL, and signatures, and copy structured Markdown or JSON diff reports.</li>
+          <li><b>One-Click Test Token &amp; Auth Snippet Export:</b> Mint fresh signed test tokens and copy ready-to-run <code>Authorization: Bearer</code> <code>cURL</code> and IntelliJ HTTP Client (<code>.http</code>) snippets.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More Security &amp; Auth Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/envmatrix-guard.svg" alt="EnvMatrix Dotenv Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="envmatrix-guard.html">EnvMatrix Dotenv Guard</a></h3>
+              <div class="card-meta">#36831 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">EnvMatrix Guard keeps your .env files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="envmatrix-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/tls-cert-studio.svg" alt="TLS &amp; X.509 Cert Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="tls-cert-studio.html">TLS &amp; X.509 Cert Studio</a></h3>
+              <div class="card-meta">#36844 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">TLS &amp; X.509 Cert Studio is a pure-JVM offline certificate inspector, 12-rule X.509 security auditor, live TLS handshake prober, and local dev CA/SAN generator...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="tls-cert-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36844-tls--x-509-cert-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/sbom-license-guard.svg" alt="License &amp; SBOM Supply Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="sbom-license-guard.html">License &amp; SBOM Supply Guard</a></h3>
+              <div class="card-meta">#36850 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">License &amp; SBOM Supply Guard is an offline, zero-CLI, pure-JVM supply-chain security, SPDX license compliance, and SBOM auditing studio for every JetBrains IDE...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="sbom-license-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36850-license--sbom-supply-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

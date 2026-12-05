@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#13112B"/>
+  <!-- Terraform-style isometric IaC blocks -->
+  <path d="M9 11.5L16 15.5V23.2L9 19.2V11.5Z" fill="#7C3AED"/>
+  <path d="M17.5 16.3L24.5 20.3V28L17.5 24V16.3Z" fill="#8B5CF6"/>
+  <path d="M17.5 7.6L24.5 11.6V19.1L17.5 15.1V7.6Z" fill="#A78BFA"/>
+  <!-- Emerald Security Shield -->
+  <path d="M27.8 17.8L34.5 20.2V26.1C34.5 30.2 31.5 33.1 27.8 34.5C24.1 33.1 21.1 30.2 21.1 26.1V20.2L27.8 17.8Z" fill="#059669" stroke="#6EE7B7" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M25 26.1L27 28L30.8 24.1" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

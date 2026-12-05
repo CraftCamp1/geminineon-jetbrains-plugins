@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HAR Trace Studio — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="HAR Trace Studio turns unreadable minified .har HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/har-trace-studio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="HAR Trace Studio — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="HAR Trace Studio turns unreadable minified .har HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/har-trace-studio.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="HAR Trace Studio — JetBrains Plugin">
+  <meta name="twitter:description" content="HAR Trace Studio turns unreadable minified .har HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HAR Trace Studio", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Observability & Data", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "HAR Trace Studio turns unreadable minified .har HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast, native network waterfall, diff, sanitizer, and request replay studio directly inside every JetBrains IDE (including Community Editions).", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/har-trace-studio.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36830-har-trace-studio", "installUrl": "https://plugins.jetbrains.com/plugin/36830-har-trace-studio", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Native .har Editor & Waterfall View: Opens any .har file with an interactive timing waterfall (Blocked, DNS, Connect, SSL/TLS, Send, Wait/TTFB, Receive) instead of freezing on a single-line JSON wall.", "Instant Filtering & Search: Filter requests by HTTP method, status class (2xx/3xx/4xx/5xx), domain, or URL/body text search.", "Headers & Pretty Body Inspector: Inspect request/response headers, query params, cookies, and automatically formatted JSON payloads.", "Copy as cURL: Copy any captured request as a ready-to-run cURL command in one click.", "Side-by-Side HAR Trace Diff: Compare two .har captures to pinpoint latency regressions, status code changes, added/removed endpoints, and JSON payload differences. Export Markdown or JSON diff reports.", "Codegen Export (.http / Playwright / Fetch): Export single requests or filtered trace collections to IntelliJ HTTP Client (.http), Playwright API tests, or JavaScript fetch() snippets.", "PII & Token Scrubber: Automatically redact Bearer/JWT tokens, Authorization/Cookie headers, API keys, emails, passwords, and credit-card-like strings and save a sanitized .har safe for tickets and bug reports.", "Live HTTP Request Replay: Re-execute any captured request directly from the IDE and compare live status code and latency delta against the original capture."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36830-har-trace-studio"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36830-har-trace-studio"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36830-har-trace-studio"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-observability-data">Observability &amp; Data</a> /
+    <span>HAR Trace Studio</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/har-trace-studio.svg" alt="HAR Trace Studio icon" width="56" height="56">
+      <div>
+        <h1>HAR Trace Studio</h1>
+        <p class="detail-lead"><b>HAR Trace Studio</b> turns unreadable minified <code>.har</code> HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast, native network waterfall, diff, sanitizer, and request replay studio directly inside every JetBrains IDE (including Community Editions).</p>
+        <div class="badge-row">
+          <span class="badge">Observability &amp; Data</span>
+          <span class="badge">Marketplace #36830</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.hartracestudio</span>
+          <span class="badge">Product Code: PHARTRACESTUDIO</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36830-har-trace-studio" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Native .har Editor &amp; Waterfall View:</b> Opens any <code>.har</code> file with an interactive timing waterfall (Blocked, DNS, Connect, SSL/TLS, Send, Wait/TTFB, Receive) instead of freezing on a single-line JSON wall.</li>
+          <li><b>Instant Filtering &amp; Search:</b> Filter requests by HTTP method, status class (2xx/3xx/4xx/5xx), domain, or URL/body text search.</li>
+          <li><b>Headers &amp; Pretty Body Inspector:</b> Inspect request/response headers, query params, cookies, and automatically formatted JSON payloads.</li>
+          <li><b>Copy as cURL:</b> Copy any captured request as a ready-to-run <code>cURL</code> command in one click.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Side-by-Side HAR Trace Diff:</b> Compare two <code>.har</code> captures to pinpoint latency regressions, status code changes, added/removed endpoints, and JSON payload differences. Export Markdown or JSON diff reports.</li>
+          <li><b>Codegen Export (.http / Playwright / Fetch):</b> Export single requests or filtered trace collections to IntelliJ HTTP Client (<code>.http</code>), Playwright API tests, or JavaScript <code>fetch()</code> snippets.</li>
+          <li><b>PII &amp; Token Scrubber:</b> Automatically redact Bearer/JWT tokens, Authorization/Cookie headers, API keys, emails, passwords, and credit-card-like strings and save a sanitized <code>.har</code> safe for tickets and bug reports.</li>
+          <li><b>Live HTTP Request Replay:</b> Re-execute any captured request directly from the IDE and compare live status code and latency delta against the original capture.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More Observability &amp; Data Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/logpulse-studio.svg" alt="LogPulse JSON Log Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="logpulse-studio.html">LogPulse JSON Log Studio</a></h3>
+              <div class="card-meta">#36836 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">LogPulse is a fast, all-IDE structured log studio for .log, .jsonl, and .ndjson files across IntelliJ IDEA (Community &amp; Ultimate), WebStorm, PyCharm, GoLand...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="logpulse-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/sql-migration-guard.svg" alt="SQL Migration &amp; Query Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="sql-migration-guard.html">SQL Migration &amp; Query Guard</a></h3>
+              <div class="card-meta">#36840 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">SQL Migration &amp; Query Guard catches production database lock hazards, destructive DDL, schema drift, and slow query plans before merge — offline, with zero...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="sql-migration-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36840-sql-migration--query-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/csv-data-studio.svg" alt="CSV &amp; Tabular Data Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="csv-data-studio.html">CSV &amp; Tabular Data Studio</a></h3>
+              <div class="card-meta">#36848 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">CSV &amp; Tabular Data Studio is a pure-JVM offline tabular workbench, column data profiler, semantic diff engine, data-quality contract linter, deterministic PII...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="csv-data-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36848-csv--tabular-data-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

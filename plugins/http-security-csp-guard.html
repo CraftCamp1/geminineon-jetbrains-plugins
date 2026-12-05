@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTTP Security &amp; CSP Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="HTTP Security &amp; CSP Guard brings offline OWASP HTTP security header, Content-Security-Policy (CSP), CORS, HSTS, and cookie-flag auditing, interactive CSP...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/http-security-csp-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="HTTP Security &amp; CSP Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="HTTP Security &amp; CSP Guard brings offline OWASP HTTP security header, Content-Security-Policy (CSP), CORS, HSTS, and cookie-flag auditing, interactive CSP...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/http-security-csp-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="HTTP Security &amp; CSP Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="HTTP Security &amp; CSP Guard brings offline OWASP HTTP security header, Content-Security-Policy (CSP), CORS, HSTS, and cookie-flag auditing, interactive CSP...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HTTP Security & CSP Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Security & Auth", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "HTTP Security & CSP Guard brings offline OWASP HTTP security header, Content-Security-Policy (CSP), CORS, HSTS, and cookie-flag auditing, interactive CSP & CORS policy simulation, real Git semantic security-header diffs, and hardened config generation to every JetBrains IDE (including Community Editions) — pure-JVM with zero live browser or server required.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/http-security-csp-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36996-http-security--csp-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36996-http-security--csp-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Multi-Format Workspace Parser & Explorer: Pure-JVM offline parser for _headers (Netlify/Cloudflare Pages), vercel.json, netlify.toml, firebase.json, staticwebapp.config.json, next.config.js/mjs/ts, HTML <meta http-equiv=\"Content-Security-Policy\">, Nginx, and Express/Fastify/Spring/Django header, CORS, and cookie declarations with exact 1-based click-to-line navigation.", "14-Rule OWASP HTTP Security, CSP & CORS Linter (HTTP001–HTTP014): Detects unsafe-inline and unsafe-eval in script-src/default-src, wildcard * or http:/data: in script-src/object-src, missing default-src/frame-ancestors/object-src 'none', Access-Control-Allow-Origin: * with Access-Control-Allow-Credentials: true, reflected or wildcard CORS origins, missing or weak HSTS (max-age < 31536000), missing X-Content-Type-Options: nosniff, missing clickjacking protection, missing Referrer-Policy and Permissions-Policy, cookies missing HttpOnly/Secure/SameSite, SameSite=None without Secure, and duplicate/conflicting CSP or deprecated X-XSS-Protection: 1 with a 0–100 (A–F) score.", "Interactive CSP & CORS Policy Simulator: Test target resource URLs, CSP directives, nonces/hashes, or cross-origin requests (Origin, Method, Credentials) against parsed workspace policies with exact allow/block verdicts and matching rule explanations.", "Real Git Semantic Security-Header Diff (HDIFF001–HDIFF005): Diffs against HEAD, any Git ref, or a baseline file to catch weakened CSP directives, CORS wildcard/credentials regressions, dropped HSTS/frame-ancestors/nosniff headers, cookie flag downgrades, and net-new CRITICAL/HIGH lint regressions.", "Hardened Config Generator & Exports: Emits strict, 100/A-hardened templates for _headers, vercel.json, next.config.mjs, and Nginx plus SARIF 2.1.0, Markdown, and JSON audit report exports."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36996-http-security--csp-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36996-http-security--csp-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36996-http-security--csp-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-security-auth">Security &amp; Auth</a> /
+    <span>HTTP Security &amp; CSP Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/http-security-csp-guard.svg" alt="HTTP Security &amp; CSP Guard icon" width="56" height="56">
+      <div>
+        <h1>HTTP Security &amp; CSP Guard</h1>
+        <p class="detail-lead"><b>HTTP Security &amp; CSP Guard</b> brings offline OWASP HTTP security header, Content-Security-Policy (CSP), CORS, HSTS, and cookie-flag auditing, interactive CSP &amp; CORS policy simulation, real Git semantic security-header diffs, and hardened config generation to every JetBrains IDE (including Community Editions) — pure-JVM with zero live browser or server required.</p>
+        <div class="badge-row">
+          <span class="badge">Security &amp; Auth</span>
+          <span class="badge">Marketplace #36996</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.cspguard</span>
+          <span class="badge">Product Code: PCSPGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36996-http-security--csp-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Format Workspace Parser &amp; Explorer:</b> Pure-JVM offline parser for <code>_headers</code> (Netlify/Cloudflare Pages), <code>vercel.json</code>, <code>netlify.toml</code>, <code>firebase.json</code>, <code>staticwebapp.config.json</code>, <code>next.config.js</code>/<code>mjs</code>/<code>ts</code>, HTML <code>&lt;meta http-equiv="Content-Security-Policy"&gt;</code>, Nginx, and Express/Fastify/Spring/Django header, CORS, and cookie declarations with exact 1-based click-to-line navigation.</li>
+          <li><b>14-Rule OWASP HTTP Security, CSP &amp; CORS Linter (<code>HTTP001</code>–<code>HTTP014</code>):</b> Detects <code>unsafe-inline</code> and <code>unsafe-eval</code> in <code>script-src</code>/<code>default-src</code>, wildcard <code>*</code> or <code>http:</code>/<code>data:</code> in <code>script-src</code>/<code>object-src</code>, missing <code>default-src</code>/<code>frame-ancestors</code>/<code>object-src 'none'</code>, <code>Access-Control-Allow-Origin: *</code> with <code>Access-Control-Allow-Credentials: true</code>, reflected or wildcard CORS origins, missing or weak HSTS (<code>max-age &lt; 31536000</code>), missing <code>X-Content-Type-Options: nosniff</code>, missing clickjacking protection, missing <code>Referrer-Policy</code> and <code>Permissions-Policy</code>, cookies missing <code>HttpOnly</code>/<code>Secure</code>/<code>SameSite</code>, <code>SameSite=None</code> without <code>Secure</code>, and duplicate/conflicting CSP or deprecated <code>X-XSS-Protection: 1</code> with a 0–100 (A–F) score.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Interactive CSP &amp; CORS Policy Simulator:</b> Test target resource URLs, CSP directives, nonces/hashes, or cross-origin requests (Origin, Method, Credentials) against parsed workspace policies with exact allow/block verdicts and matching rule explanations.</li>
+          <li><b>Real Git Semantic Security-Header Diff (<code>HDIFF001</code>–<code>HDIFF005</code>):</b> Diffs against <code>HEAD</code>, any Git ref, or a baseline file to catch weakened CSP directives, CORS wildcard/credentials regressions, dropped HSTS/<code>frame-ancestors</code>/<code>nosniff</code> headers, cookie flag downgrades, and net-new CRITICAL/HIGH lint regressions.</li>
+          <li><b>Hardened Config Generator &amp; Exports:</b> Emits strict, 100/A-hardened templates for <code>_headers</code>, <code>vercel.json</code>, <code>next.config.mjs</code>, and Nginx plus SARIF 2.1.0, Markdown, and JSON audit report exports.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More Security &amp; Auth Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/envmatrix-guard.svg" alt="EnvMatrix Dotenv Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="envmatrix-guard.html">EnvMatrix Dotenv Guard</a></h3>
+              <div class="card-meta">#36831 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">EnvMatrix Guard keeps your .env files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="envmatrix-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/jwt-oauth-studio.svg" alt="JWT &amp; OAuth2 Token Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="jwt-oauth-studio.html">JWT &amp; OAuth2 Token Studio</a></h3>
+              <div class="card-meta">#36838 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">JWT &amp; OAuth2 Token Studio is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT security...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="jwt-oauth-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/tls-cert-studio.svg" alt="TLS &amp; X.509 Cert Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="tls-cert-studio.html">TLS &amp; X.509 Cert Studio</a></h3>
+              <div class="card-meta">#36844 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">TLS &amp; X.509 Cert Studio is a pure-JVM offline certificate inspector, 12-rule X.509 security auditor, live TLS handshake prober, and local dev CA/SAN generator...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="tls-cert-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36844-tls--x-509-cert-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

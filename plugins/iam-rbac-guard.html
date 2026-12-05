@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IAM &amp; RBAC Policy Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="IAM &amp; RBAC Policy Guard brings offline least-privilege auditing, privilege-escalation detection, interactive AWS IAM &amp; Kubernetes RBAC access simulation...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/iam-rbac-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="IAM &amp; RBAC Policy Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="IAM &amp; RBAC Policy Guard brings offline least-privilege auditing, privilege-escalation detection, interactive AWS IAM &amp; Kubernetes RBAC access simulation...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/iam-rbac-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="IAM &amp; RBAC Policy Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="IAM &amp; RBAC Policy Guard brings offline least-privilege auditing, privilege-escalation detection, interactive AWS IAM &amp; Kubernetes RBAC access simulation...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "IAM & RBAC Policy Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Security & Auth", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "IAM & RBAC Policy Guard brings offline least-privilege auditing, privilege-escalation detection, interactive AWS IAM & Kubernetes RBAC access simulation, semantic Git escalation diffs, and scoped policy minimization to every JetBrains IDE (including Community Editions) — pure-JVM with zero cloud CLI or external binaries required.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/iam-rbac-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36853-iam--rbac-policy-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36853-iam--rbac-policy-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Multi-Cloud IAM & K8s RBAC Parser & Workspace Explorer: Pure-JVM offline parser for AWS IAM JSON policies (standalone, CloudFormation PolicyDocument, Terraform aws_iam_policy_document & inline JSON), Kubernetes RBAC YAML (Role, ClusterRole, RoleBinding, ClusterRoleBinding), and Azure/GCP IAM JSON role definitions with exact 1-based click-to-line navigation.", "16-Rule Least-Privilege & Privilege-Escalation Linter (IAM001–IAM016): Detects wildcard *:* admin, iam:PassRole + compute/Lambda escalation paths, iam:CreateAccessKey/PutUserPolicy/AttachRolePolicy escalation, public Principal: \"*\" without Condition, NotAction/NotResource with Allow, s3:*/kms:* on *, sts:AssumeRole trust without ExternalId or SourceArn, missing MFA conditions on sensitive actions, K8s cluster-admin bindings, wildcard secrets access, pods/exec/pods/attach/nodes/proxy, escalate/bind/impersonate verbs, wildcard verbs/resources/apiGroups, default ServiceAccount or system:anonymous/system:unauthenticated bindings, duplicate/unreferenced statements or shadowed Deny, and overbroad Azure/GCP owner/wildcard actions with a 0–100 security score.", "Interactive Effective Permission & Access Simulator: Evaluates (principal, action, resource, condition context) across loaded AWS IAM or Kubernetes RBAC policies to compute EXPLICIT_DENY, ALLOW, or IMPLICIT_DENY with exact statement trace and line numbers.", "Git & File Semantic Privilege-Escalation Diff: Diffs against any Git ref or baseline file to catch newly broadened actions/resources/wildcards, removed Deny statements or Condition guards, and newly introduced escalation paths.", "Least-Privilege Policy Minimizer & Compliance Exports: Scoped rewrite generator for AWS IAM, Kubernetes RBAC, Azure, and GCP policies plus SARIF 2.1.0, Markdown, and JSON compliance audit report export."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36853-iam--rbac-policy-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36853-iam--rbac-policy-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36853-iam--rbac-policy-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-security-auth">Security &amp; Auth</a> /
+    <span>IAM &amp; RBAC Policy Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/iam-rbac-guard.svg" alt="IAM &amp; RBAC Policy Guard icon" width="56" height="56">
+      <div>
+        <h1>IAM &amp; RBAC Policy Guard</h1>
+        <p class="detail-lead"><b>IAM &amp; RBAC Policy Guard</b> brings offline least-privilege auditing, privilege-escalation detection, interactive AWS IAM &amp; Kubernetes RBAC access simulation, semantic Git escalation diffs, and scoped policy minimization to every JetBrains IDE (including Community Editions) — pure-JVM with zero cloud CLI or external binaries required.</p>
+        <div class="badge-row">
+          <span class="badge">Security &amp; Auth</span>
+          <span class="badge">Marketplace #36853</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.iamguard</span>
+          <span class="badge">Product Code: PIAMRBACGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36853-iam--rbac-policy-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Cloud IAM &amp; K8s RBAC Parser &amp; Workspace Explorer:</b> Pure-JVM offline parser for AWS IAM JSON policies (standalone, CloudFormation <code>PolicyDocument</code>, Terraform <code>aws_iam_policy_document</code> &amp; inline JSON), Kubernetes RBAC YAML (<code>Role</code>, <code>ClusterRole</code>, <code>RoleBinding</code>, <code>ClusterRoleBinding</code>), and Azure/GCP IAM JSON role definitions with exact 1-based click-to-line navigation.</li>
+          <li><b>16-Rule Least-Privilege &amp; Privilege-Escalation Linter (<code>IAM001</code>–<code>IAM016</code>):</b> Detects wildcard <code>*:*</code> admin, <code>iam:PassRole</code> + compute/Lambda escalation paths, <code>iam:CreateAccessKey</code>/<code>PutUserPolicy</code>/<code>AttachRolePolicy</code> escalation, public <code>Principal: "*"</code> without <code>Condition</code>, <code>NotAction</code>/<code>NotResource</code> with <code>Allow</code>, <code>s3:*</code>/<code>kms:*</code> on <code>*</code>, <code>sts:AssumeRole</code> trust without <code>ExternalId</code> or <code>SourceArn</code>, missing MFA conditions on sensitive actions, K8s <code>cluster-admin</code> bindings, wildcard <code>secrets</code> access, <code>pods/exec</code>/<code>pods/attach</code>/<code>nodes/proxy</code>, <code>escalate</code>/<code>bind</code>/<code>impersonate</code> verbs, wildcard verbs/resources/apiGroups, <code>default</code> ServiceAccount or <code>system:anonymous</code>/<code>system:unauthenticated</code> bindings, duplicate/unreferenced statements or shadowed <code>Deny</code>, and overbroad Azure/GCP owner/wildcard actions with a 0–100 security score.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Interactive Effective Permission &amp; Access Simulator:</b> Evaluates <code>(principal, action, resource, condition context)</code> across loaded AWS IAM or Kubernetes RBAC policies to compute <code>EXPLICIT_DENY</code>, <code>ALLOW</code>, or <code>IMPLICIT_DENY</code> with exact statement trace and line numbers.</li>
+          <li><b>Git &amp; File Semantic Privilege-Escalation Diff:</b> Diffs against any Git ref or baseline file to catch newly broadened actions/resources/wildcards, removed <code>Deny</code> statements or <code>Condition</code> guards, and newly introduced escalation paths.</li>
+          <li><b>Least-Privilege Policy Minimizer &amp; Compliance Exports:</b> Scoped rewrite generator for AWS IAM, Kubernetes RBAC, Azure, and GCP policies plus SARIF 2.1.0, Markdown, and JSON compliance audit report export.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More Security &amp; Auth Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/envmatrix-guard.svg" alt="EnvMatrix Dotenv Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="envmatrix-guard.html">EnvMatrix Dotenv Guard</a></h3>
+              <div class="card-meta">#36831 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">EnvMatrix Guard keeps your .env files, secrets, and multi-environment configurations synchronized and leak-free across every JetBrains IDE (IntelliJ IDEA...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="envmatrix-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36831-envmatrix-guard--env-drift-secrets--schema-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/jwt-oauth-studio.svg" alt="JWT &amp; OAuth2 Token Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="jwt-oauth-studio.html">JWT &amp; OAuth2 Token Studio</a></h3>
+              <div class="card-meta">#36838 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">JWT &amp; OAuth2 Token Studio is an offline-first in-IDE workbench for decoding JWT, JWS, JWE, OIDC ID tokens, and SAML assertions, running a 10-rule JWT security...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="jwt-oauth-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36838-jwt--oauth2-token-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/tls-cert-studio.svg" alt="TLS &amp; X.509 Cert Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="tls-cert-studio.html">TLS &amp; X.509 Cert Studio</a></h3>
+              <div class="card-meta">#36844 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">TLS &amp; X.509 Cert Studio is a pure-JVM offline certificate inspector, 12-rule X.509 security auditor, live TLS handshake prober, and local dev CA/SAN generator...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="tls-cert-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36844-tls--x-509-cert-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

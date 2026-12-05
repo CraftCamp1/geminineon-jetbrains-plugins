@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nginx &amp; Caddy Config Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Nginx &amp; Caddy Config Guard brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/nginx-caddy-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Nginx &amp; Caddy Config Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Nginx &amp; Caddy Config Guard brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/nginx-caddy-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Nginx &amp; Caddy Config Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="Nginx &amp; Caddy Config Guard brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Nginx & Caddy Config Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "DevOps & IaC", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Nginx & Caddy Config Guard brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change diffs, and hardened config generation to every JetBrains IDE (including Community Editions) — with zero nginx or caddy binary required.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/nginx-caddy-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Native Nginx & Caddy Parser & Workspace Explorer: Pure-JVM recursive-descent parser for nginx.conf, *.conf, sites-enabled/*, Caddyfile, and *.caddy into a searchable server, site, upstream, and location tree with exact 1-based click-to-line navigation.", "16-Rule Reverse-Proxy Security & Performance Linter (NGX001–NGX016): Catches off-by-slash alias path traversal, server_tokens on, weak TLSv1/TLSv1.1 protocols & ciphers, missing HSTS/X-Frame-Options/X-Content-Type-Options/CSP headers, add_header inheritance drop inside location blocks, wildcard CORS with credentials, proxy_pass SSRF / unvalidated $host, missing proxy timeouts/buffering, autoindex on, exposed .git/.env dotfiles, HTTP-only listeners without HTTPS redirect, missing client_max_body_size / rate-limit zones, merge_slashes off, missing gzip/brotli compression, unreachable or unused upstream blocks, and Caddy insecure tls internal, disabled auto-HTTPS, or open file_server browse.", "Exact Nginx & Caddy URL Route & Location Precedence Simulator: Evaluates true Nginx precedence (= → ^~ → regex ~/~* in declaration order → longest prefix) and Caddy site/matcher routing, showing the winning block, step-by-step evaluation trace, effective headers with add_header inheritance loss warnings, resolved upstream target, and rewrite/redirect loop detection.", "Git & File Semantic Breaking-Change & Security-Regression Diff: Diffs against any Git ref or baseline file to catch removed hosts/routes, lowered TLS or security-header posture, upstream target changes, and newly introduced high/critical findings.", "Hardened Reverse-Proxy & Security-Headers Generator + Exports: One-click hardened Nginx & Caddy reverse-proxy templates and remediation snippets, plus Markdown, JSON, and SARIF 2.1.0 report export."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-devops-iac">DevOps &amp; IaC</a> /
+    <span>Nginx &amp; Caddy Config Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/nginx-caddy-guard.svg" alt="Nginx &amp; Caddy Config Guard icon" width="56" height="56">
+      <div>
+        <h1>Nginx &amp; Caddy Config Guard</h1>
+        <p class="detail-lead"><b>Nginx &amp; Caddy Config Guard</b> brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change diffs, and hardened config generation to every JetBrains IDE (including Community Editions) — with zero <code>nginx</code> or <code>caddy</code> binary required.</p>
+        <div class="badge-row">
+          <span class="badge">DevOps &amp; IaC</span>
+          <span class="badge">Marketplace #36849</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.nginxguard</span>
+          <span class="badge">Product Code: PNGINXGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Native Nginx &amp; Caddy Parser &amp; Workspace Explorer:</b> Pure-JVM recursive-descent parser for <code>nginx.conf</code>, <code>*.conf</code>, <code>sites-enabled/*</code>, <code>Caddyfile</code>, and <code>*.caddy</code> into a searchable server, site, upstream, and location tree with exact 1-based click-to-line navigation.</li>
+          <li><b>16-Rule Reverse-Proxy Security &amp; Performance Linter (<code>NGX001</code>–<code>NGX016</code>):</b> Catches off-by-slash <code>alias</code> path traversal, <code>server_tokens on</code>, weak TLSv1/TLSv1.1 protocols &amp; ciphers, missing HSTS/X-Frame-Options/X-Content-Type-Options/CSP headers, <code>add_header</code> inheritance drop inside <code>location</code> blocks, wildcard CORS with credentials, <code>proxy_pass</code> SSRF / unvalidated <code>&#36;host</code>, missing proxy timeouts/buffering, <code>autoindex on</code>, exposed <code>.git</code>/<code>.env</code> dotfiles, HTTP-only listeners without HTTPS redirect, missing <code>client_max_body_size</code> / rate-limit zones, <code>merge_slashes off</code>, missing gzip/brotli compression, unreachable or unused <code>upstream</code> blocks, and Caddy insecure <code>tls internal</code>, disabled auto-HTTPS, or open <code>file_server browse</code>.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Exact Nginx &amp; Caddy URL Route &amp; Location Precedence Simulator:</b> Evaluates true Nginx precedence (<code>=</code> &rarr; <code>^~</code> &rarr; regex <code>~</code>/<code>~*</code> in declaration order &rarr; longest prefix) and Caddy site/matcher routing, showing the winning block, step-by-step evaluation trace, effective headers with <code>add_header</code> inheritance loss warnings, resolved upstream target, and rewrite/redirect loop detection.</li>
+          <li><b>Git &amp; File Semantic Breaking-Change &amp; Security-Regression Diff:</b> Diffs against any Git ref or baseline file to catch removed hosts/routes, lowered TLS or security-header posture, upstream target changes, and newly introduced high/critical findings.</li>
+          <li><b>Hardened Reverse-Proxy &amp; Security-Headers Generator + Exports:</b> One-click hardened Nginx &amp; Caddy reverse-proxy templates and remediation snippets, plus Markdown, JSON, and SARIF 2.1.0 report export.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More DevOps &amp; IaC Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/docker-compose-guard.svg" alt="Docker &amp; Compose Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="docker-compose-guard.html">Docker &amp; Compose Guard</a></h3>
+              <div class="card-meta">#36839 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Docker &amp; Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE (IntelliJ IDEA...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="docker-compose-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36839-docker--compose-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/k8s-helm-guard.svg" alt="Kubernetes &amp; Helm Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="k8s-helm-guard.html">Kubernetes &amp; Helm Guard</a></h3>
+              <div class="card-meta">#36845 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Kubernetes &amp; Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic breaking-change...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="k8s-helm-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/terraform-hcl-guard.svg" alt="Terraform &amp; HCL Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="terraform-hcl-guard.html">Terraform &amp; HCL Guard</a></h3>
+              <div class="card-meta">#36846 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Terraform &amp; HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="terraform-hcl-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

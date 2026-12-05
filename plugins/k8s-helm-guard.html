@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kubernetes &amp; Helm Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Kubernetes &amp; Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/k8s-helm-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Kubernetes &amp; Helm Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Kubernetes &amp; Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/k8s-helm-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Kubernetes &amp; Helm Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="Kubernetes &amp; Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Kubernetes & Helm Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "DevOps & IaC", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Kubernetes & Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic breaking-change auditor for Kubernetes YAML and Helm charts across every JetBrains IDE (including Community Editions) — with zero kubectl or helm binaries required.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/k8s-helm-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Multi-Document K8s & Helm Workspace Explorer: Discover and jump directly to exact lines across Deployment, StatefulSet, DaemonSet, CronJob, Service, Ingress, Role/ClusterRole, NetworkPolicy, ConfigMap, Secret, HPA, PDB, and Helm Chart.yaml/values*.yaml files.", "16-Rule Security, Reliability & Deprecated-API Linter: Catch privileged: true, runAsRoot/missing runAsNonRoot, allowPrivilegeEscalation, hostNetwork/hostPID/hostPath, un-dropped Linux capabilities, writable root filesystems, :latest image tags, missing CPU/memory requests/limits, missing livenessProbe/readinessProbe, wildcard RBAC (*), plaintext secrets in ConfigMap/env, removed K8s API versions (extensions/v1beta1, networking.k8s.io/v1beta1, batch/v1beta1, policy/v1beta1), and missing PodDisruptionBudget on multi-replica workloads.", "Resource Quota Summary & Hardened YAML Generator: Instantly calculate replica-weighted cluster CPU (millicores) and RAM (MiB) requests and limits per namespace and workload, and generate hardened non-root securityContext + PDB YAML snippets.", "Helm Multi-Environment Values Drift Matrix: Compare values.yaml, values-staging.yaml, and values-prod.yaml side by side to catch missing keys, type mismatches, unpinned tags, and replica or resource regressions before deploy.", "Cross-Manifest Reference & Blast-Radius Graph: Verify Service selectors and ports against pod templates, Ingress backends against Service definitions, envFrom/secretKeyRef/volumes against ConfigMap/Secret keys, RoleBinding/ServiceAccount/ClusterRole links, and HPA targets, flagging dangling references and high blast-radius resources.", "Semantic K8s Breaking-Change Diff: Diff manifests or compare against git HEAD to detect immutable field edits (selector.matchLabels, volumeClaimTemplates), port removals, replica drops, and security downgrades.", "SARIF 2.1.0, Markdown & JSON Compliance Export: Export CI-ready SARIF 2.1.0, Markdown, and JSON audit reports in one click."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-devops-iac">DevOps &amp; IaC</a> /
+    <span>Kubernetes &amp; Helm Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/k8s-helm-guard.svg" alt="Kubernetes &amp; Helm Guard icon" width="56" height="56">
+      <div>
+        <h1>Kubernetes &amp; Helm Guard</h1>
+        <p class="detail-lead"><b>Kubernetes &amp; Helm Guard</b> is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic breaking-change auditor for Kubernetes YAML and Helm charts across every JetBrains IDE (including Community Editions) — with zero <code>kubectl</code> or <code>helm</code> binaries required.</p>
+        <div class="badge-row">
+          <span class="badge">DevOps &amp; IaC</span>
+          <span class="badge">Marketplace #36845</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.k8sguard</span>
+          <span class="badge">Product Code: PKUBEGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Document K8s &amp; Helm Workspace Explorer:</b> Discover and jump directly to exact lines across <code>Deployment</code>, <code>StatefulSet</code>, <code>DaemonSet</code>, <code>CronJob</code>, <code>Service</code>, <code>Ingress</code>, <code>Role</code>/<code>ClusterRole</code>, <code>NetworkPolicy</code>, <code>ConfigMap</code>, <code>Secret</code>, <code>HPA</code>, <code>PDB</code>, and Helm <code>Chart.yaml</code>/<code>values*.yaml</code> files.</li>
+          <li><b>16-Rule Security, Reliability &amp; Deprecated-API Linter:</b> Catch <code>privileged: true</code>, <code>runAsRoot</code>/missing <code>runAsNonRoot</code>, <code>allowPrivilegeEscalation</code>, <code>hostNetwork</code>/<code>hostPID</code>/<code>hostPath</code>, un-dropped Linux capabilities, writable root filesystems, <code>:latest</code> image tags, missing CPU/memory <code>requests</code>/<code>limits</code>, missing <code>livenessProbe</code>/<code>readinessProbe</code>, wildcard RBAC (<code>*</code>), plaintext secrets in <code>ConfigMap</code>/<code>env</code>, removed K8s API versions (<code>extensions/v1beta1</code>, <code>networking.k8s.io/v1beta1</code>, <code>batch/v1beta1</code>, <code>policy/v1beta1</code>), and missing <code>PodDisruptionBudget</code> on multi-replica workloads.</li>
+          <li><b>Resource Quota Summary &amp; Hardened YAML Generator:</b> Instantly calculate replica-weighted cluster CPU (millicores) and RAM (MiB) requests and limits per namespace and workload, and generate hardened non-root securityContext + PDB YAML snippets.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Helm Multi-Environment Values Drift Matrix:</b> Compare <code>values.yaml</code>, <code>values-staging.yaml</code>, and <code>values-prod.yaml</code> side by side to catch missing keys, type mismatches, unpinned tags, and replica or resource regressions before deploy.</li>
+          <li><b>Cross-Manifest Reference &amp; Blast-Radius Graph:</b> Verify <code>Service</code> selectors and ports against pod templates, <code>Ingress</code> backends against <code>Service</code> definitions, <code>envFrom</code>/<code>secretKeyRef</code>/<code>volumes</code> against <code>ConfigMap</code>/<code>Secret</code> keys, <code>RoleBinding</code>/<code>ServiceAccount</code>/<code>ClusterRole</code> links, and <code>HPA</code> targets, flagging dangling references and high blast-radius resources.</li>
+          <li><b>Semantic K8s Breaking-Change Diff:</b> Diff manifests or compare against <code>git HEAD</code> to detect immutable field edits (<code>selector.matchLabels</code>, <code>volumeClaimTemplates</code>), port removals, replica drops, and security downgrades.</li>
+          <li><b>SARIF 2.1.0, Markdown &amp; JSON Compliance Export:</b> Export CI-ready SARIF 2.1.0, Markdown, and JSON audit reports in one click.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More DevOps &amp; IaC Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/docker-compose-guard.svg" alt="Docker &amp; Compose Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="docker-compose-guard.html">Docker &amp; Compose Guard</a></h3>
+              <div class="card-meta">#36839 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Docker &amp; Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE (IntelliJ IDEA...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="docker-compose-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36839-docker--compose-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/terraform-hcl-guard.svg" alt="Terraform &amp; HCL Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="terraform-hcl-guard.html">Terraform &amp; HCL Guard</a></h3>
+              <div class="card-meta">#36846 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Terraform &amp; HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="terraform-hcl-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/nginx-caddy-guard.svg" alt="Nginx &amp; Caddy Config Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="nginx-caddy-guard.html">Nginx &amp; Caddy Config Guard</a></h3>
+              <div class="card-meta">#36849 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Nginx &amp; Caddy Config Guard brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change diffs...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="nginx-caddy-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

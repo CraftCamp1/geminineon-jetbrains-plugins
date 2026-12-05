@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#111827"/>
+  <!-- Observability Guard Shield -->
+  <path d="M20 5.5L31.5 10.2V20.4C31.5 27.2 26.6 32.3 20 34.5C13.4 32.3 8.5 27.2 8.5 20.4V10.2L20 5.5Z" fill="#1E293B" stroke="#F97316" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Telemetry Pulse Line -->
+  <path d="M11.8 21.2H15.2L17.4 14.6L20.5 24.8L23.2 17.6L25.1 21.2H28.2" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Metric Node Accent -->
+  <circle cx="17.4" cy="14.6" r="1.5" fill="#F97316"/>
+  <circle cx="23.2" cy="17.6" r="1.5" fill="#A855F7"/>
+  <!-- Guard Check Badge -->
+  <circle cx="30.5" cy="29.8" r="5.2" fill="#10B981" stroke="#ECFDF5" stroke-width="1.2"/>
+  <path d="M28.2 29.8L29.7 31.3L32.9 28.1" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LogPulse JSON Log Studio — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="LogPulse is a fast, all-IDE structured log studio for .log, .jsonl, and .ndjson files across IntelliJ IDEA (Community &amp; Ultimate), WebStorm, PyCharm...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/logpulse-studio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="LogPulse JSON Log Studio — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="LogPulse is a fast, all-IDE structured log studio for .log, .jsonl, and .ndjson files across IntelliJ IDEA (Community &amp; Ultimate), WebStorm, PyCharm...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/logpulse-studio.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="LogPulse JSON Log Studio — JetBrains Plugin">
+  <meta name="twitter:description" content="LogPulse is a fast, all-IDE structured log studio for .log, .jsonl, and .ndjson files across IntelliJ IDEA (Community &amp; Ultimate), WebStorm, PyCharm...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "LogPulse JSON Log Studio", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Observability & Data", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "LogPulse is a fast, all-IDE structured log studio for .log, .jsonl, and .ndjson files across IntelliJ IDEA (Community & Ultimate), WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, and RustRover.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/logpulse-studio.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio", "installUrl": "https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Auto-Detecting Multi-Format Parser: Parses structured JSON/NDJSON (Pino, Winston, Zap, Logrus, Serilog, OpenTelemetry, Python structlog), Logfmt (key=value), and classic Spring Boot / Logback / Python / Syslog logs — automatically folding multi-line stack traces into their parent entry.", "Structured Inspector & Click-to-Jump: Pretty-printed JSON payload, flattened key-value field table, stack trace viewer, and one-click jump back to the exact source file line.", "Level Badges, Regex Search & Live Tail: Filter by severity level, search with plain text or regex, and follow growing log files incrementally with automatic log-rotation handling.", "Multi-Field Query DSL: Combine structured field predicates like level:error service:checkout status>=500 duration>200 user.tier:pro -logger:healthcheck.", "Multi-File Chronological Merge & Trace Waterfall: Merge logs from multiple microservices chronologically and inspect any traceId / requestId waterfall with step-to-step delta timing.", "Error Signature Clustering, Latency Percentiles & Regression Diff: Group thousands of noisy errors into normalized signatures, compute p50/p95/p99 latency stats, and diff canary vs. baseline logs to surface NEW and SPIKING regressions.", "Incident Report Export: Export filtered results as Markdown Incident Reports, RFC 4180 CSV, or filtered NDJSON."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-observability-data">Observability &amp; Data</a> /
+    <span>LogPulse JSON Log Studio</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/logpulse-studio.svg" alt="LogPulse JSON Log Studio icon" width="56" height="56">
+      <div>
+        <h1>LogPulse JSON Log Studio</h1>
+        <p class="detail-lead"><b>LogPulse</b> is a fast, all-IDE structured log studio for <code>.log</code>, <code>.jsonl</code>, and <code>.ndjson</code> files across IntelliJ IDEA (Community &amp; Ultimate), WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, and RustRover.</p>
+        <div class="badge-row">
+          <span class="badge">Observability &amp; Data</span>
+          <span class="badge">Marketplace #36836</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.logpulse</span>
+          <span class="badge">Product Code: PLOGPULSESTUDIO</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36836-logpulse-structured-json--ndjson-log-studio" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Auto-Detecting Multi-Format Parser:</b> Parses structured JSON/NDJSON (Pino, Winston, Zap, Logrus, Serilog, OpenTelemetry, Python structlog), Logfmt (<code>key=value</code>), and classic Spring Boot / Logback / Python / Syslog logs — automatically folding multi-line stack traces into their parent entry.</li>
+          <li><b>Structured Inspector &amp; Click-to-Jump:</b> Pretty-printed JSON payload, flattened key-value field table, stack trace viewer, and one-click jump back to the exact source file line.</li>
+          <li><b>Level Badges, Regex Search &amp; Live Tail:</b> Filter by severity level, search with plain text or regex, and follow growing log files incrementally with automatic log-rotation handling.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Field Query DSL:</b> Combine structured field predicates like <code>level:error service:checkout status&gt;=500 duration&gt;200 user.tier:pro -logger:healthcheck</code>.</li>
+          <li><b>Multi-File Chronological Merge &amp; Trace Waterfall:</b> Merge logs from multiple microservices chronologically and inspect any <code>traceId</code> / <code>requestId</code> waterfall with step-to-step delta timing.</li>
+          <li><b>Error Signature Clustering, Latency Percentiles &amp; Regression Diff:</b> Group thousands of noisy errors into normalized signatures, compute <code>p50/p95/p99</code> latency stats, and diff canary vs. baseline logs to surface NEW and SPIKING regressions.</li>
+          <li><b>Incident Report Export:</b> Export filtered results as Markdown Incident Reports, RFC 4180 CSV, or filtered NDJSON.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More Observability &amp; Data Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/har-trace-studio.svg" alt="HAR Trace Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="har-trace-studio.html">HAR Trace Studio</a></h3>
+              <div class="card-meta">#36830 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">HAR Trace Studio turns unreadable minified .har HTTP Archive files from Chrome DevTools, Firefox, Safari, Proxyman, Charles, and Playwright into a fast, native...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="har-trace-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36830-har-trace-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/sql-migration-guard.svg" alt="SQL Migration &amp; Query Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="sql-migration-guard.html">SQL Migration &amp; Query Guard</a></h3>
+              <div class="card-meta">#36840 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">SQL Migration &amp; Query Guard catches production database lock hazards, destructive DDL, schema drift, and slow query plans before merge — offline, with zero...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="sql-migration-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36840-sql-migration--query-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/csv-data-studio.svg" alt="CSV &amp; Tabular Data Studio icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="csv-data-studio.html">CSV &amp; Tabular Data Studio</a></h3>
+              <div class="card-meta">#36848 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">CSV &amp; Tabular Data Studio is a pure-JVM offline tabular workbench, column data profiler, semantic diff engine, data-quality contract linter, deterministic PII...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="csv-data-studio.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36848-csv--tabular-data-studio" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

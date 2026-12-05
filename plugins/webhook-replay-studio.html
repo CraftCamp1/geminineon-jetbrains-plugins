@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Webhook &amp; HMAC Studio — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Webhook &amp; HMAC Studio is a zero-dependency in-IDE workbench for generating and verifying Stripe, GitHub, Shopify, Slack, and Standard Webhooks (Svix)...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/webhook-replay-studio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Webhook &amp; HMAC Studio — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Webhook &amp; HMAC Studio is a zero-dependency in-IDE workbench for generating and verifying Stripe, GitHub, Shopify, Slack, and Standard Webhooks (Svix)...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/webhook-replay-studio.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Webhook &amp; HMAC Studio — JetBrains Plugin">
+  <meta name="twitter:description" content="Webhook &amp; HMAC Studio is a zero-dependency in-IDE workbench for generating and verifying Stripe, GitHub, Shopify, Slack, and Standard Webhooks (Svix)...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Webhook & HMAC Studio", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "API & Contracts", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Webhook & HMAC Studio is a zero-dependency in-IDE workbench for generating and verifying Stripe, GitHub, Shopify, Slack, and Standard Webhooks (Svix) HMAC-SHA256 signatures, capturing incoming local webhooks, replaying signed payloads, diffing deliveries, and inspecting Server-Sent Events (SSE) streams across every JetBrains IDE (including Community Editions).", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/webhook-replay-studio.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36835-webhook--hmac-studio", "installUrl": "https://plugins.jetbrains.com/plugin/36835-webhook--hmac-studio", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["HMAC-SHA256 Signature Generator & Verifier: Sign and constant-time verify payloads for Stripe (Stripe-Signature), GitHub (X-Hub-Signature-256), Shopify (X-Shopify-Hmac-Sha256), Slack (X-Slack-Signature), Standard Webhooks / Svix (whsec_), and generic HMAC-SHA256 with built-in provider event templates and timestamp tolerance checks.", "Local Loopback Webhook Capture Server: Spin up an embedded HTTP capture listener inside the IDE to inspect byte-exact raw payloads, headers, query strings, and pretty JSON without external tools.", "Signed cURL Export: Copy ready-to-run cURL commands with valid HMAC signature headers in one click.", "Signed Live Webhook Replay: Re-send any captured or custom webhook to localhost or staging with automatic fresh-timestamp re-signing, inspecting live HTTP status, latency, and response body.", "Webhook Payload & Header Diff: Compare any two captured webhook deliveries to spot structural JSON payload and header changes; export Markdown or JSON diff reports.", "Live SSE (Server-Sent Events) Inspector: Connect to any text/event-stream endpoint to inspect live id/event/data frames, inter-event latency, and export captured streams.", "Codegen Export: Generate executable IntelliJ HTTP Client (.http) and Playwright (@playwright/test) signed webhook test suites."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36835-webhook--hmac-studio"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36835-webhook--hmac-studio"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36835-webhook--hmac-studio"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-api-contracts">API &amp; Contracts</a> /
+    <span>Webhook &amp; HMAC Studio</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/webhook-replay-studio.svg" alt="Webhook &amp; HMAC Studio icon" width="56" height="56">
+      <div>
+        <h1>Webhook &amp; HMAC Studio</h1>
+        <p class="detail-lead"><b>Webhook &amp; HMAC Studio</b> is a zero-dependency in-IDE workbench for generating and verifying Stripe, GitHub, Shopify, Slack, and Standard Webhooks (Svix) HMAC-SHA256 signatures, capturing incoming local webhooks, replaying signed payloads, diffing deliveries, and inspecting Server-Sent Events (SSE) streams across every JetBrains IDE (including Community Editions).</p>
+        <div class="badge-row">
+          <span class="badge">API &amp; Contracts</span>
+          <span class="badge">Marketplace #36835</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.webhookstudio</span>
+          <span class="badge">Product Code: PWEBHOOKSTUDIO</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36835-webhook--hmac-studio" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>HMAC-SHA256 Signature Generator &amp; Verifier:</b> Sign and constant-time verify payloads for Stripe (<code>Stripe-Signature</code>), GitHub (<code>X-Hub-Signature-256</code>), Shopify (<code>X-Shopify-Hmac-Sha256</code>), Slack (<code>X-Slack-Signature</code>), Standard Webhooks / Svix (<code>whsec_</code>), and generic HMAC-SHA256 with built-in provider event templates and timestamp tolerance checks.</li>
+          <li><b>Local Loopback Webhook Capture Server:</b> Spin up an embedded HTTP capture listener inside the IDE to inspect byte-exact raw payloads, headers, query strings, and pretty JSON without external tools.</li>
+          <li><b>Signed cURL Export:</b> Copy ready-to-run <code>cURL</code> commands with valid HMAC signature headers in one click.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Signed Live Webhook Replay:</b> Re-send any captured or custom webhook to localhost or staging with automatic fresh-timestamp re-signing, inspecting live HTTP status, latency, and response body.</li>
+          <li><b>Webhook Payload &amp; Header Diff:</b> Compare any two captured webhook deliveries to spot structural JSON payload and header changes; export Markdown or JSON diff reports.</li>
+          <li><b>Live SSE (Server-Sent Events) Inspector:</b> Connect to any <code>text/event-stream</code> endpoint to inspect live <code>id</code>/<code>event</code>/<code>data</code> frames, inter-event latency, and export captured streams.</li>
+          <li><b>Codegen Export:</b> Generate executable IntelliJ HTTP Client (<code>.http</code>) and Playwright (<code>@playwright/test</code>) signed webhook test suites.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More API &amp; Contracts Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/openapi-contract-guard.svg" alt="OpenAPI Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="openapi-contract-guard.html">OpenAPI Contract Guard</a></h3>
+              <div class="card-meta">#36829 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">OpenAPI Contract Guard brings instant OpenAPI 3.0 / 3.1 and Swagger 2.0 contract inspection, linting, Git breaking-change detection, and a zero-dependency local...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="openapi-contract-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36829-openapi-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/proto-grpc-guard.svg" alt="Proto &amp; gRPC Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="proto-grpc-guard.html">Proto &amp; gRPC Contract Guard</a></h3>
+              <div class="card-meta">#36832 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Proto &amp; gRPC Contract Guard provides zero-dependency Protobuf (proto2/proto3) &amp; gRPC schema exploration, 14-rule Buf-style linting, wire-level Git...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="proto-grpc-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36832-proto--grpc-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/graphql-contract-guard.svg" alt="GraphQL Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="graphql-contract-guard.html">GraphQL Contract Guard</a></h3>
+              <div class="card-meta">#36833 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">GraphQL Contract Guard brings zero-dependency GraphQL SDL schema exploration, 12-rule contract linting, Git breaking-change detection, and an embedded local...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="graphql-contract-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36833-graphql-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

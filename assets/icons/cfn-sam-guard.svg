@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#0F172A"/>
+  <!-- Outer Guard Shield -->
+  <path d="M20 5.5L32.5 10.2V20.4C32.5 27.6 27.1 32.6 20 35C12.9 32.6 7.5 27.6 7.5 20.4V10.2L20 5.5Z" fill="#1E293B" stroke="#F59E0B" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- CloudFormation Stack Layers -->
+  <path d="M20 12.2L27.2 15.8L20 19.4L12.8 15.8L20 12.2Z" fill="#F59E0B" stroke="#FEF3C7" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M13.2 20.6L20 24L26.8 20.6" stroke="#38BDF8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13.2 24.8L20 28.2L26.8 24.8" stroke="#34D399" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

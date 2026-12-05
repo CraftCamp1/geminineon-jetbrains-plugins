@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#0F172A"/>
+  <!-- Outer Schema Shield -->
+  <path d="M20 5.5L32.5 10.2V20.4C32.5 27.6 27.1 32.6 20 35C12.9 32.6 7.5 27.6 7.5 20.4V10.2L20 5.5Z" fill="#1E293B" stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Kafka Event Stream Connectors -->
+  <path d="M14.5 15L20 19.5M14.5 24.5L20 19.5M20 19.5L26 14.5M20 19.5L26 24.5" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Stream Broker & Schema Nodes -->
+  <circle cx="20" cy="19.5" r="3.1" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="14.2" cy="14.8" r="2.2" fill="#38BDF8"/>
+  <circle cx="14.2" cy="24.6" r="2.2" fill="#34D399"/>
+  <circle cx="26.2" cy="14.5" r="2.2" fill="#38BDF8"/>
+  <circle cx="26.2" cy="24.6" r="2.2" fill="#34D399"/>
+</svg>

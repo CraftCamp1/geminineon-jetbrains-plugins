@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#17142B"/>
+  <!-- IAM Key & Policy Shield -->
+  <path d="M20 6.5L31.5 11V20.5C31.5 27.2 26.6 32.3 20 34.5C13.4 32.3 8.5 27.2 8.5 20.5V11L20 6.5Z" fill="#312E81" stroke="#818CF8" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Keyhole / RBAC Lock Core -->
+  <circle cx="20" cy="17.5" r="3.6" fill="#0F172A" stroke="#FBBF24" stroke-width="1.8"/>
+  <path d="M20 21.2V26.8M20 24.4H23.2" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- Verified Guard Badge -->
+  <circle cx="30.5" cy="29.5" r="5.5" fill="#10B981" stroke="#ECFDF5" stroke-width="1.2"/>
+  <path d="M28.1 29.5L29.7 31.1L33 27.7" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

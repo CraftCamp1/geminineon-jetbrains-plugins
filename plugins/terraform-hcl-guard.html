@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terraform &amp; HCL Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Terraform &amp; HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/terraform-hcl-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Terraform &amp; HCL Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Terraform &amp; HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/terraform-hcl-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Terraform &amp; HCL Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="Terraform &amp; HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Terraform & HCL Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "DevOps & IaC", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Terraform & HCL Guard brings offline Cloud IaC security linting, multi-environment .tfvars drift analysis, resource blast-radius graphs, and semantic Git plan-risk diffs to every JetBrains IDE (including Community Editions) — with zero terraform, tofu, or tflint binary required.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/terraform-hcl-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard", "installUrl": "https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Native HCL2 Parser & Workspace Explorer: Parses .tf, .tfvars, and .hcl files (nested blocks, heredocs, maps/lists, comments) into a searchable resource, module, variable, output, and provider tree with exact 1-based click-to-line navigation.", "15-Rule Cloud IaC Security & Reliability Linter (AWS, GCP & Azure): Flags public S3/GCS buckets and missing aws_s3_bucket_public_access_block, unencrypted RDS/EBS/S3/GCS storage, 0.0.0.0/0 ingress on SSH/RDP/DB ports (22/3389/5432/3306/6379/27017), wildcard IAM policies (Action: \"*\" / Resource: \"*\"), hardcoded secrets in .tf/.tfvars, unpinned provider/module versions, missing prevent_destroy on stateful DB/KMS resources, unencrypted state backends, HTTP-only ALB/CloudFront listeners, IMDSv1 on EC2/LaunchTemplates, permissive GCP firewalls, and insecure Azure Storage/NSG rules.", "Variable & Output Usage Validator: Catches undeclared var.* references, unused variables, missing sensitive = true on secret variables/outputs, and missing type/description metadata.", "Multi-Environment .tfvars Drift Matrix: Compares dev.tfvars, staging.tfvars, and prod.tfvars side-by-side to catch missing keys, type mismatches, production instance-size/replica regressions, and unmasked sensitive defaults.", "Resource Dependency & Blast-Radius Graph: Builds the full resource/data/module/local reference DAG, detects cycles and orphan resources, and previews transitive destructive blast radius before applying changes.", "Semantic Git Breaking-Change & Security-Regression Diff: Static terraform plan-style risk diff against any Git branch/commit catching resource removals/renames without moved {} blocks, force-replacement attribute edits, and security downgrades — with Markdown, JSON, and SARIF 2.1.0 report export.", "Hardened HCL Snippet & moved {} Refactor Generator: Generates copy-ready hardened HCL blocks and exact moved {} refactoring blocks in one click."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-devops-iac">DevOps &amp; IaC</a> /
+    <span>Terraform &amp; HCL Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/terraform-hcl-guard.svg" alt="Terraform &amp; HCL Guard icon" width="56" height="56">
+      <div>
+        <h1>Terraform &amp; HCL Guard</h1>
+        <p class="detail-lead"><b>Terraform &amp; HCL Guard</b> brings offline Cloud IaC security linting, multi-environment <code>.tfvars</code> drift analysis, resource blast-radius graphs, and semantic Git plan-risk diffs to every JetBrains IDE (including Community Editions) — with zero <code>terraform</code>, <code>tofu</code>, or <code>tflint</code> binary required.</p>
+        <div class="badge-row">
+          <span class="badge">DevOps &amp; IaC</span>
+          <span class="badge">Marketplace #36846</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.terraformguard</span>
+          <span class="badge">Product Code: PTERRAFORMGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36846-terraform--hcl-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Native HCL2 Parser &amp; Workspace Explorer:</b> Parses <code>.tf</code>, <code>.tfvars</code>, and <code>.hcl</code> files (nested blocks, heredocs, maps/lists, comments) into a searchable resource, module, variable, output, and provider tree with exact 1-based click-to-line navigation.</li>
+          <li><b>15-Rule Cloud IaC Security &amp; Reliability Linter (AWS, GCP &amp; Azure):</b> Flags public S3/GCS buckets and missing <code>aws_s3_bucket_public_access_block</code>, unencrypted RDS/EBS/S3/GCS storage, <code>0.0.0.0/0</code> ingress on SSH/RDP/DB ports (<code>22</code>/<code>3389</code>/<code>5432</code>/<code>3306</code>/<code>6379</code>/<code>27017</code>), wildcard IAM policies (<code>Action: "*"</code> / <code>Resource: "*"</code>), hardcoded secrets in <code>.tf</code>/<code>.tfvars</code>, unpinned provider/module versions, missing <code>prevent_destroy</code> on stateful DB/KMS resources, unencrypted state backends, HTTP-only ALB/CloudFront listeners, IMDSv1 on EC2/LaunchTemplates, permissive GCP firewalls, and insecure Azure Storage/NSG rules.</li>
+          <li><b>Variable &amp; Output Usage Validator:</b> Catches undeclared <code>var.*</code> references, unused variables, missing <code>sensitive = true</code> on secret variables/outputs, and missing <code>type</code>/<code>description</code> metadata.</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Multi-Environment <code>.tfvars</code> Drift Matrix:</b> Compares <code>dev.tfvars</code>, <code>staging.tfvars</code>, and <code>prod.tfvars</code> side-by-side to catch missing keys, type mismatches, production instance-size/replica regressions, and unmasked sensitive defaults.</li>
+          <li><b>Resource Dependency &amp; Blast-Radius Graph:</b> Builds the full <code>resource</code>/<code>data</code>/<code>module</code>/<code>local</code> reference DAG, detects cycles and orphan resources, and previews transitive destructive blast radius before applying changes.</li>
+          <li><b>Semantic Git Breaking-Change &amp; Security-Regression Diff:</b> Static <code>terraform plan</code>-style risk diff against any Git branch/commit catching resource removals/renames without <code>moved {}</code> blocks, force-replacement attribute edits, and security downgrades — with Markdown, JSON, and SARIF 2.1.0 report export.</li>
+          <li><b>Hardened HCL Snippet &amp; <code>moved {}</code> Refactor Generator:</b> Generates copy-ready hardened HCL blocks and exact <code>moved {}</code> refactoring blocks in one click.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More DevOps &amp; IaC Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/docker-compose-guard.svg" alt="Docker &amp; Compose Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="docker-compose-guard.html">Docker &amp; Compose Guard</a></h3>
+              <div class="card-meta">#36839 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Docker &amp; Compose Guard is a fast, offline container security linter, layer-bloat analyzer, and Compose topology validator for every JetBrains IDE (IntelliJ IDEA...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="docker-compose-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36839-docker--compose-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/k8s-helm-guard.svg" alt="Kubernetes &amp; Helm Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="k8s-helm-guard.html">Kubernetes &amp; Helm Guard</a></h3>
+              <div class="card-meta">#36845 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Kubernetes &amp; Helm Guard is a pure-JVM, offline-first security linter, Helm values drift detector, cross-manifest reference verifier, and semantic breaking-change...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="k8s-helm-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36845-kubernetes--helm-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/nginx-caddy-guard.svg" alt="Nginx &amp; Caddy Config Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="nginx-caddy-guard.html">Nginx &amp; Caddy Config Guard</a></h3>
+              <div class="card-meta">#36849 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Nginx &amp; Caddy Config Guard brings offline reverse-proxy security linting, exact Nginx/Caddy URL route precedence simulation, semantic Git breaking-change diffs...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="nginx-caddy-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36849-nginx--caddy-config-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

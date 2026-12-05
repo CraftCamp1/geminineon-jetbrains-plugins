@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stripe &amp; Billing Config Guard — JetBrains IDE Plugin | GeminiNeon</title>
+  <meta name="description" content="Stripe &amp; Billing Config Guard brings 100% offline, pure-JVM Stripe and billing configuration scanning, 14-rule security and revenue-leak linting...">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/stripe-billing-guard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:title" content="Stripe &amp; Billing Config Guard — Offline JetBrains IDE Plugin">
+  <meta property="og:description" content="Stripe &amp; Billing Config Guard brings 100% offline, pure-JVM Stripe and billing configuration scanning, 14-rule security and revenue-leak linting...">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/stripe-billing-guard.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Stripe &amp; Billing Config Guard — JetBrains Plugin">
+  <meta name="twitter:description" content="Stripe &amp; Billing Config Guard brings 100% offline, pure-JVM Stripe and billing configuration scanning, 14-rule security and revenue-leak linting...">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Stripe & Billing Config Guard", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "API & Contracts", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "2026.1.0", "softwareRequirements": "JetBrains IDE build 242+ (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, PhpStorm, CLion, RustRover, Android Studio)", "description": "Stripe & Billing Config Guard brings 100% offline, pure-JVM Stripe and billing configuration scanning, 14-rule security and revenue-leak linting, interactive webhook lifecycle simulation, real Git semantic billing diffing, hardened 100/A webhook and pricing catalog generation, and SARIF 2.1.0 audit export to every JetBrains IDE — with zero external binaries or network calls.", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/stripe-billing-guard.html", "downloadUrl": "https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard", "installUrl": "https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard", "author": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}, "featureList": ["Stripe & Billing Workspace Explorer: Pure-JVM offline scanner for .env*, JSON/YAML pricing catalogs (plans.json, pricing.yaml, stripe*.json), webhook handlers, and Stripe SDK files (*.ts, *.js, *.py, *.kt, *.java, *.go) showing API key modes (live vs test), webhook endpoints, price/product IDs, idempotency keys, and pinned API versions with exact 1-based click-to-line navigation.", "14-Rule Billing Security & Revenue-Leak Linter (STR001–STR014): Detects hardcoded sk_live_/rk_live_ secret keys or whsec_ webhook secrets, live keys mixed into dev/test config or .env.example, webhook handlers missing constructEvent signature verification, webhooks parsing JSON bodies instead of raw bytes, payment/charge/refund creation missing Idempotency-Key, floating-point currency math instead of integer minor units, unpinned Stripe API versions, missing invoice.payment_failed or customer.subscription.deleted dunning/revocation handlers, hardcoded price_live_ IDs without env mapping, missing client_reference_id/metadata correlation on Checkout Sessions, unvalidated success_url/cancel_url open redirects, missing automatic_tax or currency mismatches across multi-region pricing catalogs, unguarded retry/timeout settings on Stripe SDK clients, and malformed billing JSON/YAML catalogs — scored 0–100 (A–F).", "Interactive Webhook & Checkout Lifecycle Simulator: Simulate checkout.session.completed, invoice.payment_failed, customer.subscription.deleted, and charge.dispute.created with duplicate replay and missing-signature checks for SAFE / REVENUE-LEAK / SECURITY-RISK verdicts, idempotency checks, entitlement revocation checks, and concrete remediation.", "Real Git Semantic Billing & Pricing Diff (BDIFF001–BDIFF005): Compare working-tree configs and handlers against HEAD, any Git ref, or a baseline file to catch newly introduced live secrets/whsec_, removed webhook signature verification, unexpected price/currency changes, stripped idempotency guards, and net-new CRITICAL/HIGH lint regressions.", "Hardened 100/A Blueprints & Audit Exports: Generate 100/A Stripe webhook handler and pricing catalog blueprints preserving discovered price IDs and webhook events, plus CI-ready SARIF 2.1.0, Markdown, and JSON audit reports."], "offers": [{"@type": "Offer", "name": "Free Tier", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard"}, {"@type": "Offer", "name": "Pro Personal (30-Day Free Trial)", "price": "4.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard"}, {"@type": "Offer", "name": "Pro Organization (30-Day Free Trial)", "price": "9.90", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#catalog">41 Plugins</a>
+      <a href="../index.html#pricing">Free vs Pro</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">All 41 Plugins</a> /
+    <a href="../index.html#cat-api-contracts">API &amp; Contracts</a> /
+    <span>Stripe &amp; Billing Config Guard</span>
+  </nav>
+
+  <section class="detail-hero">
+    <div class="detail-id">
+      <img class="detail-icon" src="../assets/icons/stripe-billing-guard.svg" alt="Stripe &amp; Billing Config Guard icon" width="56" height="56">
+      <div>
+        <h1>Stripe &amp; Billing Config Guard</h1>
+        <p class="detail-lead"><b>Stripe &amp; Billing Config Guard</b> brings 100% offline, pure-JVM Stripe and billing configuration scanning, 14-rule security and revenue-leak linting, interactive webhook lifecycle simulation, real Git semantic billing diffing, hardened 100/A webhook and pricing catalog generation, and SARIF 2.1.0 audit export to every JetBrains IDE — with zero external binaries or network calls.</p>
+        <div class="badge-row">
+          <span class="badge">API &amp; Contracts</span>
+          <span class="badge">Marketplace #37038</span>
+          <span class="badge">v2026.1.0</span>
+          <span class="badge">Plugin ID: com.craftcamp.stripeguard</span>
+          <span class="badge">Product Code: PSTRIPEGUARD</span>
+          <span class="badge">100% Offline Pure-JVM</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cta-box" aria-label="Install plugin">
+      <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard" target="_blank" rel="noopener">Install from JetBrains Marketplace</a>
+      <span class="cta-note">Free core tier forever · Pro $4.90/mo Personal · $9.90/mo Org · 30-day free trial</span>
+    </aside>
+  </section>
+
+  <section class="detail-sections" aria-label="Free and Pro Features">
+    <div class="feature-panel">
+      <h2><span>Free Features</span><span class="price-tag free">$0 Forever</span></h2>
+      <ul class="feature-list">
+          <li><b>Stripe &amp; Billing Workspace Explorer:</b> Pure-JVM offline scanner for <code>.env*</code>, JSON/YAML pricing catalogs (<code>plans.json</code>, <code>pricing.yaml</code>, <code>stripe*.json</code>), webhook handlers, and Stripe SDK files (<code>*.ts</code>, <code>*.js</code>, <code>*.py</code>, <code>*.kt</code>, <code>*.java</code>, <code>*.go</code>) showing API key modes (live vs test), webhook endpoints, price/product IDs, idempotency keys, and pinned API versions with exact 1-based click-to-line navigation.</li>
+          <li><b>14-Rule Billing Security &amp; Revenue-Leak Linter (STR001–STR014):</b> Detects hardcoded <code>sk_live_</code>/<code>rk_live_</code> secret keys or <code>whsec_</code> webhook secrets, live keys mixed into dev/test config or <code>.env.example</code>, webhook handlers missing <code>constructEvent</code> signature verification, webhooks parsing JSON bodies instead of raw bytes, payment/charge/refund creation missing <code>Idempotency-Key</code>, floating-point currency math instead of integer minor units, unpinned Stripe API versions, missing <code>invoice.payment_failed</code> or <code>customer.subscription.deleted</code> dunning/revocation handlers, hardcoded <code>price_live_</code> IDs without env mapping, missing <code>client_reference_id</code>/<code>metadata</code> correlation on Checkout Sessions, unvalidated <code>success_url</code>/<code>cancel_url</code> open redirects, missing <code>automatic_tax</code> or currency mismatches across multi-region pricing catalogs, unguarded retry/timeout settings on Stripe SDK clients, and malformed billing JSON/YAML catalogs — scored 0–100 (A–F).</li>
+      </ul>
+    </div>
+    <div class="feature-panel pro">
+      <h2><span>Pro Features</span><span class="price-tag pro">30-Day Free Trial</span></h2>
+      <ul class="feature-list">
+          <li><b>Interactive Webhook &amp; Checkout Lifecycle Simulator:</b> Simulate <code>checkout.session.completed</code>, <code>invoice.payment_failed</code>, <code>customer.subscription.deleted</code>, and <code>charge.dispute.created</code> with duplicate replay and missing-signature checks for SAFE / REVENUE-LEAK / SECURITY-RISK verdicts, idempotency checks, entitlement revocation checks, and concrete remediation.</li>
+          <li><b>Real Git Semantic Billing &amp; Pricing Diff (BDIFF001–BDIFF005):</b> Compare working-tree configs and handlers against <code>HEAD</code>, any Git ref, or a baseline file to catch newly introduced live secrets/<code>whsec_</code>, removed webhook signature verification, unexpected price/currency changes, stripped idempotency guards, and net-new CRITICAL/HIGH lint regressions.</li>
+          <li><b>Hardened 100/A Blueprints &amp; Audit Exports:</b> Generate 100/A Stripe webhook handler and pricing catalog blueprints preserving discovered price IDs and webhook events, plus CI-ready SARIF 2.1.0, Markdown, and JSON audit reports.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ide-section" aria-label="Compatible JetBrains IDEs">
+    <h2>Compatible JetBrains IDEs (Build 242+ · No Until-Build Cap)</h2>
+    <div class="ide-grid">
+        <div class="ide-item"><strong>IntelliJ IDEA</strong><span>Community &amp; Ultimate 2024.2+</span></div>
+        <div class="ide-item"><strong>WebStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PyCharm</strong><span>Community &amp; Professional 2024.2+</span></div>
+        <div class="ide-item"><strong>GoLand</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Rider</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>PhpStorm</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>CLion</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>RustRover</strong><span>2024.2+</span></div>
+        <div class="ide-item"><strong>Android Studio</strong><span>2024.2+</span></div>
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="Related plugins">
+    <h2>More API &amp; Contracts Plugins</h2>
+    <div class="plugin-grid">
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/openapi-contract-guard.svg" alt="OpenAPI Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="openapi-contract-guard.html">OpenAPI Contract Guard</a></h3>
+              <div class="card-meta">#36829 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">OpenAPI Contract Guard brings instant OpenAPI 3.0 / 3.1 and Swagger 2.0 contract inspection, linting, Git breaking-change detection, and a zero-dependency local...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="openapi-contract-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36829-openapi-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/proto-grpc-guard.svg" alt="Proto &amp; gRPC Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="proto-grpc-guard.html">Proto &amp; gRPC Contract Guard</a></h3>
+              <div class="card-meta">#36832 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">Proto &amp; gRPC Contract Guard provides zero-dependency Protobuf (proto2/proto3) &amp; gRPC schema exploration, 14-rule Buf-style linting, wire-level Git...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="proto-grpc-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36832-proto--grpc-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <img class="card-icon" src="../assets/icons/graphql-contract-guard.svg" alt="GraphQL Contract Guard icon" width="40" height="40" loading="lazy">
+            <div>
+              <h3 class="card-title"><a href="graphql-contract-guard.html">GraphQL Contract Guard</a></h3>
+              <div class="card-meta">#36833 · v2026.1.0</div>
+            </div>
+          </div>
+          <p class="card-desc">GraphQL Contract Guard brings zero-dependency GraphQL SDL schema exploration, 12-rule contract linting, Git breaking-change detection, and an embedded local...</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="graphql-contract-guard.html">View Docs</a>
+            <a class="btn btn-primary" href="https://plugins.jetbrains.com/plugin/36833-graphql-contract-guard" target="_blank" rel="noopener">Marketplace</a>
+          </div>
+        </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
