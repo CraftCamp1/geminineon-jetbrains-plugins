@@ -8,7 +8,7 @@
 - GitHub Repository: https://github.com/CraftCamp1/geminineon-jetbrains-plugins
 - Sitemap: https://craftcamp1.github.io/geminineon-jetbrains-plugins/sitemap.xml
 - Sibling Hub (Hosted Apify Remote MCP Servers — 10 Public Actors): https://craftcamp1.github.io/apify-mcp-servers/
-- Sibling Tool (MCP Config Guard v1.1.0 — npm `npx mcp-config-guard`, PyPI `pip install mcp-config-guard`, GitHub Action & VS Code Extension): https://craftcamp1.github.io/mcp-config-guard/
+- Sibling Tool (MCP Config Guard v1.1.1 — zero-install CLI `npx -y github:CraftCamp1/mcp-config-guard .`, Reusable GitHub Action `CraftCamp1/mcp-config-guard@v1` & VS Code Extension): https://craftcamp1.github.io/mcp-config-guard/
 - Sibling App (LongTail Pulse — Solana Pre-Swap Risk Check): https://craftcamp1.github.io/coingecko-longtail-web/
 
 ## Licensing, Compatibility & Local-First Advantage
@@ -97,4 +97,4 @@ GitHub Actions, GitLab/Bitbucket CI, Jenkins/CircleCI, Cron, Regex, Makefiles, i
 - [SEC EDGAR Filings MCP](https://apify.com/salmon_chaparral/sec-edgar-filings-mcp) — 10-K, 8-K, XBRL, Form 4, and Form D filings
 - [Substack & Podcast Intel MCP](https://apify.com/salmon_chaparral/substack-podcast-intel) — Newsletters, podcast episodes, and transcripts
 - [Extension & Plugin Intel MCP](https://apify.com/salmon_chaparral/extension-plugin-intel) — Chrome Web Store, VS Code, and JetBrains marketplace data
-- [MCP Config Guard CLI & GitHub Action (v1.1.0)](https://craftcamp1.github.io/mcp-config-guard/) — Free offline security linter (`npx mcp-config-guard` / `pip install mcp-config-guard`) matching Marketplace #37032 rules in CI
+- [MCP Config Guard CLI & GitHub Action (v1.1.1)](https://craftcamp1.github.io/mcp-config-guard/) — Free offline security linter (`npx -y github:CraftCamp1/mcp-config-guard .` / `uses: CraftCamp1/mcp-config-guard@v1`) matching Marketplace #37032 rules in CI
