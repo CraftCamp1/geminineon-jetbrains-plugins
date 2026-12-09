@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>End-User License Agreement (EULA) — GeminiNeon JetBrains Plugins</title>
+  <meta name="description" content="Canonical Developer End-User License Agreement (EULA) covering all GeminiNeon JetBrains Marketplace IDE plugins (Free and Pro tiers).">
+  <link rel="canonical" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/eula.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeminiNeon JetBrains Plugins">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="End-User License Agreement (EULA) — GeminiNeon JetBrains Plugins">
+  <meta property="og:description" content="Canonical Developer End-User License Agreement (EULA) covering all GeminiNeon JetBrains Marketplace IDE plugins (Free and Pro tiers).">
+  <meta property="og:url" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/eula.html">
+  <meta property="og:image" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="End-User License Agreement (EULA) — GeminiNeon JetBrains Plugins">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="End-User License Agreement (EULA) — GeminiNeon JetBrains Plugins">
+  <meta name="twitter:description" content="Canonical Developer End-User License Agreement (EULA) covering all GeminiNeon JetBrains Marketplace IDE plugins (Free and Pro tiers).">
+  <meta name="twitter:image" content="https://craftcamp1.github.io/geminineon-jetbrains-plugins/assets/og-card.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .eula-header {
+      padding: 24px 0 22px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eula-header h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .eula-lead {
+      margin: 0 0 14px;
+      max-width: 780px;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+    .eula-toc {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    .eula-toc-title {
+      margin: 0 0 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-dim);
+    }
+    .eula-toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 24px;
+      font-size: 0.9rem;
+    }
+    .eula-toc li { color: var(--text-muted); }
+    .eula-doc {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin: 24px 0 36px;
+    }
+    .eula-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      scroll-margin-top: 76px;
+    }
+    .eula-section h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      color: var(--text);
+    }
+    .eula-section p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      overflow-wrap: break-word;
+    }
+    .eula-section p:last-child,
+    .eula-section ul:last-child,
+    .eula-section dl:last-child {
+      margin-bottom: 0;
+    }
+    .eula-section ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+    .eula-section li {
+      margin-bottom: 8px;
+      overflow-wrap: break-word;
+    }
+    .eula-section li:last-child { margin-bottom: 0; }
+    .eula-section strong { color: var(--text); }
+    .eula-defs {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .eula-defs div {
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+    .eula-defs div:first-child {
+      padding-top: 0;
+      border-top: none;
+    }
+    .eula-defs dt {
+      font-weight: 700;
+      color: var(--text);
+      font-size: 0.94rem;
+      margin-bottom: 3px;
+    }
+    .eula-defs dd {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      overflow-wrap: break-word;
+    }
+    .eula-callout {
+      background: var(--bg-elevated);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 12px 16px;
+      margin: 12px 0;
+      color: var(--text);
+      font-size: 0.93rem;
+    }
+    @media (max-width: 640px) {
+      .eula-toc ol { grid-template-columns: 1fr; }
+      .eula-section { padding: 18px 16px; scroll-margin-top: 132px; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "End-User License Agreement (EULA) — GeminiNeon JetBrains Plugins", "url": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/eula.html", "dateModified": "2026-12-09", "publisher": {"@type": "Organization", "name": "GeminiNeon", "url": "https://plugins.jetbrains.com/vendor/geminineon"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "All 41 Plugins", "item": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/"}, {"@type": "ListItem", "position": 2, "name": "EULA", "item": "https://craftcamp1.github.io/geminineon-jetbrains-plugins/eula.html"}]}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">GN</span>
+      <span>GeminiNeon JetBrains Plugins</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#catalog">41 Plugins</a>
+      <a href="index.html#pricing">Free vs Pro</a>
+      <a href="index.html#compare">Local vs Cloud</a>
+      <a href="https://craftcamp1.github.io/apify-mcp-servers/" target="_blank" rel="noopener">MCP Servers</a>
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">Marketplace</a>
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">All 41 Plugins</a> /
+    <span>EULA</span>
+  </nav>
+
+  <section class="eula-header">
+    <h1>End-User License Agreement (EULA)</h1>
+    <p class="eula-lead">Version 1.0 · Effective December 9, 2026. This End-User License Agreement governs Your use of all JetBrains IDE plugins published by Max Lee operating as GeminiNeon on JetBrains Marketplace.</p>
+    <div class="badge-row">
+      <span class="badge">Version 1.0</span>
+      <span class="badge">Effective: December 9, 2026</span>
+      <span class="badge">Vendor: GeminiNeon</span>
+      <span class="badge">Scope: All GeminiNeon JetBrains Marketplace Plugins</span>
+      <span class="badge">Governing Law: Republic of Singapore</span>
+    </div>
+  </section>
+
+  <nav class="eula-toc" aria-label="Agreement Sections">
+    <p class="eula-toc-title">Table of Contents</p>
+    <ol>
+      <li><a href="#definitions">Definitions</a></li>
+      <li><a href="#subject-matter-license">Subject Matter &amp; Grant of License</a></li>
+      <li><a href="#intellectual-property">Intellectual Property</a></li>
+      <li><a href="#local-execution-privacy">Local Execution &amp; Data Privacy</a></li>
+      <li><a href="#disclaimer-warranties">Disclaimer of Warranties</a></li>
+      <li><a href="#limitation-liability">Limitation of Liability &amp; Exclusion of JetBrains Liability</a></li>
+      <li><a href="#compliance-termination">Compliance, Modifications &amp; Termination</a></li>
+      <li><a href="#governing-law-contact">Governing Law &amp; Contact</a></li>
+    </ol>
+  </nav>
+
+  <div class="eula-doc">
+    <section class="eula-section" id="definitions">
+      <h2>1. Definitions</h2>
+      <p>For the purposes of this End-User License Agreement (&ldquo;EULA&rdquo;), the following capitalized terms have the meanings set forth below:</p>
+      <dl class="eula-defs">
+        <div>
+          <dt>&ldquo;Developer&rdquo; or &ldquo;Licensor&rdquo;</dt>
+          <dd>Max Lee, operating as GeminiNeon (Singapore; JetBrains Marketplace vendor profile: <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">https://plugins.jetbrains.com/vendor/geminineon</a>; support email: <a href="mailto:pineconepp@gmail.com">pineconepp@gmail.com</a>).</dd>
+        </div>
+        <div>
+          <dt>&ldquo;JetBrains&rdquo;</dt>
+          <dd>JetBrains s.r.o., registered office at Na Hřebenech II 1718/10, Prague, 14000, Czech Republic, registered with the Commercial Register kept by the Municipal Court of Prague, Section C, file 86211, ID.Nr.: 265 02 275.</dd>
+        </div>
+        <div>
+          <dt>&ldquo;JetBrains Affiliate&rdquo;</dt>
+          <dd>Any legal entity that directly or indirectly controls, is controlled by, or is under common control with JetBrains.</dd>
+        </div>
+        <div>
+          <dt>&ldquo;JetBrains Marketplace&rdquo;</dt>
+          <dd>The online plugin repository and distribution platform operated by JetBrains at <a href="https://plugins.jetbrains.com" target="_blank" rel="noopener">https://plugins.jetbrains.com</a> (including in-IDE plugin management interfaces).</dd>
+        </div>
+        <div>
+          <dt>&ldquo;JetBrains Product&rdquo;</dt>
+          <dd>Any JetBrains software development environment or IDE compatible with the applicable Plugin (such as IntelliJ IDEA, PyCharm, WebStorm, GoLand, Rider, PhpStorm, CLion, RustRover, or Android Studio).</dd>
+        </div>
+        <div>
+          <dt>&ldquo;Plugin&rdquo;</dt>
+          <dd>Any JetBrains IDE plugin software (including updates, upgrades, documentation, and bundled components) published by Developer under vendor GeminiNeon on JetBrains Marketplace.</dd>
+        </div>
+        <div>
+          <dt>&ldquo;Plugin Information&rdquo;</dt>
+          <dd>All descriptions, metadata, icons, screenshots, documentation, changelogs, rule catalogs, and marketing materials provided by Developer in connection with a Plugin on JetBrains Marketplace or the Website.</dd>
+        </div>
+        <div>
+          <dt>&ldquo;Plugin Users&rdquo;</dt>
+          <dd>Individual natural persons authorized by You (or You, if licensing as an individual) to install and use the Plugin under Your valid license or subscription.</dd>
+        </div>
+        <div>
+          <dt>&ldquo;Website&rdquo;</dt>
+          <dd>The official GeminiNeon JetBrains Plugins documentation and catalog site located at <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/">https://craftcamp1.github.io/geminineon-jetbrains-plugins/</a>.</dd>
+        </div>
+        <div>
+          <dt>&ldquo;You&rdquo;</dt>
+          <dd>The individual or legal entity downloading, installing, accessing, or using a Plugin, or purchasing a subscription to a Plugin via JetBrains Marketplace.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="eula-section" id="subject-matter-license">
+      <h2>2. Subject Matter &amp; Grant of License</h2>
+      <div class="eula-callout">
+        This EULA is concluded exclusively between You and Developer. JetBrains is not a party to this EULA and has no obligations or liability with respect to the Plugin or this EULA.
+      </div>
+      <p>Each Plugin is licensed, not sold. By downloading, installing, activating, or using any Plugin, You agree to be bound by the terms of this EULA. If You are entering into this EULA on behalf of a legal entity, You represent that You have authority to bind that entity.</p>
+      <p>Subject to Your compliance with this EULA and any applicable JetBrains Marketplace purchase terms, Developer grants You a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install and use the Plugin solely in conjunction with compatible JetBrains Products:</p>
+      <ul>
+        <li><strong>Free Tier:</strong> Core features designated as Free for a Plugin are licensed to You at no fee within the defined Free feature scope published on JetBrains Marketplace and the Website.</li>
+        <li><strong>Pro Subscription Tiers (Personal &amp; Organization):</strong> Paid Pro subscription tiers—including any 30-day free trial administered via JetBrains Marketplace—grant access to Pro features for the active paid subscription or trial period and up to the purchased number of Plugin Users / seats:
+          <ul>
+            <li><strong>Personal Subscription:</strong> Licensed strictly to a single named individual user for use across their own JetBrains Product installations.</li>
+            <li><strong>Organization Subscription:</strong> Licensed to a legal entity for concurrent or assigned Plugin Users up to the exact seat quantity purchased through JetBrains Marketplace.</li>
+          </ul>
+        </li>
+      </ul>
+      <p><strong>License Restrictions:</strong> Unless expressly authorized in writing by Developer, You must not:</p>
+      <ul>
+        <li>Modify, adapt, translate, or create derivative works based on the Plugin;</li>
+        <li>Reverse-engineer, decompile, disassemble, or otherwise attempt to derive the source code or bypass licensing checks of the Plugin, except to the limited extent strictly permitted by mandatory applicable law;</li>
+        <li>Sublicense, rent, lease, lend, redistribute, publish, or resell the Plugin or any license key/entitlement to any third party;</li>
+        <li>Remove, obscure, or alter any copyright, trademark, or proprietary notices contained in the Plugin or Plugin Information.</li>
+      </ul>
+    </section>
+
+    <section class="eula-section" id="intellectual-property">
+      <h2>3. Intellectual Property</h2>
+      <p>Developer retains all right, title, copyright, trade secret, and other intellectual property rights in and to every Plugin and all Plugin Information, including all copies, updates, and improvements thereof. Except for the limited license expressly granted in Section 2, no rights or licenses are granted to You by implication, estoppel, or otherwise.</p>
+      <p>All JetBrains trademarks, product names, and Marketplace branding remain the exclusive property of JetBrains s.r.o. or JetBrains Affiliates.</p>
+    </section>
+
+    <section class="eula-section" id="local-execution-privacy">
+      <h2>4. Local Execution &amp; Data Privacy</h2>
+      <p>GeminiNeon Plugins are designed as pure-JVM tools that execute locally inside Your JetBrains Product. Developer does not collect, receive, store, or transmit Your repository source code, secrets, or configuration files to Developer servers.</p>
+      <p>Subscription checkout, payment processing, billing records, trial administration, and IDE license entitlement validation are handled exclusively through JetBrains Marketplace and JetBrains Product licensing mechanisms in accordance with JetBrains&rsquo; applicable privacy policy and terms of service.</p>
+    </section>
+
+    <section class="eula-section" id="disclaimer-warranties">
+      <h2>5. Disclaimer of Warranties</h2>
+      <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, EACH PLUGIN AND ALL PLUGIN INFORMATION ARE PROVIDED &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE,&rdquo; WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. DEVELOPER EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY OF LINTING OR SECURITY FINDINGS, AND UNINTERRUPTED OR ERROR-FREE OPERATION.</p>
+      <p>You acknowledge that static analysis, linting, simulation, and configuration checks provided by a Plugin are developer assistance tools and do not constitute legal, security, or compliance certification. You remain solely responsible for reviewing, testing, and verifying Your code and configurations before deployment.</p>
+    </section>
+
+    <section class="eula-section" id="limitation-liability">
+      <h2>6. Limitation of Liability &amp; Exclusion of JetBrains Liability</h2>
+      <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, PUNITIVE, EXEMPLARY, OR CONSEQUENTIAL DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, BUSINESS OPPORTUNITIES, OR GOODWILL, ARISING OUT OF OR RELATED TO THIS EULA OR THE USE OR INABILITY TO USE ANY PLUGIN, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+      <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, DEVELOPER&rsquo;S TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THIS EULA OR ANY PLUGIN SHALL NOT EXCEED THE TOTAL LICENSE FEES ACTUALLY PAID BY YOU FOR THE APPLICABLE PLUGIN VIA JETBRAINS MARKETPLACE DURING THE THREE (3) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM (OR ZERO DOLLARS ($0) IF YOU USE ONLY THE FREE TIER OR FREE TRIAL).</p>
+      <div class="eula-callout">
+        JetBrains' and JetBrains Affiliates' liability is excluded in its entirety as JetBrains is not a party to the contractual relationship between Developer and You. JetBrains acts solely as a marketplace operator/reseller and makes no warranties and assumes no obligations or liability regarding the Plugin or this EULA.
+      </div>
+    </section>
+
+    <section class="eula-section" id="compliance-termination">
+      <h2>7. Compliance, Modifications &amp; Termination</h2>
+      <p><strong>Lawful Use:</strong> You agree to use the Plugin in compliance with all applicable laws and regulations, including export control and sanctions laws, and not for any unlawful or unauthorized purpose.</p>
+      <p><strong>Termination:</strong> This EULA remains effective until terminated. Your license terminates automatically and without notice if You commit a material breach of this EULA or fail to pay applicable subscription fees upon expiration of any trial or billing period. Upon termination, You must immediately cease all use of the Plugin, uninstall it from all JetBrains Products, and destroy all copies in Your possession or control. Sections 1, 3, 5, 6, 7, and 8 survive termination.</p>
+      <p><strong>Modifications &amp; Support:</strong> Developer reserves the right to modify Plugin features, update pricing for future billing periods, amend this EULA by publishing an updated version on this page, or discontinue maintenance or support for any Plugin at any time. Continued use of a Plugin after updated EULA terms take effect constitutes Your acceptance of the revised EULA.</p>
+    </section>
+
+    <section class="eula-section" id="governing-law-contact">
+      <h2>8. Governing Law &amp; Contact</h2>
+      <p>This EULA and any dispute or claim arising out of or in connection with it or its subject matter shall be governed by and construed in accordance with the laws of the Republic of Singapore, excluding its conflict-of-law rules and the United Nations Convention on Contracts for the International Sale of Goods (CISG).</p>
+      <p>If any provision of this EULA is held invalid or unenforceable, the remaining provisions shall remain in full force and effect.</p>
+      <p><strong>Developer Contact:</strong><br>
+      Developer / Licensor: Max Lee (operating as GeminiNeon, Singapore)<br>
+      Email: <a href="mailto:pineconepp@gmail.com">pineconepp@gmail.com</a><br>
+      Website: <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/">https://craftcamp1.github.io/geminineon-jetbrains-plugins/</a><br>
+      JetBrains Marketplace Vendor Profile: <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">https://plugins.jetbrains.com/vendor/geminineon</a></p>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>GeminiNeon — 41 offline, pure-JVM Freemium plugins for all JetBrains IDEs (2024.2+).</span>
+    <span>
+      <a href="https://craftcamp1.github.io/apify-mcp-servers/" target="_blank" rel="noopener">Hosted Apify MCP Servers</a> ·
+      <a href="https://craftcamp1.github.io/mcp-config-guard/" target="_blank" rel="noopener">MCP Config Guard</a> ·
+      <a href="https://plugins.jetbrains.com/vendor/geminineon" target="_blank" rel="noopener">JetBrains Vendor Page</a> ·
+      <a href="llms.txt">llms.txt</a> ·
+      <a href="llms-full.txt">llms-full.txt</a> ·
+      <a href="sitemap.xml">Sitemap</a> ·
+      <a href="eula.html">EULA</a> ·
+      <a href="https://github.com/CraftCamp1/geminineon-jetbrains-plugins" target="_blank" rel="noopener">Source</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
