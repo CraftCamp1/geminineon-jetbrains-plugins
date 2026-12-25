@@ -56,8 +56,8 @@
     --ink-solid-fg: #101214;
 
     --accent: #60a5fa;
-    --accent-strong: #3b82f6;
-    --accent-hover: #2563eb;
+    --accent-strong: #2563eb;
+    --accent-hover: #1d4ed8;
     --accent-bg: rgba(96, 165, 250, 0.12);
     --btn-primary-fg: #ffffff;
 
@@ -78,7 +78,6 @@
 html, body {
   margin: 0;
   padding: 0;
-  overflow-x: clip;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
@@ -376,6 +375,7 @@ h1, h2, h3 {
 }
 
 .result-meta {
+  overflow-wrap: anywhere;
   font-size: 0.86rem;
   color: var(--text-dim);
   font-variant-numeric: tabular-nums;
@@ -795,15 +795,18 @@ h1, h2, h3 {
 .compare-table td.col-dim {
   font-weight: 600;
   color: var(--text);
-  width: 22%;
 }
 .compare-table td.col-local {
   color: var(--text);
-  width: 41%;
 }
 .compare-table td.col-cloud {
   color: var(--text-muted);
-  width: 37%;
+}
+.compare-table th:first-child {
+  width: 22%;
+}
+.compare-table th.col-local {
+  width: 41%;
 }
 
 /* Sibling Tools Band */
@@ -1029,7 +1032,6 @@ h1, h2, h3 {
     margin-bottom: 0;
   }
   .compare-table td {
-    width: 100%;
     padding: 10px 12px;
     border-top: 1px solid var(--border);
   }

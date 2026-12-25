@@ -57,3 +57,7 @@
 | 39 | **Jenkins & CircleCI Pipe Guard** | CI/CD & Workflows | `37036` | [Docs](https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/jenkins-circleci-guard.html) | [Install](https://plugins.jetbrains.com/plugin/37036-jenkins--circleci-pipe-guard) |
 | 40 | **Grafana & Datadog Dash Guard** | Data & Observability | `37037` | [Docs](https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/grafana-datadog-guard.html) | [Install](https://plugins.jetbrains.com/plugin/37037-grafana--datadog-dash-guard) |
 | 41 | **Stripe & Billing Config Guard** | APIs & Schemas | `37038` | [Docs](https://craftcamp1.github.io/geminineon-jetbrains-plugins/plugins/stripe-billing-guard.html) | [Install](https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard) |
+
+## Site checks
+
+Run `uv run scripts/check_site.py` to validate HTML, internal links, metadata, the sitemap and robots.txt. With `html5lib` installed, you can also run `python scripts/check_site.py`.
